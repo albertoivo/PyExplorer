@@ -1,4 +1,4 @@
-import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
+import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-dom';
 import { HelmetProvider } from 'react-helmet-async';
 import { Suspense, lazy } from 'react';
 import { AuthProvider } from './context/AuthContext';
@@ -146,15 +146,8 @@ function AppContent() {
                 />
               }
             />
-            <Route
-              path="/aprender-python-jogando"
-              element={
-                <HomePage
-                  seoTitle="Aprender Python Jogando: Aventura Educativa Grátis"
-                  seoDescription="Quer aprender Python do zero de um jeito divertido? No PyExplorer você aprende lógica e programação resolvendo desafios em um jogo incrível!"
-                />
-              }
-            />
+            {/* Antiga página duplicada da home: o servidor responde 301 (firebase.json); aqui cobre a navegação dentro do app */}
+            <Route path="/aprender-python-jogando" element={<Navigate to="/" replace />} />
             <Route path="/certificate" element={<CertificatePage />} />
             <Route path="/about" element={<AboutPage />} />
 
