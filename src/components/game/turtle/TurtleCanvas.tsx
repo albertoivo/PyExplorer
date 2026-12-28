@@ -86,8 +86,9 @@ function TurtleCanvas({
             const domY = (-state.current.y + height / 2);
 
             setTurtleStyle({
-                left: `${domX}px`,
-                top: `${domY}px`,
+                // Em %, para acompanhar o canvas quando ele encolhe na tela pequena
+                left: `${(domX / width) * 100}%`,
+                top: `${(domY / height) * 100}%`,
                 transform: `translate(-50%, -50%) rotate(${state.current.angle}deg)`
             });
         };
@@ -261,11 +262,8 @@ function TurtleCanvas({
         };
     }, [width, height]);
 
-    // Resize observer para manter canvas nítido? 
-    // Por enquanto fixo em width/height props.
-
     return (
-        <div className="turtle-container" style={{ width: width, height: height }}>
+        <div className="turtle-container" style={{ maxWidth: width, aspectRatio: `${width} / ${height}` }}>
             {backgroundImage && (
                 <div style={{
                     position: 'absolute',

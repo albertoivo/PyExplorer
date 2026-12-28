@@ -9,7 +9,7 @@
 .certificate-preview-container {
     width: 100%;
     max-width: 900px;
-    overflow-x: auto;
+    overflow: hidden;
     padding: 1rem;
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
     border-radius: 12px;
@@ -25,6 +25,7 @@
     /* Fixed width for consistent PDF output */
     height: 600px;
     margin: 0 auto;
+    transform-origin: top left;
     font-family: 'Playfair Display', serif;
     /* Classic certificate look */
     text-align: center;
@@ -191,3 +192,15 @@
 }
 
 /* Load fonts via @import or link in HTML (Cinzel, Great Vibes, Playfair Display) */
+
+@media (max-width: 767px) {
+    .certificate-preview-container {
+        padding: 0;
+    }
+
+    .certificate-controls,
+    .download-btn {
+        width: 100%;
+        justify-content: center;
+    }
+}

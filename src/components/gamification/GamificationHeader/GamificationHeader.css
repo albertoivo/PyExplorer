@@ -88,13 +88,26 @@
         align-items: flex-start;
     }
 
+    .gamification-header__user {
+        width: 100%;
+    }
+
+    .gamification-header__user-info {
+        min-width: 0;
+    }
+
+    .gamification-header__name {
+        overflow-wrap: anywhere;
+    }
+
     .gamification-header__stats {
         width: 100%;
-        justify-content: space-between;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
+        gap: 0.5rem;
     }
 
     .gamification-header__stat {
-        flex: 1;
         padding: 0.5rem;
     }
 

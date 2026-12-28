@@ -113,7 +113,8 @@ export async function updateProgress(
 ): Promise<void> {
     const existing = await getProgress(uid, questionId);
 
-    const newStatus: ProgressStatus = passed ? 'completed' : 'in_progress';
+    // Questão concluída nunca volta para "em progresso"
+    const newStatus: ProgressStatus = passed || existing?.status === 'completed' ? 'completed' : 'in_progress';
     const newAttempts = (existing?.attempts || 0) + 1;
     const newScore = passed ? Math.max(existing?.score || 0, score) : (existing?.score || 0);
 
@@ -163,7 +164,7 @@ export async function updateProgressBatch(
         const docId = getProgressDocId(uid, item.questionId);
         const docRef = doc(db, PROGRESS_COLLECTION, docId);
 
-        const newStatus: ProgressStatus = item.passed ? 'completed' : 'in_progress';
+        const newStatus: ProgressStatus = item.passed || existing?.status === 'completed' ? 'completed' : 'in_progress';
         const newAttempts = (existing?.attempts || 0) + 1;
         const newScore = item.passed ? Math.max(existing?.score || 0, item.score) : (existing?.score || 0);
 

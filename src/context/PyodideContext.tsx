@@ -20,7 +20,7 @@ interface PyodideContextType {
     /** Progresso de carregamento (0-100) */
     loadingProgress: number;
     /** Executa código Python */
-    runPython: (code: string, tests?: TestCase[], functionName?: string) => Promise<PythonExecutionResult>;
+    runPython: (code: string, tests?: TestCase[], functionName?: string, turtleMode?: boolean) => Promise<PythonExecutionResult>;
     /** Carrega o Pyodide sob demanda */
     loadPyodide: () => Promise<void>;
 }
@@ -66,11 +66,12 @@ export function PyodideProvider({ children }: PyodideProviderProps) {
     const runPython = useCallback(async (
         code: string,
         tests?: TestCase[],
-        functionName?: string
+        functionName?: string,
+        turtleMode = false
     ): Promise<PythonExecutionResult> => {
         setExecuting(true);
         try {
-            return await runPythonCode(pyodide, ready, code, tests, functionName);
+            return await runPythonCode(pyodide, ready, code, tests, functionName, turtleMode);
         } finally {
             setExecuting(false);
         }

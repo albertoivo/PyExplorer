@@ -1,4 +1,5 @@
 import type { PyodideInterface } from './types';
+import { PYTHON_RUNTIME_SETUP } from './pythonRuntime';
 import { TURTLE_PYTHON_SHIM } from '../../components/game/turtle/turtle-python-shim';
 
 export async function loadPyodideInstance(
@@ -42,38 +43,7 @@ export async function loadPyodideInstance(
     setLoadingProgress(80);
 
     // Configura stdout e stderr capturáveis
-    await pyodideInstance.runPythonAsync(`
-import sys
-import js
-from io import StringIO
-
-# Shim para input() usar window.prompt do navegador
-def input_shim(prompt=""):
-    print(prompt, end="")  # Imprime o prompt no stdout para logs/testes
-    result = js.prompt(prompt)
-    if result is None:
-        return ""  # Retorna string vazia se cancelar
-    return str(result)
-
-__builtins__.input = input_shim
-
-class CaptureOutput:
-    def __init__(self):
-        self.stdout = StringIO()
-        self.stderr = StringIO()
-
-    def reset(self):
-        self.stdout = StringIO()
-        self.stderr = StringIO()
-
-    def get_stdout(self):
-        return self.stdout.getvalue()
-
-    def get_stderr(self):
-        return self.stderr.getvalue()
-
-_capture = CaptureOutput()
-    `);
+    await pyodideInstance.runPythonAsync(PYTHON_RUNTIME_SETUP);
 
     setLoadingProgress(100);
 

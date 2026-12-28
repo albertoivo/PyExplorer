@@ -214,6 +214,7 @@
 }
 
 .shop-item__buy-btn {
+    min-height: 44px;
     width: 100%;
     padding: 0.75rem;
     background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);

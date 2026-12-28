@@ -68,6 +68,11 @@ function PythonEditor({
         fontFamily: "'Fira Code', 'Consolas', 'Monaco', monospace",
         fontLigatures: true,
         lineNumbers: 'on' as const,
+        // Margem enxuta: sobra mais espaço para o código no celular
+        lineNumbersMinChars: 3,
+        lineDecorationsWidth: 8,
+        glyphMargin: false,
+        folding: false,
         roundedSelection: true,
         scrollBeyondLastLine: false,
         automaticLayout: true,

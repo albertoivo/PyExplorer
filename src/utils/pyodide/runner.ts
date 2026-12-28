@@ -1,6 +1,7 @@
 import type { TestCase, TestResult, PythonExecutionResult } from '../../types/question';
 import type { PyodideInterface } from './types';
 import { compareOutputs, formatPythonError } from '../pyodideLogic';
+import { buildFunctionCallCommand, buildRunCommand, parseFunctionResult } from './pythonRuntime';
 
 async function evaluateFunctionTests(pyodide: PyodideInterface, tests: TestCase[], functionName: string): Promise<{ testResults: TestResult[], allTestsPassed: boolean }> {
     const testResults: TestResult[] = [];
@@ -20,36 +21,9 @@ async function evaluateFunctionTests(pyodide: PyodideInterface, tests: TestCase[
                 }
             }
 
-            // Prepara os argumentos para a função
-            let args: string;
-            if (Array.isArray(testInput)) {
-                args = testInput.map(arg => JSON.stringify(arg)).join(', ');
-            } else if (testInput === undefined || testInput === null) {
-                args = '';
-            } else {
-                args = JSON.stringify(testInput);
-            }
-
-            // Chama a função com os argumentos
-            const callCode = `
-import json
-_test_result = ${functionName}(${args})
-json.dumps(_test_result) if not isinstance(_test_result, (int, float, bool, str, type(None))) else _test_result
-`;
-
-            let actualOutput = await pyodide.runPythonAsync(callCode);
-
-            // Se a saída foi serializada como JSON string no Python (ex: listas e dicionários), converte de volta para objeto/array JS
-            if (typeof actualOutput === 'string') {
-                const trimmed = actualOutput.trim();
-                if ((trimmed.startsWith('[') && trimmed.endsWith(']')) || (trimmed.startsWith('{') && trimmed.endsWith('}'))) {
-                    try {
-                        actualOutput = JSON.parse(actualOutput);
-                    } catch {
-                        // Mantém string original se não for JSON válido
-                    }
-                }
-            }
+            const actualOutput = parseFunctionResult(
+                await pyodide.runPythonAsync(buildFunctionCallCommand(functionName, testInput))
+            );
 
             // Compara resultado
             const passed = compareOutputs(actualOutput, test.expectedOutput);
@@ -71,7 +45,8 @@ json.dumps(_test_result) if not isinstance(_test_result, (int, float, bool, str,
                 input: test.input,
                 expectedOutput: test.expectedOutput,
                 actualOutput: null,
-                error: errorMessage,
+                // Só a última linha interessa ao aluno; o resto é traceback interno
+                error: formatPythonError(errorMessage.trim().split('\n').pop() ?? errorMessage),
             });
             allTestsPassed = false;
         }
@@ -201,7 +176,8 @@ export async function runPythonCode(
     ready: boolean,
     code: string,
     tests?: TestCase[],
-    functionName?: string
+    functionName?: string,
+    turtleMode = false
 ): Promise<PythonExecutionResult> {
     if (!pyodide || !ready) {
         return {
@@ -230,7 +206,7 @@ sys.stderr = _capture.stderr
   `);
 
         // Executa o código do usuário
-        await pyodide.runPythonAsync(code);
+        const userError = await pyodide.runPythonAsync(buildRunCommand(code, turtleMode));
 
         // Captura stdout e stderr
         const stdoutText = (await pyodide.runPythonAsync('_capture.get_stdout()')) as string;
@@ -241,6 +217,14 @@ sys.stderr = _capture.stderr
 sys.stdout = sys.__stdout__
 sys.stderr = sys.__stderr__
   `);
+
+        if (typeof userError === 'string' && userError) {
+            return {
+                stdout: stdoutText,
+                stderr: formatPythonError(userError),
+                hasError: true,
+            };
+        }
 
         // Se há testes, executa-os
         let testResults: TestResult[] | undefined;

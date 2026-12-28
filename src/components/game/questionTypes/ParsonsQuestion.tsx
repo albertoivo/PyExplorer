@@ -32,7 +32,10 @@ export function ParsonsQuestion({
                 content: seg.trim(),
                 indentation: 0
             }));
-            return [...initialBlocks].sort(() => Math.random() - 0.5);
+            const shuffled = [...initialBlocks].sort(() => Math.random() - 0.5);
+            // Não entrega o quebra-cabeça já montado
+            const alreadySolved = shuffled.every((block, i) => block.content === initialBlocks[i].content);
+            return alreadySolved ? [...shuffled.slice(1), ...shuffled.slice(0, 1)] : shuffled;
         }
         return [];
     });

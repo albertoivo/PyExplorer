@@ -167,3 +167,14 @@
     color: #a0b4f0;
     font-weight: 600;
 }
+
+@media (max-width: 400px) {
+    .streak-display__calendar {
+        gap: 0.25rem;
+    }
+
+    .streak-display__day {
+        min-width: 0;
+        padding: 0.4rem 0.1rem;
+    }
+}

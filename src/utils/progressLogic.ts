@@ -41,12 +41,13 @@ export function calculateAttemptResult(
     difficulty?: Difficulty,
     responseTimeSeconds?: number
 ): { newProgress: UserProgress; additionalScore: number } {
-    const newStatus: ProgressStatus = passed ? 'completed' : 'in_progress';
+    // Errar ao refazer uma questão concluída é só prática: ela continua concluída
+    const wasAlreadyCompleted = existing?.status === 'completed';
+    const newStatus: ProgressStatus = passed || wasAlreadyCompleted ? 'completed' : 'in_progress';
     const newAttempts = (existing?.attempts || 0) + 1;
     const newScore = passed ? Math.max(existing?.score || 0, score) : (existing?.score || 0);
 
     // IMPORTANTE: Se já estava completed, NÃO adiciona pontos (refazer é só prática)
-    const wasAlreadyCompleted = existing?.status === 'completed';
     const additionalScore = passed && !wasAlreadyCompleted && newScore > (existing?.score || 0)
         ? newScore - (existing?.score || 0)
         : 0;

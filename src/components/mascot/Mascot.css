@@ -4,7 +4,8 @@
 
 .mascot {
     position: fixed;
-    z-index: 9999;
+    /* Abaixo do topo e das janelas, para não cobrir botões */
+    z-index: 900;
     cursor: pointer;
     user-select: none;
     transition: transform 0.3s ease;

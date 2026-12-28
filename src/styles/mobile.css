@@ -313,10 +313,6 @@
         font-size: 0.8rem;
     }
 
-    .gamification-page__tab-name {
-        display: none;
-    }
-
     /* Achievement Grid */
     .achievement-grid__list {
         grid-template-columns: 1fr;

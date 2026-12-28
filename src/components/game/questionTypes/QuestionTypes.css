@@ -523,3 +523,13 @@
         width: 100%;
     }
 }
+
+@media (max-width: 767px) {
+    .question-container {
+        padding: 1rem;
+    }
+
+    .tf-option {
+        padding: 1rem;
+    }
+}

@@ -95,3 +95,14 @@
     background: #bf4080;
     transform: scale(1.05);
 }
+
+@media (max-width: 767px) {
+    .certificate-content-wrapper {
+        padding: 1rem;
+        gap: 1.25rem;
+    }
+
+    .certificate-page-header h1 {
+        font-size: 1.75rem;
+    }
+}
