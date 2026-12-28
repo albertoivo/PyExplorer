@@ -23,7 +23,6 @@ export function Footer() {
                             <p className="footer__link-title">Aprender</p>
                             <Link to="/learn" className="footer__link">📚 Tutoriais & Artigos</Link>
                             <Link to="/python-para-criancas" className="footer__link">👨‍👩‍👧‍👦 Python para Crianças</Link>
-                            <Link to="/aprender-python-jogando" className="footer__link">🎮 Aprender Jogando</Link>
                             <Link to="/game" className="footer__link">🚀 Jogar Agora</Link>
                         </div>
 
