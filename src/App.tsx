@@ -137,16 +137,8 @@ function AppContent() {
             <Route path="/register" element={<RegisterPage />} />
             <Route path="/learn" element={<LearnPage />} />
             <Route path="/learn/:slug" element={<ArticlePage />} />
-            <Route
-              path="/python-para-criancas"
-              element={
-                <HomePage
-                  seoTitle="Python para Crianças: Aprenda Programação Jogando"
-                  seoDescription="Descubra como ensinar Python para crianças de forma divertida e gratuita com o PyExplorer. O melhor jogo de programação infantil!"
-                />
-              }
-            />
-            {/* Antiga página duplicada da home: o servidor responde 301 (firebase.json); aqui cobre a navegação dentro do app */}
+            {/* Antigas páginas duplicadas da home: o servidor responde 301 (firebase.json); aqui cobre a navegação dentro do app */}
+            <Route path="/python-para-criancas" element={<Navigate to="/" replace />} />
             <Route path="/aprender-python-jogando" element={<Navigate to="/" replace />} />
             <Route path="/certificate" element={<CertificatePage />} />
             <Route path="/about" element={<AboutPage />} />
