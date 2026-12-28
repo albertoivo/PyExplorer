@@ -616,7 +616,7 @@ O momento ideal para migrar do Scratch para o Python é quando a criança:
 2. Já possui uma digitação confortável no teclado.
 3. Demonstra vontade de criar projetos mais desafiadores.
 
-Descubra mais em nosso **[guia de Python para crianças](/python-para-criancas)** e veja como essa transição pode ser natural e empolgante.
+Descubra mais em nosso **[guia de Python para crianças](/learn/python-para-criancas)** e veja como essa transição pode ser natural e empolgante.
 
 ---
 

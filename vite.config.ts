@@ -36,7 +36,6 @@ const prerenderPlugin = process.env.CI === 'true' ? null : prerender({
     '/learn/exercicios-python-criancas',
     '/learn/scratch-vs-python',
     '/learn/projetos-python-criancas',
-    '/python-para-criancas',
     '/login',
     '/register'
   ],

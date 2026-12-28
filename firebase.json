@@ -13,6 +13,11 @@
         "source": "/aprender-python-jogando",
         "destination": "/",
         "type": 301
+      },
+      {
+        "source": "/python-para-criancas",
+        "destination": "/",
+        "type": 301
       }
     ],
     "rewrites": [
