@@ -45,9 +45,7 @@ function getStaticRoutes() {
     return [
         { path: '/', component: 'HomePage' },
         { path: '/learn', component: 'LearnPage' },
-        { path: '/about', component: 'AboutPage' },
-        { path: '/python-para-criancas', component: 'HomePage' },
-        { path: '/aprender-python-jogando', component: 'HomePage' }
+        { path: '/about', component: 'AboutPage' }
     ];
 }
 

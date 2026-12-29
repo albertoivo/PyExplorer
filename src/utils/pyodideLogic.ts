@@ -1,37 +1,44 @@
 import i18n from '../i18n';
 
-/**
- * Compara outputs considerando diferentes tipos
- */
+/** Compara o retorno de uma função com o esperado (listas e dicionários por conteúdo) */
 export function compareOutputs(actual: unknown, expected: unknown): boolean {
-    // Comparação direta
     if (actual === expected) return true;
 
-    // Comparação de strings (ignorando espaços extras)
     if (typeof actual === 'string' && typeof expected === 'string') {
         return actual.trim() === expected.trim();
     }
 
-    // Comparação de números (com tolerância para floats)
     if (typeof actual === 'number' && typeof expected === 'number') {
         return Math.abs(actual - expected) < 0.0001;
     }
 
-    // Comparação de arrays e objetos via JSON
-    try {
-        return JSON.stringify(actual) === JSON.stringify(expected);
-    } catch {
-        return false;
+    if (Array.isArray(actual) && Array.isArray(expected)) {
+        return actual.length === expected.length &&
+            actual.every((item, i) => compareOutputs(item, expected[i]));
     }
+
+    if (
+        actual && expected &&
+        typeof actual === 'object' && typeof expected === 'object' &&
+        !Array.isArray(actual) && !Array.isArray(expected)
+    ) {
+        const a = actual as Record<string, unknown>;
+        const b = expected as Record<string, unknown>;
+        const keys = Object.keys(a);
+        return keys.length === Object.keys(b).length &&
+            keys.every(key => key in b && compareOutputs(a[key], b[key]));
+    }
+
+    return false;
 }
 
 /**
- * Formata mensagens de erro do Python para serem mais amigáveis
+ * Traduz mensagens de erro do Python para uma linguagem mais amigável.
+ *
+ * O nome do erro só é trocado no começo da linha, onde o Python o escreve. O código do
+ * aluno também aparece na mensagem e pode citar esses nomes (ex.: except ZeroDivisionError).
  */
 export function formatPythonError(error: string): string {
-    // Remove caminhos de arquivo longos
-    let formatted = error.replace(/File ".*?", /g, '');
-
     const t = (key: string, def: string, options?: Record<string, unknown>) => {
         try {
             return i18n.t(`pythonErrors.${key}` as never, { defaultValue: def, ns: 'game', ...options });
@@ -40,36 +47,29 @@ export function formatPythonError(error: string): string {
         }
     };
 
-    // Traduz erros comuns
-    formatted = formatted.replace(
-        /SyntaxError: invalid syntax/g,
-        t('syntaxError', '❌ Erro de Sintaxe: Algo está escrito errado no código')
-    );
+    // "File "seu_codigo.py", line 4" vira "Linha 4" (no idioma ativo)
+    let formatted = error
+        .replace(/File ".*?", line (\d+)/g, (_, line) => t('line', `Linha ${line}`, { line }))
+        .replace(/File ".*?", /g, '')
+        .replace(/^Linha (\d+):/gm, (_, line) => `${t('line', `Linha ${line}`, { line })}:`)
+        .replace(
+            '🔁 Seu código ficou repetindo sem parar! Confira se o loop tem um jeito de terminar.',
+            t('infiniteLoop', '🔁 Seu código ficou repetindo sem parar! Confira se o loop tem um jeito de terminar.')
+        );
 
-    formatted = formatted.replace(
-        /NameError: name '(.+)' is not defined/g,
-        (_, name) => t('nameError', `❌ Ops! O nome "${name}" não foi criado ainda`, { name })
-    );
+    const translations: [RegExp, (...args: string[]) => string][] = [
+        [/^SyntaxError: invalid syntax.*/gm, () => t('syntaxError', '❌ Erro de Sintaxe: Algo está escrito errado no código')],
+        [/^SyntaxError: /gm, () => t('syntaxErrorPrefix', '❌ Erro de Sintaxe: ')],
+        [/^NameError: name '(.+?)' is not defined/gm, (_, name) => t('nameError', `❌ Ops! O nome "${name}" não foi criado ainda`, { name })],
+        [/^IndentationError/gm, () => t('indentationError', '❌ Erro de Espaçamento: Verifique os espaços no início das linhas')],
+        [/^TypeError/gm, () => t('typeError', '❌ Erro de Tipo: Você misturou tipos diferentes (como texto e número)')],
+        [/^ZeroDivisionError/gm, () => t('zeroDivisionError', '❌ Ops! Não podemos dividir por zero!')],
+        [/^IndexError/gm, () => t('indexError', '❌ Erro de Índice: Você tentou acessar algo que não existe na lista')],
+    ];
 
-    formatted = formatted.replace(
-        /IndentationError/g,
-        t('indentationError', '❌ Erro de Espaçamento: Verifique os espaços no início das linhas')
-    );
-
-    formatted = formatted.replace(
-        /TypeError/g,
-        t('typeError', '❌ Erro de Tipo: Você misturou tipos diferentes (como texto e número)')
-    );
-
-    formatted = formatted.replace(
-        /ZeroDivisionError/g,
-        t('zeroDivisionError', '❌ Ops! Não podemos dividir por zero!')
-    );
-
-    formatted = formatted.replace(
-        /IndexError/g,
-        t('indexError', '❌ Erro de Índice: Você tentou acessar algo que não existe na lista')
-    );
+    for (const [pattern, replacer] of translations) {
+        formatted = formatted.replace(pattern, replacer);
+    }
 
     return formatted;
 }

@@ -373,10 +373,13 @@
     },
     "pythonErrors": {
         "syntaxError": "❌ Erro de Sintaxe: Algo está escrito errado no código",
+        "syntaxErrorPrefix": "❌ Erro de Sintaxe: ",
         "nameError": "❌ Ops! O nome \"{{name}}\" não foi criado ainda",
         "indentationError": "❌ Erro de Espaçamento: Verifique os espaços no início das linhas",
         "typeError": "❌ Erro de Tipo: Você misturou tipos diferentes (como texto e número)",
         "zeroDivisionError": "❌ Ops! Não podemos dividir por zero!",
-        "indexError": "❌ Erro de Índice: Você tentou acessar algo que não existe na lista"
+        "indexError": "❌ Erro de Índice: Você tentou acessar algo que não existe na lista",
+        "line": "Linha {{line}}",
+        "infiniteLoop": "🔁 Seu código ficou repetindo sem parar! Confira se o loop tem um jeito de terminar."
     }
 }

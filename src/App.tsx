@@ -1,4 +1,4 @@
-import { BrowserRouter as Router, Routes, Route, useParams, Outlet } from 'react-router-dom';
+import { BrowserRouter as Router, Routes, Route, Navigate, useParams, Outlet } from 'react-router-dom';
 import { HelmetProvider } from 'react-helmet-async';
 import { Suspense, lazy, useEffect } from 'react';
 import { AuthProvider } from './context/AuthContext';
@@ -173,81 +173,15 @@ function AppContent() {
       <Route path="register" element={<RegisterPage />} />
       <Route path="learn" element={<LearnPage />} />
       <Route path="learn/:slug" element={<ArticlePage />} />
-      <Route
-        path="python-para-criancas"
-        element={
-          <HomePage
-            seoTitleKey="seoPythonKids.title"
-            seoDescriptionKey="seoPythonKids.description"
-          />
-        }
-      />
-      <Route
-        path="aprender-python-jogando"
-        element={
-          <HomePage
-            seoTitleKey="seoLearnPlaying.title"
-            seoDescriptionKey="seoLearnPlaying.description"
-          />
-        }
-      />
-      {/* English SEO Routes */}
-      <Route
-        path="python-for-kids"
-        element={
-          <HomePage
-            seoTitleKey="seoPythonKids.title"
-            seoDescriptionKey="seoPythonKids.description"
-          />
-        }
-      />
-      <Route
-        path="learn-python-playing"
-        element={
-          <HomePage
-            seoTitleKey="seoLearnPlaying.title"
-            seoDescriptionKey="seoLearnPlaying.description"
-          />
-        }
-      />
-      {/* Spanish SEO Routes */}
-      <Route
-        path="python-para-ninos"
-        element={
-          <HomePage
-            seoTitleKey="seoPythonKids.title"
-            seoDescriptionKey="seoPythonKids.description"
-          />
-        }
-      />
-      <Route
-        path="aprender-python-jugando"
-        element={
-          <HomePage
-            seoTitleKey="seoLearnPlaying.title"
-            seoDescriptionKey="seoLearnPlaying.description"
-          />
-        }
-      />
-      {/* Hindi SEO Routes */}
-      <Route
-        path="bachon-ke-liye-python"
-        element={
-          <HomePage
-            seoTitleKey="seoPythonKids.title"
-            seoDescriptionKey="seoPythonKids.description"
-          />
-        }
-      />
-      <Route
-        path="khel-khel-mein-python"
-        element={
-          <HomePage
-            seoTitleKey="seoLearnPlaying.title"
-            seoDescriptionKey="seoLearnPlaying.description"
-          />
-        }
-      />
+      {/* Antigas páginas duplicadas da home: o servidor responde 301 (firebase.json); aqui cobre a navegação dentro do app */}
+      <Route path="python-para-criancas" element={<Navigate to=".." replace />} />
+      <Route path="aprender-python-jogando" element={<Navigate to=".." replace />} />
+      <Route path="python-for-kids" element={<Navigate to=".." replace />} />
+      <Route path="learn-python-playing" element={<Navigate to=".." replace />} />
+      <Route path="python-para-ninos" element={<Navigate to=".." replace />} />
+      <Route path="aprender-python-jugando" element={<Navigate to=".." replace />} />
+      <Route path="bachon-ke-liye-python" element={<Navigate to=".." replace />} />
+      <Route path="khel-khel-mein-python" element={<Navigate to=".." replace />} />
       <Route path="certificate" element={<CertificatePage />} />
       <Route path="about" element={<AboutPage />} />
 

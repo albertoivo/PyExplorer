@@ -32,59 +32,40 @@
 - **🧹 Architectural Gain:** SRP — `AuthContext` now primarily provides state and acts as a central aggregator, while side effects are localized in specific domain hooks. Better composability.
 - **🔬 Verification:** `npx tsc -b --noEmit`, `npm test`, `npm run lint`, and `npm run build` all passed.
 
-## 2024-05-28 — [Extract calculateSagaStats from WorldMap.tsx]
+## 2023-10-27 — Extracted useNetworkStatus from useOffline
 
-- **💡 What:** Extracted the inline `calculateSagaStats` business logic for computing completed/unlocked worlds per saga from the 347 line `src/components/game/WorldMap.tsx` component into a pure TypeScript function in `src/utils/game/sagaLogic.ts`.
-- **🎯 Why:** Code smell identified: The `WorldMap.tsx` component contained heavy inline business logic within a `useMemo` block iterating through `SAGAS` and `WORLDS` arrays to calculate percentages and unlocked status. This violated the Single Responsibility Principle and made the UI component harder to unit test.
+- **💡 What:** Extracted the online/offline event listener and state management logic from `src/hooks/useOffline.ts` into a new, smaller, focused hook `src/hooks/useNetworkStatus.ts`.
+- **🎯 Why:** `useOffline` was managing multiple concerns: network status listening, LocalStorage caching, data fetching, and queue-based syncing. By extracting `useNetworkStatus`, `useOffline` is now focused purely on the offline data strategy, while network listening logic is decoupled and reusable.
 - **📁 Files Changed:**
-    - `src/utils/game/sagaLogic.ts` (created) — encapsulated the logic for calculating completion stats per saga.
-    - `src/components/game/WorldMap.tsx` — updated to import and use the new pure function.
-    - `src/firebase/__tests__/firebaseConfig.test.ts` — fixed brittle hardcoded test expecting exactly `pyexplorer-cd32d` that failed when running tests with `.env` mocks.
-- **🧹 Architectural Gain:** SRP — The view component now delegates saga statistics calculation to a pure, testable function inside `src/utils/game/`.
-- **🔬 Verification:** `tsc`, `npm test`, `npm run lint`, and `npm run build` all passed successfully.
+  - `src/hooks/useNetworkStatus.ts` (created) - New hook encapsulating network status event listeners.
+  - `src/hooks/useOffline.ts` (modified) - Removed `isOnline` from `OfflineState` object and imported `useNetworkStatus` to consume the value.
+- **🧹 Architectural Gain:** Single Responsibility Principle (SRP). State logic is split by domain, separating environment polling from offline sync logic.
+- **🔬 Verification:** Confirmed that `npx tsc -b --noEmit` and `npm test` successfully passed with 0 errors.
+## 2024-10-30 — Refactoring `runPythonCode` in `src/utils/pyodide/runner.ts`
 
-## 2024-09-30 — Extracted QuestionEngine Logic to useQuestionEngine Hook
-
-- **💡 What:** Extracted state, handlers, and side effects from `src/components/game/QuestionEngine.tsx` into a new custom hook `src/hooks/game/useQuestionEngine.ts`.
-- **🎯 Why:** `QuestionEngine.tsx` was a "God component" of 326 lines handling complex local state, `localStorage` read/writes, score calculation, power-up application, sound effects, animations, and component rendering all at once.
+- **💡 What:** Extracted helper functions `evaluateFunctionTests` and `evaluateStdoutTests` from the massively monolithic `runPythonCode` function in `src/utils/pyodide/runner.ts`.
+- **🎯 Why:** `runPythonCode` was over 200 lines long, violating the Single Responsibility Principle by orchestrating execution *and* performing complex stdout/function test validations within the same massive try-catch block.
 - **📁 Files Changed:**
-  - `src/components/game/QuestionEngine.tsx` (Reduced from 326 lines to 181 lines, now focuses only on mapping question types to UI components).
-  - `src/hooks/game/useQuestionEngine.ts` (New file, encapsulates business logic).
-- **🧹 Architectural Gain:**
-  - **Single Responsibility Principle (SRP):** UI rendering is now decoupled from the complex question-handling business logic.
-  - **Maintainability:** Easier to write isolated unit tests for the hook and the presentational logic in the future.
-- **🔬 Verification:** Confirmed that `npx tsc -b --noEmit`, `npm test`, `npm run lint`, and `npm run build` all pass.
-## 2025-02-04 — Extract Gamification Firebase Fallback Logic
+    - `src/utils/pyodide/runner.ts`: Split testing logic into dedicated private helper functions.
+- **🧹 Architectural Gain:** SRP — `runPythonCode` now orchestrates execution and simply delegates validation to focused helper functions, increasing readability and testability.
+- **🔬 Verification:** Confirmed that `npx tsc --noEmit` and `npm test` passed successfully.
+## 2024-05-30 — Extracted Gamification Checks Logic to Pure Function
 
-- **💡 What:** Moved `saveGamificationWithFallback` and `isPermissionDeniedError` out of `src/hooks/gamification/useGamificationStore.ts` into `src/firebase/services/gamificationService.ts`. Re-exported the function in `src/firebase/firestore.ts`.
-- **🎯 Why:** Code smell identified (Violated Single Responsibility Principle by mixing Firebase save logic and Firebase-specific error handling directly inside a React state hook).
+- **💡 What:** Extracted `runGamificationChecks` logic from `src/hooks/gamification/useGamificationStore.ts` into a new pure function `runPostLoadGamificationChecks` in `src/utils/gamification/loadLogic.ts`.
+- **🎯 Why:** Code smell identified: The hook `useGamificationStore` contained inline business logic for evaluating achievements and missions on state changes, violating SRP. This makes it harder to test independently from React lifecycle.
 - **📁 Files Changed:**
-    - `src/firebase/services/gamificationService.ts`: Added fallback and error-handling functions, imported necessary utils.
-    - `src/hooks/gamification/useGamificationStore.ts`: Removed Firebase logic, imported newly exposed fallback method from firestore module.
-    - `src/firebase/firestore.ts`: Added export for `saveGamificationWithFallback` to match existing patterns.
-    - `src/hooks/__tests__/useGamification.test.ts`: Updated tests to mock and expect calls to `saveGamificationWithFallback` instead of `saveGamificationData`.
-- **🧹 Architectural Gain:** SRP — `useGamificationStore` is now more tightly focused on local state management and React lifecycles. Firebase interactions are strictly within the `src/firebase/` service layer.
-- **🔬 Verification:** Confirmation that `npx tsc -b --noEmit`, `npm test`, and `npm run lint` all passed.
+  - `src/utils/gamification/loadLogic.ts`: Created `runPostLoadGamificationChecks` pure function.
+  - `src/hooks/gamification/useGamificationStore.ts`: Replaced inline logic with the pure function call and handled side-effects cleanly.
+- **🧹 Architectural Gain:** SRP — `useGamificationStore` now focuses solely on state management and side effects, while domain rules for post-load logic reside in purely testable utility functions.
+- **🔬 Verification:** Confirmed that `tsc -b --noEmit`, `npm test`, `npm run lint`, and `npm run build` all pass successfully.
 
-## 2024-10-05 — Extract Local Storage logic into `useLocalStorage` hook from `WorldMap` 🧹
+## 2025-02-14 — Centralize Endgame Mission Lookup
 
-- **💡 What:** Extract the `localStorage` access patterns inside `src/components/game/WorldMap.tsx` into a custom hook (`useLocalStorage`).
-- **🎯 Why:** Code smell identified (DRY violations + Side Effect inside Component). The `WorldMap.tsx` accessed `localStorage` directly multiple times using `useState` and `useEffect` with `try/catch` wrappers. This mixed persistence logic directly within a UI component and duplicated code for each persistent state (`VIEWED_TUTORIALS_KEY` and `VIEWED_STORIES_KEY`).
+- **💡 What:** Extracted duplicated logic for finding and mapping endgame missions by ID into a pure `getEndgameMissionDef` function. Replaced inline string-splitting parsing inside `missionLogic.ts`, `questionLogic.ts` and `MissionList.tsx`.
+- **🎯 Why:** Code smell identified (DRY Violation, brittle string splitting). The logic for resolving endgame missions (e.g. `endgame_speedrun_0` to the base `Mission` definition) was duplicated across three different files, with inconsistent fallback mechanisms.
 - **📁 Files Changed:**
-  - `src/hooks/useLocalStorage.ts` (New file for the hook)
-  - `src/components/game/WorldMap.tsx` (Used the new hook and removed explicit `localStorage` handling)
-- **🧹 Architectural Gain:**
-  - Abstraction & Reusability: Extracted generic local storage logic into a reusable hook that guarantees type safety and handles parsing / error states centrally.
-  - SRP (Single Responsibility Principle): The UI component `WorldMap` no longer owns the responsibility of safely interacting with the browser's `localStorage` API.
-- **🔬 Verification:** `tsc`, `npm test`, `npm run lint`, and `npm run build` all passed successfully.
-## 2025-03-05 — Refactoring `coreLogic.ts` into Single Responsibility files
-
-- **💡 What:** Split `src/utils/gamification/coreLogic.ts` (400 lines) into `src/utils/gamification/initialState.ts` and `src/utils/gamification/questionLogic.ts`.
-- **🎯 Why:** Code smell identified: `coreLogic.ts` violated SRP by handling basic gamification object initialization/parsing as well as complex logic rules like processing completed questions.
-- **📁 Files Changed:**
-  - `src/utils/gamification/coreLogic.ts` (deleted)
-  - `src/utils/gamification/initialState.ts` (created)
-  - `src/utils/gamification/questionLogic.ts` (created)
-  - `src/utils/gamificationState.ts` (updated exports)
-- **🧹 Architectural Gain:** Applied SRP (Single Responsibility Principle). Initial state setup and deep complex rules are now strictly separated by domain concerns.
-- **🔬 Verification:** Confirmed that `tsc`, `npm test`, `npm run lint`, and `npm run build` all pass successfully.
+  - `src/utils/gamification/missionLogic.ts`: Created `getEndgameMissionDef` and refactored multiple spots to use it.
+  - `src/utils/gamification/questionLogic.ts`: Replaced find logic with `getEndgameMissionDef`.
+  - `src/components/gamification/MissionList/MissionList.tsx`: Simplified UI mapping.
+- **🧹 Architectural Gain:** DRY principle — centralized the ID parsing rules into a single source of truth that safely merges dynamic user mission IDs with static generic definitions.
+- **🔬 Verification:** Confirmed that `npx tsc -b --noEmit`, `npm test`, `npm run lint`, and `CI=true npm run build` all pass successfully.

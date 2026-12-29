@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { useLocalizedPath } from '../../hooks/useLocalizedPath';
+import { getLocalizedArticleSlug } from '../../data/learnData';
 import './Footer.css';
 
 /**
@@ -8,7 +9,7 @@ import './Footer.css';
  */
 export function Footer() {
     const currentYear = new Date().getFullYear();
-    const { t } = useTranslation('common');
+    const { t, i18n } = useTranslation('common');
     const { getLocalizedPath } = useLocalizedPath();
 
     return (
@@ -26,8 +27,7 @@ export function Footer() {
                         <div className="footer__link-group">
                             <p className="footer__link-title">{t('footer.learnSection')}</p>
                             <Link to={getLocalizedPath('/learn')} className="footer__link">{t('footer.tutorials')}</Link>
-                            <Link to={getLocalizedPath('/python-para-criancas')} className="footer__link">{t('footer.pythonForKids')}</Link>
-                            <Link to={getLocalizedPath('/aprender-python-jogando')} className="footer__link">{t('footer.learnPlaying')}</Link>
+                            <Link to={getLocalizedPath(`/learn/${getLocalizedArticleSlug('python-for-kids', i18n.language)}`)} className="footer__link">{t('footer.pythonForKids')}</Link>
                             <Link to={getLocalizedPath('/game')} className="footer__link">{t('footer.playNow')}</Link>
                         </div>
 

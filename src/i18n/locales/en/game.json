@@ -373,10 +373,13 @@
     },
     "pythonErrors": {
         "syntaxError": "❌ Syntax Error: Something is mistyped in the code",
+        "syntaxErrorPrefix": "❌ Syntax Error: ",
         "nameError": "❌ Oops! The name \"{{name}}\" is not defined yet",
         "indentationError": "❌ Indentation Error: Check the spacing at the start of lines",
         "typeError": "❌ Type Error: You mixed different types (like text and number)",
         "zeroDivisionError": "❌ Oops! We cannot divide by zero!",
-        "indexError": "❌ Index Error: You tried to access an item that doesn't exist in the list"
+        "indexError": "❌ Index Error: You tried to access an item that doesn't exist in the list",
+        "line": "Line {{line}}",
+        "infiniteLoop": "🔁 Your code kept repeating endlessly! Check if your loop has a way to stop."
     }
 }

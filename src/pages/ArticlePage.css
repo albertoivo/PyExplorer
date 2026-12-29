@@ -3,6 +3,8 @@
  */
 
 .article-page {
+    width: 100%;
+    min-width: 0;
     max-width: 800px;
     margin: 0 auto;
     padding: 2rem 1.5rem 4rem;
@@ -55,6 +57,7 @@
     color: var(--text-primary);
     margin-bottom: 1rem;
     line-height: 1.3;
+    overflow-wrap: anywhere;
 }
 
 .article-header__description {

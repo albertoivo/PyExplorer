@@ -1,8 +1,9 @@
 
 .turtle-container {
     position: relative;
+    /* A proporção vem do componente: encolhe sem distorcer o desenho */
     width: 100%;
-    height: 400px;
+    margin: 0 auto;
     background-color: #f8f9fa;
     border: 2px solid #e9ecef;
     border-radius: 12px;

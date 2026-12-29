@@ -1,5 +1,7 @@
 .evolution-modal-overlay {
     position: fixed;
+    /* Tela baixa (celular deitado): a janela rola em vez de sumir pelo topo */
+    overflow-y: auto;
     top: 0;
     left: 0;
     width: 100%;
@@ -13,6 +15,7 @@
 }
 
 .evolution-modal {
+    margin: auto;
     background: white;
     padding: 2rem;
     border-radius: 20px;

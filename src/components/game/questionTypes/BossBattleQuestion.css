@@ -215,3 +215,30 @@
         transform: scale(1);
     }
 }
+
+@media (max-width: 767px) {
+    .boss-intro {
+        padding: 1.5rem 1rem;
+    }
+
+    .boss-start-btn {
+        width: 100%;
+        font-size: 1.2rem;
+    }
+
+    .boss-battle-container,
+    .boss-header {
+        padding: 0.75rem;
+    }
+
+    .boss-timer {
+        font-size: 1.1rem;
+        padding: 0.4rem 0.6rem;
+    }
+
+    .boss-controls,
+    .boss-btn {
+        width: 100%;
+        justify-content: center;
+    }
+}

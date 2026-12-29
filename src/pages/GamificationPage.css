@@ -1,4 +1,6 @@
 .gamification-page {
+    width: 100%;
+    min-width: 0;
     min-height: 100vh;
     padding: 2rem;
     max-width: 1200px;
@@ -67,5 +69,21 @@
 @media (max-width: 768px) {
     .gamification-page {
         padding: 1rem;
+    }
+}
+
+/* Celular: ícone sobre o nome, para as cinco abas caberem sem esconder o texto */
+@media (max-width: 600px) {
+    .gamification-page__tabs {
+        gap: 0.25rem;
+        margin-bottom: 1rem;
+    }
+
+    .gamification-page__tab {
+        flex: 1 1 0;
+        flex-direction: column;
+        gap: 0.125rem;
+        padding: 0.5rem 0.25rem;
+        font-size: 0.7rem;
     }
 }

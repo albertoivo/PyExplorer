@@ -15,6 +15,22 @@ interface MultipleChoiceQuestionProps {
 }
 
 /**
+ * Ordem em que as opções aparecem. Embaralha para a posição não entregar a resposta,
+ * menos quando uma opção se refere às outras ("As duas opções acima").
+ */
+function getDisplayOrder(options: string[]): number[] {
+    const order = options.map((_, i) => i);
+    if (options.some(o => /opções acima|nenhuma das opções|options above|none of the|opciones anteriores|ninguna de las|ऊपर के दोनों|कोई भी नहीं/i.test(o))) {
+        return order;
+    }
+    for (let i = order.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [order[i], order[j]] = [order[j], order[i]];
+    }
+    return order;
+}
+
+/**
  * Componente para questões de múltipla escolha
  */
 export function MultipleChoiceQuestion({
@@ -27,6 +43,9 @@ export function MultipleChoiceQuestion({
 }: MultipleChoiceQuestionProps) {
     const { t } = useTranslation('game');
     const [selected, setSelected] = useState<number | null>(selectedAnswer ?? null);
+
+    // Índices originais na ordem de exibição; answerIndex continua valendo para o índice original
+    const [displayOrder] = useState(() => getDisplayOrder(question.options ?? []));
 
     const eliminatedIndices = useMemo(() => {
         if (activePowerUp !== 'fifty_fifty' || !question.options || question.options.length <= 2) {
@@ -100,7 +119,7 @@ export function MultipleChoiceQuestion({
             />
 
             <div className="question-options">
-                {question.options?.map((option, index) => (
+                {displayOrder.map((index, position) => (
                     <button
                         key={index}
                         className={getOptionClass(index)}
@@ -108,9 +127,9 @@ export function MultipleChoiceQuestion({
                         disabled={disabled || eliminatedIndices.has(index)}
                     >
                         <span className="question-option__letter">
-                            {String.fromCharCode(65 + index)}
+                            {String.fromCharCode(65 + position)}
                         </span>
-                        <span className="question-option__text">{option}</span>
+                        <span className="question-option__text">{question.options?.[index]}</span>
                         {showResult && index === question.answerIndex && (
                             <span className="question-option__icon">✓</span>
                         )}

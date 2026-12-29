@@ -1,9 +1,8 @@
-import { useState, useEffect, memo } from 'react';
+import { useState, useCallback, memo } from 'react';
 import type { QuestionDocument } from '../../../types/question';
 import { usePyodide } from '../../../hooks/usePyodide';
 import PythonEditor from '../../editor/PythonEditor';
 import TurtleCanvas from '../turtle/TurtleCanvas';
-import { TURTLE_PYTHON_SHIM } from '../turtle/turtle-python-shim';
 import { runTurtleSimulation, compareTurtlePaths } from '../../../utils/turtleValidation';
 import { QuestionHeader } from './QuestionTypeShared';
 import { useTranslation } from 'react-i18next';
@@ -29,12 +28,10 @@ export const TurtleQuestion = memo(function TurtleQuestion({
     const [error, setError] = useState<string | null>(null);
     const { runPython, ready } = usePyodide();
 
-    // Injeta o shim do Turtle no Pyodide assim que estiver pronto
-    useEffect(() => {
-        if (ready) {
-            runPython(TURTLE_PYTHON_SHIM).catch(console.error);
-        }
-    }, [ready, runPython]);
+    const runTurtle = useCallback(
+        (source: string) => runPython(source, undefined, undefined, true),
+        [runPython]
+    );
 
     const handleRun = async () => {
         if (!ready) return;
@@ -50,7 +47,7 @@ export const TurtleQuestion = memo(function TurtleQuestion({
             // Adiciona um pequeno delay para garantir que o reset ocorreu
             await new Promise(r => setTimeout(r, 100));
 
-            const result = await runPython(code);
+            const result = await runTurtle(code);
 
             if (result.hasError) {
                 setError(result.stderr);
@@ -72,7 +69,7 @@ export const TurtleQuestion = memo(function TurtleQuestion({
             // 1. Run user code for visual feedback
             // This runs via the shim hook into TurtleCanvas
             await new Promise(r => setTimeout(r, 100));
-            const result = await runPython(code);
+            const result = await runTurtle(code);
 
             if (result.hasError) {
                 setError(result.stderr);
@@ -84,10 +81,10 @@ export const TurtleQuestion = memo(function TurtleQuestion({
             if (question.solutionCode) {
                 // Run user code AGAIN in simulation mode to capture segments synchronously
                 // This avoids race conditions with the visual canvas animation
-                const userSegments = await runTurtleSimulation(runPython, code);
+                const userSegments = await runTurtleSimulation(runTurtle, code);
 
                 // Calculate expected segments using headless simulation
-                const expectedSegments = await runTurtleSimulation(runPython, question.solutionCode);
+                const expectedSegments = await runTurtleSimulation(runTurtle, question.solutionCode);
 
                 const isMatch = compareTurtlePaths(userSegments, expectedSegments);
 
@@ -130,7 +127,7 @@ export const TurtleQuestion = memo(function TurtleQuestion({
                         code={code}
                         onChange={setCode}
                         disabled={disabled || !ready}
-                        height="400px"
+                        height="clamp(220px, 45vh, 400px)"
                     />
                 </div>
 

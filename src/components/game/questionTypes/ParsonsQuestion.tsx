@@ -25,11 +25,15 @@ function createShuffledBlocks(segments: string[]): CodeBlock[] {
         content: seg.trim(),
         indentation: 0
     }));
-    // Reverse/rotate to ensure blocks do not start already in the target solved order
-    if (initialBlocks.length > 1) {
-        return initialBlocks.slice(1).concat(initialBlocks.slice(0, 1));
+    if (initialBlocks.length <= 1) return initialBlocks;
+    const shuffled = [...initialBlocks];
+    for (let i = shuffled.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
     }
-    return initialBlocks;
+    // Não entrega o quebra-cabeça já montado
+    const alreadySolved = shuffled.every((block, i) => block.content === initialBlocks[i].content);
+    return alreadySolved ? [...shuffled.slice(1), ...shuffled.slice(0, 1)] : shuffled;
 }
 
 export function ParsonsQuestion({

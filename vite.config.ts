@@ -33,8 +33,6 @@ const baseRoutes = [
   '/learn/exercicios-python-criancas',
   '/learn/scratch-vs-python',
   '/learn/projetos-python-criancas',
-  '/python-para-criancas',
-  '/aprender-python-jogando',
   '/login',
   '/register'
 ];

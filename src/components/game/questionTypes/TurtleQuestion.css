@@ -11,7 +11,7 @@
 
 .turtle-editor-section {
     flex: 1;
-    min-width: 300px;
+    min-width: 0;
 }
 
 .turtle-canvas-section {
@@ -33,7 +33,7 @@
     .turtle-canvas-section {
         flex: auto;
         width: 100%;
-        display: flex;
-        justify-content: center;
+        max-width: 400px;
+        margin: 0 auto;
     }
 }

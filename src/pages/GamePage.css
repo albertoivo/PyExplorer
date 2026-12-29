@@ -47,6 +47,7 @@
 
 .pyodide-loading__bar {
     width: 300px;
+    max-width: 100%;
     height: 12px;
     background: rgba(255, 255, 255, 0.1);
     border-radius: 50px;
@@ -141,6 +142,10 @@
     gap: 1rem;
 }
 
+.question-play__powerups {
+    margin-bottom: 0.75rem;
+}
+
 .question-play__progress {
     color: #a0aec0;
     font-size: 0.95rem;
@@ -155,6 +160,7 @@
    ============================================ */
 
 .back-button {
+    min-height: 40px;
     display: inline-flex;
     align-items: center;
     gap: 0.5rem;
@@ -177,6 +183,29 @@
 /* ============================================
    Responsive
    ============================================ */
+
+@media (max-width: 767px) {
+    /* No celular, a largura vai para o código, não para as margens */
+    .game-page {
+        padding: 0.5rem;
+    }
+
+    .world-questions,
+    .question-play {
+        padding: 0.25rem;
+    }
+
+    .question-play__header {
+        margin-bottom: 1rem;
+        flex-wrap: nowrap;
+    }
+
+    .question-play__progress {
+        font-size: 0.85rem;
+        padding: 0.5rem 0.75rem;
+        white-space: nowrap;
+    }
+}
 
 @media (max-width: 768px) {
     .pyodide-loading__icon {

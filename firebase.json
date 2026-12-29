@@ -8,6 +8,48 @@
       "**/.*",
       "**/node_modules/**"
     ],
+    "redirects": [
+      {
+        "source": "/aprender-python-jogando",
+        "destination": "/",
+        "type": 301
+      },
+      {
+        "source": "/python-para-criancas",
+        "destination": "/",
+        "type": 301
+      },
+      {
+        "source": "/en/python-for-kids",
+        "destination": "/en",
+        "type": 301
+      },
+      {
+        "source": "/en/learn-python-playing",
+        "destination": "/en",
+        "type": 301
+      },
+      {
+        "source": "/es/python-para-ninos",
+        "destination": "/es",
+        "type": 301
+      },
+      {
+        "source": "/es/aprender-python-jugando",
+        "destination": "/es",
+        "type": 301
+      },
+      {
+        "source": "/hi/bachon-ke-liye-python",
+        "destination": "/hi",
+        "type": 301
+      },
+      {
+        "source": "/hi/khel-khel-mein-python",
+        "destination": "/hi",
+        "type": 301
+      }
+    ],
     "rewrites": [
       {
         "source": "/sitemap.xml",

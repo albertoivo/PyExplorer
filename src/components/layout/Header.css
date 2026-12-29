@@ -328,9 +328,46 @@
    RESPONSIVO MOBILE (Drawer Elegante com Glassmorphism)
    ================================================== */
 
-@media (max-width: 1024px) {
+/* Notebook pequeno: menu na horizontal, só que mais enxuto para não estourar a tela */
+@media (min-width: 1181px) and (max-width: 1500px) {
+  .header__container,
+  .header__nav {
+    gap: 0.75rem;
+  }
+
+  .header__nav-links {
+    gap: 0.125rem;
+  }
+
+  .header__nav-link {
+    padding: 0.5rem 0.6rem;
+    font-size: 0.85rem;
+    gap: 0.35rem;
+  }
+
+  .header__user-pill {
+    gap: 0.6rem;
+  }
+
+  .user-pill__avatar {
+    display: none;
+  }
+
+  .user-pill__name {
+    max-width: 110px;
+  }
+
+  .header__logout-icon-btn {
+    white-space: nowrap;
+  }
+}
+
+/* Celular e tablet: o menu completo só cabe na horizontal acima de 1180px */
+@media (max-width: 1180px) {
   .header__container {
     padding: 0.65rem 1rem;
+    flex-wrap: nowrap;
+    gap: 0.75rem;
   }
 
   .header__logo-text {
