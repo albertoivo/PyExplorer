@@ -2,11 +2,11 @@
   "basic_1": {
     "title": "Which command shows text on the screen?",
     "prompt": "In Python, what is the magic command we use to show a message on the screen?",
-    "explanation": "The print() command is like a megaphone for the computer! Whatever you put inside the parentheses will appear on the screen. For example: print(\"Olá!\") shows \"Olá!\" on the screen."
+    "explanation": "The print() command is like a megaphone for the computer! Whatever you put inside the parentheses will appear on the screen. For example: print(\"Hello!\") shows \"Hello!\" on the screen."
   },
   "basic_2": {
     "title": "Text needs quotes",
-    "prompt": "To write text in Python, we need to put it between quotes. For example: \"Olá mundo\"",
+    "prompt": "To write text in Python, we need to put it between quotes. For example: \"Hello world\"",
     "explanation": "That's right! Text in Python goes between quotes (\"double quotes\" or 'single quotes'). That way Python knows it's text and not a command!"
   },
   "basic_3": {
@@ -38,13 +38,23 @@
     "title": "Single or Double Quotes?",
     "prompt": "Which of these options is correct for creating text in Python?",
     "explanation": "In Python, you can use either single quotes (' ') or double quotes (\" \")! What matters is opening and closing with the same kind. 😉",
-    "options": ["'Olá'", "\"Olá\"", "Both options above", "None of the options"]
+    "options": [
+      "'Olá'",
+      "\"Olá\"",
+      "Both options above",
+      "None of the options"
+    ]
   },
   "basic_7": {
     "title": "What is # for?",
     "prompt": "When we put a # at the beginning of a line, Python:",
     "explanation": "The # creates a comment! Python skips that line, so you can write notes to yourself without breaking the code! 📝",
-    "options": ["Reads the code normally", "Ignores the line (it's a comment)", "Stops the program", "Repeats the line"]
+    "options": [
+      "Reads the code normally",
+      "Ignores the line (it's a comment)",
+      "Stops the program",
+      "Repeats the line"
+    ]
   },
   "basic_hard_1": {
     "title": "Several Prints",
@@ -59,31 +69,51 @@
   "basic_8": {
     "title": "Mixing Quotes",
     "prompt": "Can I use single quotes INSIDE double quotes?",
-    "explanation": "Yes! If you started with double quotes, you can use single quotes inside the text (and vice versa). Example: print(\"O gato fez 'miau'\") 😺",
-    "options": ["Yes, it works perfectly!", "No, it gives an error", "Only with numbers", "Python erases the text"]
+    "explanation": "Yes! If you started with double quotes, you can use single quotes inside the text (and vice versa). Example: print(\"The cat said 'meow'\") 😺",
+    "options": [
+      "Yes, it works perfectly!",
+      "No, it causes an error",
+      "Only with numbers",
+      "Python erases the text"
+    ]
   },
   "basic_9": {
     "title": "Comment on the Same Line",
-    "prompt": "Can I put a comment on the same line as code? Ex: print(\"Oi\") # Isso é um oi",
+    "prompt": "Can I put a comment on the same line as code? e.g., print(\"Hi\") # This is a greeting",
     "explanation": "Yes! Python reads the code until it finds the #. Everything AFTER the # is ignored. That way you can explain the code right there! 📝"
   },
   "basic_10": {
     "title": "Joining with a Comma",
-    "prompt": "What happens if we use a comma in print? Ex: print(\"Oi\", \"Mundo\")",
+    "prompt": "What happens if we use a comma in print? e.g., print(\"Hi\", \"World\")",
     "explanation": "The comma in print separates things and adds a space automatically! It's super useful for joining text and numbers. 🤝",
-    "options": ["Prints with a space between them", "Gives an error", "Prints them stuck together (OiMundo)", "Prints on different lines"]
+    "options": [
+      "Prints with a space between them",
+      "Gives an error",
+      "Prints them stuck together (HiWorld)",
+      "Prints on different lines"
+    ]
   },
   "basic_11": {
     "title": "Uppercase or Lowercase?",
-    "prompt": "Does the command `Print(\"Olá\")` (with a capital P) work?",
+    "prompt": "Does the command `Print(\"Hello\")` (with a capital P) work?",
     "explanation": "Python is \"case sensitive\"! `print` must always be all lowercase. `Print` or `PRINT` don't work! 🚫",
-    "options": ["No, it gives an error", "Yes, it works normally", "It works, but slowly", "It depends on the computer"]
+    "options": [
+      "No, it causes an error",
+      "Yes, it works normally",
+      "It works, but slowly",
+      "It depends on the computer"
+    ]
   },
   "basic_12": {
     "title": "Quotes inside Quotes",
     "prompt": "Which of these options works without an error?",
     "explanation": "Both work! The secret is mixing: if you use double quotes outside, use single quotes inside (and vice versa). That way Python doesn't get confused! 🎭",
-    "options": ["print(\"Ela disse 'Oi'\")", "print('Ela disse \"Oi\"')", "Both options above", "None of the options"]
+    "options": [
+      "print(\"She said 'Hi'\")",
+      "print('She said \"Hi\"')",
+      "Both options above",
+      "None of the options"
+    ]
   },
   "basic_13": {
     "title": "Invisible Code",
@@ -107,7 +137,7 @@
   },
   "boss_battle_1": {
     "title": "The Portal Guardian",
-    "prompt": "Use two print() commands to greet me and tell me your age! Example: \"Olá!\" and \"Tenho 9 anos\"",
+    "prompt": "Use two print() commands to greet me and tell me your age! Example: \"Hello!\" and \"I am 9 years old\"",
     "explanation": "The Portal Guardian protects the exit. He only lets through those who speak his language (Python)!",
     "bossName": "Guardian Printus"
   }

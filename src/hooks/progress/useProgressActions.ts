@@ -2,6 +2,7 @@ import { useCallback } from 'react';
 import type { UserProgress, UserAnswer, Difficulty, UserData } from '../../types/question';
 import { updateProgress } from '../../firebase/firestore';
 import { calculateAttemptResult } from '../../utils/progressLogic';
+import i18n from '../../i18n';
 import { GUEST_PROGRESS_KEY } from './useProgressStore';
 
 interface UseProgressActionsProps {
@@ -85,7 +86,7 @@ export function useProgressActions({
             await loadAllProgress();
 
             // Define o erro DEPOIS de recarregar (pois loadAllProgress limpa o erro)
-            const message = err instanceof Error ? err.message : 'Erro ao salvar progresso';
+            const message = err instanceof Error ? err.message : i18n.t('errors.saveProgress', { ns: 'common', defaultValue: 'Erro ao salvar progresso' });
             setError(message);
         }
     }, [userData, isGuest, allProgress, loadAllProgress, updateUserData, refreshUserData, setAllProgress, setError]);

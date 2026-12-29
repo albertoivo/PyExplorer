@@ -144,7 +144,7 @@ export function CertificateGenerator({ studentName, completionDate }: Certificat
                     }}
                     className="download-btn share-btn"
                 >
-                    📤 {t('evolution.share', 'Compartilhar')}
+                    📤 {t('certificate.share', 'Compartilhar')}
                 </button>
             </div>
         </div>

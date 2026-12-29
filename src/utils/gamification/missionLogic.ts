@@ -3,8 +3,41 @@ import type {
     LevelInfo,
     Mission
 } from '../../types/gamification';
+import type { TFunction } from 'i18next';
+import i18n from '../../i18n';
 import { getLevelFromXP, ENDGAME_MISSIONS, generateDailyMissions, generateWeeklyMissions } from '../../data/gamificationData';
 import { getLocalDateStr } from '../gamificationUtils';
+
+/**
+ * Resolves localized title and description for a mission, including `_review` missions.
+ */
+export function getLocalizedMissionText(
+    mission: Mission,
+    t: TFunction<'gamification'>
+): { title: string; description: string } {
+    const isReview = mission.id.endsWith('_review');
+    const lookupKey = mission.translationKey || (isReview ? mission.id.replace('_review', '') : mission.id);
+    const baseTitle = t(`missions.items.${lookupKey}.title`, mission.title.replace(/^Revisão:\s*/, ''));
+    const baseDescription = t(
+        `missions.items.${lookupKey}.description`,
+        mission.description.replace(/\s*\(Prática\)$/, '')
+    );
+
+    if (isReview) {
+        return {
+            title: t('missions.reviewTitle', { title: baseTitle, defaultValue: `Revisão: ${baseTitle}` }),
+            description: t('missions.reviewDescription', {
+                description: baseDescription,
+                defaultValue: `${baseDescription} (Prática)`,
+            }),
+        };
+    }
+
+    return {
+        title: baseTitle,
+        description: baseDescription,
+    };
+}
 
 export function checkDailyAndWeeklyReset(data: UserGamification): UserGamification | null {
     const today = new Date();
@@ -261,7 +294,10 @@ export function updateMissionProgress(
 
         if (newProgress >= missionDef.targetValue) {
             // AUTO-CLAIM LOGIC
-            completedMissions.push(missionDef.title);
+            const localizedTitle = missionDef.translationKey
+                ? i18n.t(`missions.items.${missionDef.translationKey}.title`, { ns: 'gamification', defaultValue: missionDef.title })
+                : missionDef.title;
+            completedMissions.push(localizedTitle);
             totalStars += missionDef.starsReward;
             totalXP += missionDef.xpReward;
 

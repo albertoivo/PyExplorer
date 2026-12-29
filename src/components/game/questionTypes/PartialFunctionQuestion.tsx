@@ -56,21 +56,20 @@ export function PartialFunctionQuestion({
             };
 
             if (typedResult.hasError) {
-                setOutput(typedResult.stderr || 'Erro desconhecido');
+                setOutput(typedResult.stderr || t('parsons.unknownError', 'Erro desconhecido'));
                 onAnswer(false, code);
             } else {
                 const allPassed = typedResult.allTestsPassed ?? false;
 
                 let outputText = typedResult.stdout || '';
                 if (typedResult.testResults) {
-                    outputText += '\n\n📊 Resultados dos Testes:\n';
+                    outputText += `\n\n${t('question.testResultsHeader', '📊 Resultados dos Testes:')}\n`;
                     typedResult.testResults.forEach((test, i) => {
-                        const icon = test.passed ? '✅' : '❌';
-                        outputText += `${icon} Teste ${i + 1}: ${test.passed ? 'Passou!' : 'Falhou'}\n`;
+                        outputText += `${test.passed ? t('question.testItemPassed', { num: i + 1, defaultValue: '✅ Teste {{num}}: Passou!' }) : t('question.testItemFailed', { num: i + 1, defaultValue: '❌ Teste {{num}}: Falhou' })}\n`;
                         if (!test.passed) {
-                            outputText += `   Entrada: ${JSON.stringify(test.input)}\n`;
-                            outputText += `   Esperado: ${JSON.stringify(test.expectedOutput)}\n`;
-                            outputText += `   Obtido: ${JSON.stringify(test.actualOutput)}\n`;
+                            outputText += `   ${t('question.testInput', 'Entrada:')} ${JSON.stringify(test.input)}\n`;
+                            outputText += `   ${t('question.testExpected', 'Esperado:')} ${JSON.stringify(test.expectedOutput)}\n`;
+                            outputText += `   ${t('question.testActual', 'Obtido:')} ${JSON.stringify(test.actualOutput)}\n`;
                         }
                     });
                 }
@@ -79,8 +78,8 @@ export function PartialFunctionQuestion({
                 onAnswer(allPassed, code);
             }
         } catch (err) {
-            const message = err instanceof Error ? err.message : 'Erro desconhecido';
-            setOutput(`❌ Erro: ${message}`);
+            const message = err instanceof Error ? err.message : t('parsons.unknownError', 'Erro desconhecido');
+            setOutput(t('parsons.error', { defaultValue: '❌ Erro: {{message}}', message }));
             onAnswer(false, code);
         } finally {
             setIsRunning(false);
@@ -98,7 +97,7 @@ export function PartialFunctionQuestion({
             />
 
             <div className="question-hint">
-                {t('question.hint', '💡 Dica:')} {t('engine.readonlySub', 'Complete apenas as partes faltantes do código.')}
+                {t('question.hint', '💡 Dica:')} {t('question.partialHint', 'Complete apenas as partes faltantes do código.')}
             </div>
 
             <div className="question-editor-container">

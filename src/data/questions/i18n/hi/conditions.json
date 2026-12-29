@@ -53,7 +53,7 @@
   "cond_not_1": {
     "title": "not से उलटना",
     "prompt": "\"not\" ऑपरेटर शर्त के मान को उलट देता है। यदि कुछ True है, तो not उसे False बना देता है।",
-    "explanation": "not सब उलट देता है! not True = False, not False = True। 🔄"
+    "explanation": "not सब उलट देता है! not True = False, not False = True होता है। 🔄"
   },
   "cond_in_1": {
     "title": "सूची में है या नहीं जाँचना",

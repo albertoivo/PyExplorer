@@ -1,6 +1,7 @@
 import { useState, useCallback, useMemo } from 'react';
 import type { ReactNode } from 'react';
 import type { User } from 'firebase/auth';
+import i18n from '../i18n';
 import { logOut } from '../firebase/auth';
 import { saveUser, getUser } from '../firebase/firestore';
 import type { UserData } from '../types/question';
@@ -53,7 +54,7 @@ export function AuthProvider({ children }: AuthProviderProps) {
                 await logOut();
             }
         } catch (err) {
-            const message = err instanceof Error ? err.message : 'Erro ao sair';
+            const message = err instanceof Error ? err.message : i18n.t('errors.logoutFailed', { ns: 'auth', defaultValue: 'Erro ao sair' });
             setError(message);
         }
     }, [isGuest]);

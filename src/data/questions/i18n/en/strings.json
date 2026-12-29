@@ -119,8 +119,8 @@
   },
   "strings_14": {
     "title": "Word Train",
-    "prompt": "Join the list `[\"choo\", \"choo\"]` with \"-\" to make a train:",
-    "explanation": "`join` is the glue! It uses the dash \"-\" to glue the wagons and become \"choo-choo\". All aboard! 🚂"
+    "prompt": "Join the list `[\"piu\", \"i\"]` with \"-\" to make a train:",
+    "explanation": "`join` is the glue! It uses the dash \"-\" to glue the wagons and become \"piu-i\". All aboard! 🚂"
   },
   "strings_15": {
     "title": "Counting Letters",

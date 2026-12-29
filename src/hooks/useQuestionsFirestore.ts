@@ -9,7 +9,7 @@ import { resolveQuestion } from '../data/questions/localize';
  * Sincroniza automaticamente questões novas e carrega do Firestore
  */
 export function useQuestionsFirestore() {
-    const { i18n } = useTranslation();
+    const { i18n, t } = useTranslation('common');
     const [localizedQuestions, setLocalizedQuestions] = useState<LocalizedQuestionDocument[]>([]);
     const questions = useMemo(
         () => localizedQuestions.map(q => resolveQuestion(q, i18n.language)),
@@ -43,13 +43,13 @@ export function useQuestionsFirestore() {
             setLocalizedQuestions(data);
             setSource(data.length > 0 ? 'firestore' : 'local');
         } catch (err) {
-            const message = err instanceof Error ? err.message : 'Erro ao carregar questões';
+            const message = err instanceof Error ? err.message : t('errors.loadQuestions', 'Erro ao carregar questões');
             setError(message);
             console.error('Erro ao carregar questões:', err);
         } finally {
             setLoading(false);
         }
-    }, []);
+    }, [t]);
 
     /**
      * Força re-sincronização

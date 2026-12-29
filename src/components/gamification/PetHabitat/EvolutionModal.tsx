@@ -40,6 +40,7 @@ export function EvolutionModal() {
         : pet?.name?.toLowerCase() === 'mascote bebê'
         ? t('petHabitat.defaultBabyName', 'Mascote Bebê')
         : pet?.name;
+    const translatedPetType = t(`petHabitat.types.${pet.type}`, { defaultValue: pet.type });
 
     return (
         <div className="evolution-modal-overlay">
@@ -63,7 +64,7 @@ export function EvolutionModal() {
 
                     <div className="evolution-modal__details">
                         <h3>{translatedPetName}</h3>
-                        <p className="evolution-type">{t('evolution.type', { defaultValue: 'Tipo: {{type}}',  type: pet.type.toUpperCase() })}</p>
+                        <p className="evolution-type">{t('evolution.type', { defaultValue: 'Tipo: {{type}}', type: translatedPetType })}</p>
                     </div>
                 </div>
 
@@ -76,7 +77,7 @@ export function EvolutionModal() {
                         onClick={() => {
                             const shareData = {
                                 title: t('evolution.shareTitle', 'PyExplorer - Meu Mascote Evoluiu!'),
-                                text: t('evolution.shareText', { defaultValue: 'Meu mascote {{name}} evoluiu para o tipo {{type}} no PyExplorer! Venha aprender Python jogando!',  name: translatedPetName, type: pet.type.toUpperCase() }),
+                                text: t('evolution.shareText', { defaultValue: 'Meu mascote {{name}} evoluiu para o tipo {{type}} no PyExplorer! Venha aprender Python jogando!', name: translatedPetName, type: translatedPetType }),
                                 url: window.location.origin
                             };
                             if (navigator.share) {

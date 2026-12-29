@@ -1,4 +1,5 @@
 import { lazy, Suspense } from 'react';
+import { useTranslation } from 'react-i18next';
 import './PythonEditor.css';
 
 interface PythonEditorProps {
@@ -17,12 +18,13 @@ interface PythonEditorProps {
 const LazyPythonEditorComponent = lazy(() => import('./PythonEditorComponent'));
 
 function PythonEditor(props: PythonEditorProps) {
+    const { t } = useTranslation('common');
     return (
         <Suspense fallback={
             <div className={`python-editor ${props.disabled ? 'python-editor--disabled' : ''}`} style={{ height: props.height || '300px' }}>
                 <div className="python-editor__loading">
                     <div className="python-editor__loading-spinner"></div>
-                    <span>Carregando editor...</span>
+                    <span>{t('editor.loading', 'Carregando editor...')}</span>
                 </div>
             </div>
         }>

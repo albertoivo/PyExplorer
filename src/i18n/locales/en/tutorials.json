@@ -1,6 +1,6 @@
 {
   "basic_commands": {
-    "title": "Welcome to Python! \ud83d\udc0d",
+    "title": "Welcome to Python! 🐍",
     "description": "Learn your first commands and start programming!",
     "keyConcepts": [
       "print()",
@@ -36,7 +36,7 @@
     ]
   },
   "numbers": {
-    "title": "Magic Calculator \ud83d\udd22",
+    "title": "Magic Calculator 🔢",
     "description": "Learn to perform incredible calculations with Python!",
     "keyConcepts": [
       "operations",
@@ -67,7 +67,7 @@
       },
       {
         "title": "Power: The Super Power!",
-        "content": "Use ** to raise a number to a power. 2 ** 3 means 2 \u00d7 2 \u00d7 2!"
+        "content": "Use ** to raise a number to a power. 2 ** 3 means 2 × 2 × 2!"
       },
       {
         "title": "Math Wizard!",
@@ -76,7 +76,7 @@
     ]
   },
   "variables": {
-    "title": "Magic Boxes \ud83d\udce6",
+    "title": "Magic Boxes 📦",
     "description": "Learn to store information to use later!",
     "keyConcepts": [
       "variables",
@@ -127,7 +127,7 @@
     ]
   },
   "conditions": {
-    "title": "Making Choices \ud83d\udd00",
+    "title": "Making Choices 🔀",
     "description": "Learn to make the computer make decisions!",
     "keyConcepts": [
       "if",
@@ -146,7 +146,7 @@
       },
       {
         "title": "The if Command",
-        "content": "if means \"se\" in Portuguese. We use it to ask questions and run code only if the answer is true."
+        "content": "We use if to ask questions and run code only when the condition is true."
       },
       {
         "title": "Comparing Values",
@@ -183,7 +183,7 @@
     ]
   },
   "loops": {
-    "title": "Repeating Magic \ud83d\udd04",
+    "title": "Repeating Magic 🔄",
     "description": "Learn to repeat commands without writing everything again!",
     "keyConcepts": [
       "for",
@@ -203,7 +203,7 @@
       },
       {
         "title": "Understanding range()",
-        "content": "range(5) generates numbers from 0 to 4 (5 numbers). range(1, 6) generates from 1 to 5. The last number never enters!"
+        "content": "range(5) generates numbers from 0 to 4 (5 numbers). range(1, 6) generates from 1 to 5. The last number is never included!"
       },
       {
         "title": "Looping through Lists",
@@ -228,7 +228,7 @@
     ]
   },
   "lists": {
-    "title": "Organizing Everything \ud83d\udcdc",
+    "title": "Organizing Everything 📜",
     "description": "Learn to store many things in a single list!",
     "keyConcepts": [
       "list",
@@ -279,7 +279,7 @@
     ]
   },
   "functions": {
-    "title": "Your Own Magic \u2728",
+    "title": "Your Own Magic ✨",
     "description": "Learn to create reusable functions!",
     "keyConcepts": [
       "def",
@@ -324,7 +324,7 @@
     ]
   },
   "strings": {
-    "title": "Master of Words \ud83d\udcdd",
+    "title": "Master of Words 📝",
     "description": "Learn to manipulate texts like a pro!",
     "keyConcepts": [
       "string",
@@ -370,7 +370,7 @@
     ]
   },
   "user_input": {
-    "title": "Talking to the User \ud83c\udfa4",
+    "title": "Talking to the User 🎤",
     "description": "Learn to make interactive programs!",
     "keyConcepts": [
       "input()",
@@ -407,7 +407,7 @@
     ]
   },
   "dictionaries": {
-    "title": "Magic Phonebook \ud83d\udcda",
+    "title": "Magic Phonebook 📚",
     "description": "Learn to organize data with keys and values!",
     "keyConcepts": [
       "dictionary",
@@ -423,7 +423,7 @@
       },
       {
         "title": "Keys and Values",
-        "content": "Each information in the dictionary has a key (the name) and a value (the information)."
+        "content": "Each entry in a dictionary has a key (the name) and a value (the information)."
       },
       {
         "title": "Accessing Values",
@@ -444,7 +444,7 @@
     ]
   },
   "error_handling": {
-    "title": "Hunting Bugs! \ud83d\udee1\ufe0f",
+    "title": "Hunting Bugs! 🛡️",
     "description": "Learn to protect your programs against errors!",
     "keyConcepts": [
       "try",
@@ -481,7 +481,7 @@
     ]
   },
   "files": {
-    "title": "Files of Knowledge \ud83d\udcc2",
+    "title": "Files of Knowledge 📂",
     "description": "Learn to read and write real text files!",
     "keyConcepts": [
       "open()",
@@ -510,7 +510,7 @@
     ]
   },
   "modules": {
-    "title": "Module Bazaar \ud83e\uddf0",
+    "title": "Module Bazaar 🧰",
     "description": "Import superpowers and ready-made tools!",
     "keyConcepts": [
       "import",
@@ -538,7 +538,7 @@
     ]
   },
   "oop_basics": {
-    "title": "The Art of Objects \ud83e\uddd9\u200d\u2642\ufe0f",
+    "title": "The Art of Objects 🧙‍♂️",
     "description": "Create molds and characters with Classes and Objects!",
     "keyConcepts": [
       "class",
@@ -567,7 +567,7 @@
     ]
   },
   "pythonic": {
-    "title": "Magic Shortcuts \u26a1",
+    "title": "Magic Shortcuts ⚡",
     "description": "Write clean, fast, and powerful code!",
     "keyConcepts": [
       "list comprehension",
@@ -590,7 +590,7 @@
     ]
   },
   "turtle_art": {
-    "title": "Art & Turtle Studio \ud83c\udfa8",
+    "title": "Art & Turtle Studio 🎨",
     "description": "Draw geometric shapes and animations on the screen!",
     "keyConcepts": [
       "turtle",
@@ -615,7 +615,7 @@
     ]
   },
   "data_science": {
-    "title": "Data & AI Lab \ud83e\udd16",
+    "title": "Data & AI Lab 🤖",
     "description": "Analyze statistics and discover intelligence in data!",
     "keyConcepts": [
       "statistics",
@@ -626,7 +626,7 @@
     "steps": [
       {
         "title": "The Power of Data",
-        "content": "Artificial Intelligence learns by analyzing millions of data. In Python, we use functions like sum(), max(), min(), and len()."
+        "content": "Artificial Intelligence learns by analyzing millions of data points. In Python, we use functions like sum(), max(), min(), and len()."
       },
       {
         "title": "Calculating the Average",
@@ -639,7 +639,7 @@
     ]
   },
   "web_api": {
-    "title": "The Internet Web & APIs \ud83c\udf10",
+    "title": "The Internet Web & APIs 🌐",
     "description": "Connect your code to live real-world data!",
     "keyConcepts": [
       "API",

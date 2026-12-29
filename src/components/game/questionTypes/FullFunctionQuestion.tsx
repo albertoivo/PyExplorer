@@ -82,30 +82,30 @@ export function FullFunctionQuestion({
 
                 let outputText = typedResult.stdout || '';
                 if (typedResult.testResults) {
-                    outputText += '\n\n📊 Resultados dos Testes:\n';
+                    outputText += `\n\n${t('question.testResultsHeader', '📊 Resultados dos Testes:')}\n`;
                     outputText += `━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n`;
                     typedResult.testResults.forEach((test, i) => {
                         const icon = test.passed ? '✅' : '❌';
-                        outputText += `\n${icon} Teste ${i + 1}:\n`;
-                        outputText += `   📥 Entrada: ${formatTestInputArgs(test.input)}\n`;
-                        outputText += `   📤 Esperado: ${JSON.stringify(test.expectedOutput)}\n`;
+                        outputText += `\n${icon} ${t('question.testItemLabel', { num: i + 1, defaultValue: 'Teste {{num}}:' })}\n`;
+                        outputText += `   📥 ${t('question.testInput', 'Entrada:')} ${formatTestInputArgs(test.input)}\n`;
+                        outputText += `   📤 ${t('question.testExpected', 'Esperado:')} ${JSON.stringify(test.expectedOutput)}\n`;
                         if (!test.passed) {
-                            outputText += `   ❌ Obtido: ${JSON.stringify(test.actualOutput)}\n`;
+                            outputText += `   ❌ ${t('question.testActual', 'Obtido:')} ${JSON.stringify(test.actualOutput)}\n`;
                             if (test.error) {
-                                outputText += `   ⚠️ Erro: ${test.error}\n`;
+                                outputText += `   ⚠️ ${t('question.testError', 'Erro:')} ${test.error}\n`;
                             }
                         }
                     });
                     outputText += `\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n`;
-                    outputText += `📈 Resultado Final: ${passed}/${total} testes passaram!\n`;
+                    outputText += `${t('question.testFinalResult', { passed, total, defaultValue: '📈 Resultado Final: {{passed}}/{{total}} testes passaram!' })}\n`;
                 }
 
                 setOutput(outputText);
                 onAnswer(allPassed, code);
             }
         } catch (err) {
-            const message = err instanceof Error ? err.message : 'Erro desconhecido';
-            setOutput(`❌ Erro: ${message}`);
+            const message = err instanceof Error ? err.message : t('parsons.unknownError', 'Erro desconhecido');
+            setOutput(t('parsons.error', { defaultValue: '❌ Erro: {{message}}', message }));
             setTestsPassed(0);
             setTotalTests(question.tests?.length || 0);
             onAnswer(false, code);
@@ -183,7 +183,7 @@ export function FullFunctionQuestion({
                     {!ready && <span className="editor-loading">{t('question.loadingPython', 'Carregando Python...')}</span>}
                     {totalTests > 0 && (
                         <span className={`editor-tests-badge ${testsPassed === totalTests ? 'editor-tests-badge--passed' : ''}`}>
-                            {testsPassed}/{totalTests} {t('sagaBanner.questions', 'testes')}
+                            {testsPassed}/{totalTests} {t('question.testsCount', 'testes')}
                         </span>
                     )}
                 </div>

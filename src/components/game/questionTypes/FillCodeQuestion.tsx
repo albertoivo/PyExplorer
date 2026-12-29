@@ -60,13 +60,12 @@ export function FillCodeQuestion({
 
                 let outputText = typedResult.stdout || '';
                 if (typedResult.testResults) {
-                    outputText += '\n\n📊 Resultados dos Testes:\n';
+                    outputText += `\n\n${t('question.testResultsHeader', '📊 Resultados dos Testes:')}\n`;
                     typedResult.testResults.forEach((test, i) => {
-                        const icon = test.passed ? '✅' : '❌';
-                        outputText += `${icon} Teste ${i + 1}: ${test.passed ? 'Passou!' : 'Falhou'}\n`;
+                        outputText += `${test.passed ? t('question.testItemPassed', { num: i + 1, defaultValue: '✅ Teste {{num}}: Passou!' }) : t('question.testItemFailed', { num: i + 1, defaultValue: '❌ Teste {{num}}: Falhou' })}\n`;
                         if (!test.passed) {
-                            outputText += `   Esperado: ${JSON.stringify(test.expectedOutput)}\n`;
-                            outputText += `   Obtido: ${JSON.stringify(test.actualOutput)}\n`;
+                            outputText += `   ${t('question.testExpected', 'Esperado:')} ${JSON.stringify(test.expectedOutput)}\n`;
+                            outputText += `   ${t('question.testActual', 'Obtido:')} ${JSON.stringify(test.actualOutput)}\n`;
                         }
                     });
                 }
@@ -75,8 +74,8 @@ export function FillCodeQuestion({
                 onAnswer(allPassed, code);
             }
         } catch (err) {
-            const message = err instanceof Error ? err.message : 'Erro desconhecido';
-            setOutput(`❌ Erro: ${message}`);
+            const message = err instanceof Error ? err.message : t('parsons.unknownError', 'Erro desconhecido');
+            setOutput(t('parsons.error', { defaultValue: '❌ Erro: {{message}}', message }));
             onAnswer(false, code);
         } finally {
             setIsRunning(false);

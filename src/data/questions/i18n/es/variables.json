@@ -43,7 +43,7 @@
   "var_type_1": {
     "title": "Tipos de Datos",
     "prompt": "¿Cuáles son los 4 tipos básicos de datos en Python?",
-    "explanation": "¡Python tiene 4 tipos básicos: int (enteros como 10), str (textos como \"Olá\"), float (decimales como 3.14) y bool (True o False)! 🎯"
+    "explanation": "¡Python tiene 4 tipos básicos: int (enteros como 10), str (textos como \"Hola\"), float (decimales como 3.14) y bool (True o False)! 🎯"
   },
   "var_type_int": {
     "title": "Convirtiendo en Número",
@@ -68,7 +68,7 @@
   "var_type_check": {
     "title": "Descubriendo el Tipo",
     "prompt": "¿Qué función usamos para descubrir el tipo de una variable?",
-    "explanation": "¡type() revela el tipo! type(10) dice \"int\", type(\"oi\") dice \"str\". Es como preguntar: \"¿Qué tipo de cosa eres?\" 🔍"
+    "explanation": "¡type() revela el tipo! type(10) dice \"int\", type(\"hola\") dice \"str\". Es como preguntar: \"¿Qué tipo de cosa eres?\" 🔍"
   },
   "var_8": {
     "title": "Texto a Decimal",

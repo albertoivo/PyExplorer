@@ -4,6 +4,7 @@ import { signIn, signUp, resetPassword } from '../../firebase/auth';
 import { saveUser } from '../../firebase/firestore';
 import { createDefaultUserData } from '../../utils/auth/authUtils';
 import { translateFirebaseError } from '../../utils/errorTranslations';
+import i18n from '../../i18n';
 import type { UserData } from '../../types/question';
 
 export function useEmailAuth(
@@ -17,7 +18,7 @@ export function useEmailAuth(
         try {
             await signIn(email.trim(), password);
         } catch (err) {
-            const message = err instanceof Error ? err.message : 'Erro ao fazer login';
+            const message = err instanceof Error ? err.message : i18n.t('errors.loginFailed', { ns: 'auth', defaultValue: 'Erro ao fazer login' });
             setError(translateFirebaseError(message));
         } finally {
             setLoading(false);
@@ -40,7 +41,7 @@ export function useEmailAuth(
             await saveUser(newUserData);
             setUserData(newUserData);
         } catch (err) {
-            const message = err instanceof Error ? err.message : 'Erro ao criar conta';
+            const message = err instanceof Error ? err.message : i18n.t('errors.registerFailed', { ns: 'auth', defaultValue: 'Erro ao criar conta' });
             setError(translateFirebaseError(message));
         } finally {
             setLoading(false);
@@ -52,7 +53,7 @@ export function useEmailAuth(
         try {
             await resetPassword(email.trim());
         } catch (err) {
-            const message = err instanceof Error ? err.message : 'Erro ao enviar email';
+            const message = err instanceof Error ? err.message : i18n.t('errors.resetEmailFailed', { ns: 'auth', defaultValue: 'Erro ao enviar email' });
             setError(translateFirebaseError(message));
             throw err;
         }

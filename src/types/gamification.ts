@@ -116,6 +116,7 @@ export type MissionStatus = 'active' | 'completed' | 'claimed';
 
 export interface Mission {
     id: string;
+    translationKey?: string;
     type: MissionType;
     title: string;
     description: string;

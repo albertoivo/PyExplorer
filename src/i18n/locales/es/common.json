@@ -1,186 +1,200 @@
 {
-    "nav": {
-        "home": "Inicio",
-        "learn": "Aprender",
-        "play": "Jugar",
-        "certificate": "Certificado",
-        "rewards": "Recompensas",
-        "profile": "Perfil",
-        "login": "Iniciar Sesión",
-        "register": "Crear Cuenta",
-        "logout": "Cerrar Sesión",
-        "closeMenu": "Cerrar menú de navegación",
-        "openMenu": "Abrir menú de navegación",
-        "stats": "Estadísticas del jugador",
-        "explorer": "Explorador",
-        "guest": "Invitado",
-        "loading": "Cargando...",
-        "level": "Nivel"
-    },
-    "aria": {
-        "homePage": "Página Principal de PyExplorer",
-        "playerStats": "Estadísticas del jugador",
-        "openMenu": "Abrir menú de navegación",
-        "closeMenu": "Cerrar menú de navegación",
-        "closeModal": "Cerrar modal",
-        "showPassword": "Mostrar contraseña",
-        "hidePassword": "Ocultar contraseña",
-        "skipToContent": "Saltar al contenido principal",
-        "footerNav": "Navegación de pie de página",
-        "levelProgress": "Progreso del nivel",
-        "accessProfile": "Acceder al Perfil",
-        "viewLesson": "Ver Lección Explicativa",
-        "reviewFlashcards": "Repasar con Flashcards",
-        "moveUp": "Mover bloque arriba",
-        "moveDown": "Mover bloque abajo",
-        "indentLeft": "Disminuir sangría",
-        "indentRight": "Aumentar sangría",
-        "selectLanguage": "Seleccionar idioma"
-    },
-    "loading": "Cargando...",
-    "level": "Nivel",
-    "levelShort": "Niv.",
+  "nav": {
+    "home": "Inicio",
+    "learn": "Aprender",
+    "play": "Jugar",
+    "certificate": "Certificado",
+    "rewards": "Recompensas",
+    "profile": "Perfil",
+    "login": "Iniciar Sesión",
+    "register": "Crear Cuenta",
+    "logout": "Cerrar Sesión",
+    "closeMenu": "Cerrar menú de navegación",
+    "openMenu": "Abrir menú de navegación",
+    "stats": "Estadísticas del jugador",
+    "explorer": "Explorador",
     "guest": "Invitado",
-    "diamonds": "Diamantes disponibles",
-    "streak": "Racha diaria",
-    "footer": {
-        "tagline": "¡Aprende Python de forma divertida!",
-        "learnSection": "Aprender",
-        "tutorials": "📚 Tutoriales & Artículos",
-        "pythonForKids": "👨‍👩‍👧‍👦 Python para Niños",
-        "learnPlaying": "🎮 Aprender Jugando",
-        "playNow": "🚀 Jugar Ahora",
-        "aboutSection": "Acerca de",
-        "theProject": "El Proyecto",
-        "achievements": "🏆 Logros",
-        "supportProject": "💜 Apoya el Proyecto",
-        "copyright": "© {{year}} PyExplorer. Hecho con 💜 para enseñar programación.",
-        "badgeEducational": "🎓 Educativo",
-        "badgeSafe": "🔒 Seguro para niños",
-        "badgeFree": "🆓 100% Gratis"
+    "loading": "Cargando...",
+    "level": "Nivel"
+  },
+  "aria": {
+    "homePage": "Página Principal de PyExplorer",
+    "playerStats": "Estadísticas del jugador",
+    "openMenu": "Abrir menú de navegación",
+    "closeMenu": "Cerrar menú de navegación",
+    "closeModal": "Cerrar modal",
+    "showPassword": "Mostrar contraseña",
+    "hidePassword": "Ocultar contraseña",
+    "skipToContent": "Saltar al contenido principal",
+    "footerNav": "Navegación de pie de página",
+    "levelProgress": "Progreso del nivel",
+    "accessProfile": "Acceder al Perfil",
+    "viewLesson": "Ver Lección Explicativa",
+    "reviewFlashcards": "Repasar con Flashcards",
+    "moveUp": "Mover bloque arriba",
+    "moveDown": "Mover bloque abajo",
+    "indentLeft": "Disminuir sangría",
+    "indentRight": "Aumentar sangría",
+    "selectLanguage": "Seleccionar idioma"
+  },
+  "loading": "Cargando...",
+  "level": "Nivel",
+  "levelShort": "Niv.",
+  "guest": "Invitado",
+  "diamonds": "Diamantes disponibles",
+  "streak": "Racha diaria",
+  "footer": {
+    "tagline": "¡Aprende Python de forma divertida!",
+    "learnSection": "Aprender",
+    "tutorials": "📚 Tutoriales & Artículos",
+    "pythonForKids": "👨‍👩‍👧‍👦 Python para Niños",
+    "learnPlaying": "🎮 Aprender Jugando",
+    "playNow": "🚀 Jugar Ahora",
+    "aboutSection": "Acerca de",
+    "theProject": "El Proyecto",
+    "achievements": "🏆 Logros",
+    "supportProject": "💜 Apoya el Proyecto",
+    "copyright": "© {{year}} PyExplorer. Hecho con 💜 para enseñar programación.",
+    "badgeEducational": "🎓 Educativo",
+    "badgeSafe": "🔒 Seguro para niños",
+    "badgeFree": "🆓 100% Gratis"
+  },
+  "guestMode": {
+    "playAsGuest": "👤 Jugar como Invitado",
+    "note": "💡 En modo invitado, tu progreso solo se guarda en este dispositivo"
+  },
+  "guestNames": {
+    "adjectives": [
+      "Veloz",
+      "Listo",
+      "Curioso",
+      "Valiente",
+      "Sabio",
+      "Alegre"
+    ],
+    "nouns": [
+      "Viajero",
+      "Explorador",
+      "Aventurero",
+      "Científico",
+      "Mago",
+      "Ninja"
+    ]
+  },
+  "readTime": "⏱️ {{minutes}} min de lectura",
+  "categories": {
+    "beginner": "🌱 Principiante",
+    "intermediate": "📈 Intermedio",
+    "tips": "💡 Consejo",
+    "parents": "👪 Para Padres"
+  },
+  "or": "o",
+  "orUseEmail": "o usa tu correo",
+  "result": {
+    "success": "Resultado: Éxito",
+    "tryAgain": "Resultado: Inténtalo de nuevo"
+  },
+  "mascot": {
+    "name": "Pythoninho",
+    "ariaLabel": "Mascota Pythoninho: {{mood}}. {{state}}",
+    "clickToInteract": "Haz clic para interactuar",
+    "saying": "Diciendo: {{msg}}",
+    "moods": {
+      "idle": "¡Hola! ¡Estoy aquí para ayudarte!",
+      "happy": "¡Eso es! ¡Lo estás haciendo genial!",
+      "excited": "¡INCREÍBLE! ¡Eres genial!",
+      "thinking": "Mmm, déjame pensar...",
+      "confused": "¡Ups! No fue del todo así...",
+      "encouraging": "¡Tú puedes! ¡Inténtalo de nuevo!",
+      "celebrating": "¡FELICIDADES! ¡Eres un campeón!",
+      "sleeping": "Zzz...",
+      "waving": "¡Bienvenido de nuevo!"
     },
-    "guestMode": {
-        "playAsGuest": "👤 Jugar como Invitado",
-        "note": "💡 En modo invitado, tu progreso solo se guarda en este dispositivo"
+    "moodNames": {
+      "idle": "Neutral",
+      "happy": "Feliz",
+      "excited": "Emocionado",
+      "thinking": "Pensando",
+      "confused": "Confundido",
+      "encouraging": "Alentador",
+      "celebrating": "Celebrando",
+      "sleeping": "Durmiendo",
+      "waving": "Saludando"
     },
-    "guestNames": {
-        "adjectives": [
-            "Veloz",
-            "Listo",
-            "Curioso",
-            "Valiente",
-            "Sabio",
-            "Alegre"
-        ],
-        "nouns": [
-            "Viajero",
-            "Explorador",
-            "Aventurero",
-            "Científico",
-            "Mago",
-            "Ninja"
-        ]
-    },
-    "readTime": "⏱️ {{minutes}} min de lectura",
-    "categories": {
-        "beginner": "🌱 Principiante",
-        "intermediate": "📈 Intermedio",
-        "tips": "💡 Consejo",
-        "parents": "👪 Para Padres"
-    },
-    "or": "o",
-    "orUseEmail": "o usa tu correo",
-    "result": {
-        "success": "Resultado: Éxito",
-        "tryAgain": "Resultado: Inténtalo de nuevo"
-    },
-    "mascot": {
-        "name": "Pythoninho",
-        "ariaLabel": "Mascota Pythoninho: {{mood}}. {{state}}",
-        "clickToInteract": "Haz clic para interactuar",
-        "saying": "Diciendo: {{msg}}",
-        "moods": {
-            "idle": "¡Hola! ¡Estoy aquí para ayudarte!",
-            "happy": "¡Eso es! ¡Lo estás haciendo genial!",
-            "excited": "¡INCREÍBLE! ¡Eres genial!",
-            "thinking": "Mmm, déjame pensar...",
-            "confused": "¡Ups! No fue del todo así...",
-            "encouraging": "¡Tú puedes! ¡Inténtalo de nuevo!",
-            "celebrating": "¡FELICIDADES! ¡Eres un campeón!",
-            "sleeping": "Zzz...",
-            "waving": "¡Bienvenido de nuevo!"
-        },
-        "moodNames": {
-            "idle": "Neutral",
-            "happy": "Feliz",
-            "excited": "Emocionado",
-            "thinking": "Pensando",
-            "confused": "Confundido",
-            "encouraging": "Alentador",
-            "celebrating": "Celebrando",
-            "sleeping": "Durmiendo",
-            "waving": "Saludando"
-        },
-        "messages": {
-            "correct": [
-                "¡Eso es! ¡Bien hecho!",
-                "¡Perfecto! ¡Eres increíble!",
-                "¡Diste en el clavo! 🎯",
-                "¡Lo estás bordando!",
-                "¡Excelente trabajo!",
-                "¡Guau! ¡Muy bien!",
-                "¡Impresionante! 🌟",
-                "¡Eres un genio!"
-            ],
-            "incorrect": [
-                "¡No te rindas! ¡Tú puedes!",
-                "¡Casi! ¡Inténtalo de nuevo!",
-                "¡Equivocarse es parte del camino! ¡Vamos!",
-                "¡Estás aprendiendo! 💪",
-                "¡No te preocupes, prueba otra vez!",
-                "¡La práctica hace al maestro!",
-                "¡Sé que puedes lograrlo!"
-            ],
-            "celebrate": [
-                "¡FELICIDADES! ¡Eres increíble! 🎉",
-                "¡Qué gran logro! ¡Sigue así!",
-                "¡Estás arrasando! 🏆",
-                "¡Fantástico! ¡Eres genial!"
-            ],
-            "idle": [
-                "¡Aquí estoy si me necesitas!",
-                "¿Aprendemos juntos?",
-                "¡Python es genial!",
-                "¿Disfrutando del juego? 🐍"
-            ],
-            "hint": [
-                "Piensa con calma...",
-                "Pista: ¡lee la pregunta de nuevo!",
-                "¡Ya sabes la respuesta!",
-                "¡Confía en ti!"
-            ]
-        }
-    },
-    "player": "Jugador",
-    "offline": {
-        "noConnection": "Sin conexión",
-        "pending": "{{count}} pendientes",
-        "pendingToSync": "{{count}} elementos por sincronizar",
-        "syncing": "Sincronizando...",
-        "syncNow": "Sincronizar",
-        "installApp": "¡Instala la app!",
-        "install": "Instalar",
-        "newVersion": "¡Nueva versión disponible!",
-        "updateAvailable": "¡Nueva versión disponible!",
-        "update": "Actualizar",
-        "updating": "Actualizando...",
-        "offlineReady": "¡App lista para funcionar sin conexión!",
-        "pending_one": "{{count}} pendiente",
-        "pending_other": "{{count}} pendientes",
-        "pendingToSync_one": "{{count}} elemento para sincronizar",
-        "pendingToSync_other": "{{count}} elementos para sincronizar"
-    },
-    "seo": {
-        "defaultDescription": "¡Aprende Python de forma divertida! PyExplorer es un juego educativo GRATUITO para que niños y principiantes aprendan programación."
+    "messages": {
+      "correct": [
+        "¡Eso es! ¡Bien hecho!",
+        "¡Perfecto! ¡Eres increíble!",
+        "¡Diste en el clavo! 🎯",
+        "¡Lo estás bordando!",
+        "¡Excelente trabajo!",
+        "¡Guau! ¡Muy bien!",
+        "¡Impresionante! 🌟",
+        "¡Eres un genio!"
+      ],
+      "incorrect": [
+        "¡No te rindas! ¡Tú puedes!",
+        "¡Casi! ¡Inténtalo de nuevo!",
+        "¡Equivocarse es parte del camino! ¡Vamos!",
+        "¡Estás aprendiendo! 💪",
+        "¡No te preocupes, prueba otra vez!",
+        "¡La práctica hace al maestro!",
+        "¡Sé que puedes lograrlo!"
+      ],
+      "celebrate": [
+        "¡FELICIDADES! ¡Eres increíble! 🎉",
+        "¡Qué gran logro! ¡Sigue así!",
+        "¡Estás arrasando! 🏆",
+        "¡Fantástico! ¡Eres genial!"
+      ],
+      "idle": [
+        "¡Aquí estoy si me necesitas!",
+        "¿Aprendemos juntos?",
+        "¡Python es genial!",
+        "¿Disfrutando del juego? 🐍"
+      ],
+      "hint": [
+        "Piensa con calma...",
+        "Pista: ¡lee la pregunta de nuevo!",
+        "¡Ya sabes la respuesta!",
+        "¡Confía en ti!"
+      ]
     }
+  },
+  "player": "Jugador",
+  "offline": {
+    "noConnection": "Sin conexión",
+    "pending": "{{count}} pendientes",
+    "pendingToSync": "{{count}} elementos por sincronizar",
+    "syncing": "Sincronizando...",
+    "syncNow": "Sincronizar",
+    "installApp": "¡Instala la app!",
+    "install": "Instalar",
+    "newVersion": "¡Nueva versión disponible!",
+    "updateAvailable": "¡Nueva versión disponible!",
+    "update": "Actualizar",
+    "updating": "Actualizando...",
+    "offlineReady": "¡App lista para funcionar sin conexión!",
+    "pending_one": "{{count}} pendiente",
+    "pending_other": "{{count}} pendientes",
+    "pendingToSync_one": "{{count}} elemento para sincronizar",
+    "pendingToSync_other": "{{count}} elementos para sincronizar"
+  },
+  "seo": {
+    "defaultDescription": "¡Aprende Python de forma divertida! PyExplorer es un juego educativo GRATUITO para que niños y principiantes aprendan programación.",
+    "alternateName": "PyExplorer - Aprende Python Jugando",
+    "keywords": "python, programación, niños, juego educativo, aprender a programar",
+    "courseName": "Curso de Python para Niños - PyExplorer"
+  },
+  "editor": {
+    "loading": "Cargando editor..."
+  },
+  "errors": {
+    "saveProgress": "Error al guardar el progreso",
+    "loadProgress": "Error al cargar el progreso",
+    "loadQuestions": "Error al cargar las preguntas",
+    "unknownError": "Error desconocido",
+    "pyodideLoad": "Error al cargar Pyodide",
+    "pyodideScript": "Error al cargar el script de Pyodide"
+  }
 }

@@ -448,6 +448,7 @@ export const LEVELS: LevelInfo[] = [
 // fallow-ignore-next-line unused-export
 export const DAILY_MISSIONS: Omit<Mission, 'id'>[] = [
     {
+        translationKey: 'daily_student',
         type: 'daily',
         title: 'Estudante do Dia',
         description: 'Complete 3 questões hoje',
@@ -458,6 +459,7 @@ export const DAILY_MISSIONS: Omit<Mission, 'id'>[] = [
         xpReward: 50,
     },
     {
+        translationKey: 'daily_sharpshooter',
         type: 'daily',
         title: 'Acertador',
         description: 'Acerte 5 questões seguidas',
@@ -468,6 +470,7 @@ export const DAILY_MISSIONS: Omit<Mission, 'id'>[] = [
         xpReward: 75,
     },
     {
+        translationKey: 'daily_star_hunter',
         type: 'daily',
         title: 'Caçador de Estrelas',
         description: 'Ganhe 30 estrelas hoje',
@@ -478,6 +481,7 @@ export const DAILY_MISSIONS: Omit<Mission, 'id'>[] = [
         xpReward: 40,
     },
     {
+        translationKey: 'daily_basic_explorer',
         type: 'daily',
         title: 'Explorador Básico',
         description: 'Complete 2 questões de Primeiros Passos',
@@ -489,6 +493,7 @@ export const DAILY_MISSIONS: Omit<Mission, 'id'>[] = [
         targetWorld: 'basic_commands',
     },
     {
+        translationKey: 'daily_mathematician',
         type: 'daily',
         title: 'Matemático',
         description: 'Complete 2 questões de Números Mágicos',
@@ -504,6 +509,7 @@ export const DAILY_MISSIONS: Omit<Mission, 'id'>[] = [
 // fallow-ignore-next-line unused-export
 export const WEEKLY_MISSIONS: Omit<Mission, 'id'>[] = [
     {
+        translationKey: 'weekly_marathoner',
         type: 'weekly',
         title: 'Maratonista',
         description: 'Complete 15 questões esta semana',
@@ -514,6 +520,7 @@ export const WEEKLY_MISSIONS: Omit<Mission, 'id'>[] = [
         xpReward: 200,
     },
     {
+        translationKey: 'weekly_conqueror',
         type: 'weekly',
         title: 'Conquistador',
         description: 'Complete um mundo inteiro',
@@ -524,6 +531,7 @@ export const WEEKLY_MISSIONS: Omit<Mission, 'id'>[] = [
         xpReward: 300,
     },
     {
+        translationKey: 'weekly_consistent',
         type: 'weekly',
         title: 'Constante',
         description: 'Jogue 5 dias esta semana',
@@ -534,6 +542,7 @@ export const WEEKLY_MISSIONS: Omit<Mission, 'id'>[] = [
         xpReward: 150,
     },
     {
+        translationKey: 'weekly_star_collector',
         type: 'weekly',
         title: 'Colecionador de Estrelas',
         description: 'Acumule 100 estrelas esta semana',
@@ -544,6 +553,7 @@ export const WEEKLY_MISSIONS: Omit<Mission, 'id'>[] = [
         xpReward: 100,
     },
     {
+        translationKey: 'weekly_max_precision',
         type: 'weekly',
         title: 'Precisão Máxima',
         description: 'Acerte 20 questões seguidas',
@@ -557,6 +567,7 @@ export const WEEKLY_MISSIONS: Omit<Mission, 'id'>[] = [
 
 export const ENDGAME_MISSIONS: Omit<Mission, 'id'>[] = [
     {
+        translationKey: 'endgame_speedrun',
         type: 'endgame',
         title: 'Speedrun',
         description: 'Refaça 3 questões em menos de 45s cada',
@@ -568,6 +579,7 @@ export const ENDGAME_MISSIONS: Omit<Mission, 'id'>[] = [
         xpReward: 300,
     },
     {
+        translationKey: 'endgame_perfect_score',
         type: 'endgame',
         title: 'Gabarito',
         description: 'Melhore seu desempenho em 3 questões antigas',
@@ -578,6 +590,7 @@ export const ENDGAME_MISSIONS: Omit<Mission, 'id'>[] = [
         xpReward: 400,
     },
     {
+        translationKey: 'endgame_syntax_master',
         type: 'endgame',
         title: 'Mestre da Sintaxe',
         description: 'Responda 5 questões seguidas sem erros',

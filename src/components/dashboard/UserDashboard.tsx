@@ -47,7 +47,7 @@ export function UserDashboard({ userData }: UserDashboardProps) {
                             {t('home:dashboard.level', { level: currentLevel.level, defaultValue: `Nível ${currentLevel.level}` })}
                         </span>
                         <span className="progress-card__value">
-                            {currentLevel.name}
+                            {t(`gamification:levels.${currentLevel.level}.name`, currentLevel.name)}
                         </span>
                         <div className="xp-bar" role="progressbar" aria-valuenow={Math.round(levelProgress)} aria-valuemin={0} aria-valuemax={100} aria-label={t('common:aria.levelProgress', 'Progresso do nível')}>
                             <div

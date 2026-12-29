@@ -1,4 +1,5 @@
 import type { UserGamification, LevelInfo } from '../../types/gamification';
+import i18n from '../../i18n';
 import { getLevelFromXP, generateDailyMissions, generateWeeklyMissions } from '../../data/gamificationData';
 import { calculateStreak } from '../gamificationUtils';
 import { getEndgameMissionDef } from './missionLogic';
@@ -181,7 +182,10 @@ export function recordQuestionLogic(
             const isCompleted = cappedProgress >= def.targetValue;
 
             if (isCompleted) {
-                completedMissions.push(def.title);
+                const localizedTitle = def.translationKey
+                    ? i18n.t(`missions.items.${def.translationKey}.title`, { ns: 'gamification', defaultValue: def.title })
+                    : def.title;
+                completedMissions.push(localizedTitle);
                 missionStars += def.starsReward;
                 missionXP += def.xpReward;
             }

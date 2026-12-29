@@ -43,7 +43,7 @@
   "var_type_1": {
     "title": "Data Types",
     "prompt": "What are the 4 basic data types in Python?",
-    "explanation": "Python has 4 basic types: int (whole numbers like 10), str (text like \"Olá\"), float (decimal numbers like 3.14), and bool (True or False)! 🎯"
+    "explanation": "Python has 4 basic types: int (whole numbers like 10), str (text like \"Hello\"), float (decimal numbers like 3.14), and bool (True or False)! 🎯"
   },
   "var_type_int": {
     "title": "Turning into a Number",

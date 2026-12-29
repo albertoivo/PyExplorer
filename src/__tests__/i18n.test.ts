@@ -1,10 +1,24 @@
 import { describe, it, expect } from 'vitest';
 import i18n, { AVAILABLE_LANGUAGES, DEFAULT_LANGUAGE, supportedLanguages, languageNames, languageFlags } from '../i18n';
 import type { SupportedLanguage } from '../i18n';
+import {
+    ACHIEVEMENTS,
+    LEVELS,
+    POWERUPS,
+    SHOP_ITEMS,
+    DAILY_MISSIONS,
+    WEEKLY_MISSIONS,
+    ENDGAME_MISSIONS,
+} from '../data/gamificationData';
 
 // Import all translation files dynamically to verify
 const localeModules = import.meta.glob<{ default: Record<string, unknown> }>(
     '../i18n/locales/*/*.json',
+    { eager: true }
+);
+
+const questionTranslationModules = import.meta.glob<{ default: Record<string, unknown> }>(
+    '../data/questions/i18n/*/*.json',
     { eager: true }
 );
 
@@ -223,6 +237,79 @@ describe('i18n State of the Art Architecture & Translations', () => {
                     `Invalid markdown code fence "${fence}" found in ${path}`
                 ).toBe(true);
             }
+        }
+    });
+
+    it('should not contain known brand, technical, or Hindi mistranslations in any locale or question translation', () => {
+        const forbiddenTerms = [
+            /\bpit[oó]n\b/i,
+            /अजगर/,
+            /\brasca\b/i,
+            /खरोंच/,
+            /पाइएक्सप्लोरर/,
+            /पाइथॉन/,
+            /मास्टर पाय(?![थ])/,
+            /पाय ड्रैगन/,
+            /लकीर/,
+            /हेरफेर/,
+            /दाखिल करना/,
+            /घुंघराले ब्रेसिज़/,
+            /घुंघराले ब्रैकेट/,
+            /Xतरनाक/,
+            /समीकरन/,
+            /सावभान/,
+            /वैर्ल्यू/,
+            /घर वापस जाओ/,
+            /PyExplorer की तरह\?/,
+            /100% स्वतंत्र/,
+        ];
+
+        const allModules = { ...localeModules, ...questionTranslationModules };
+        for (const [path, mod] of Object.entries(allModules)) {
+            const rawContent = JSON.stringify(mod.default);
+            for (const pattern of forbiddenTerms) {
+                expect(
+                    pattern.test(rawContent),
+                    `Found forbidden translation matching ${pattern} in ${path}`
+                ).toBe(false);
+            }
+            if (path.includes('/en/')) {
+                expect(
+                    rawContent.includes('means \\"se\\" in Portuguese'),
+                    `Found Portuguese calque in ${path}`
+                ).toBe(false);
+            }
+        }
+    });
+
+    it('should have gamification translations for every runtime achievement, level, power-up, shop item, and mission', () => {
+        const ptGamification = localeModules['../i18n/locales/pt/gamification.json']?.default as Record<string, unknown>;
+        expect(ptGamification).toBeDefined();
+
+        const achievementItems = ptGamification.achievements && (ptGamification.achievements as Record<string, unknown>).items as Record<string, unknown>;
+        for (const achievement of ACHIEVEMENTS) {
+            expect(achievementItems?.[achievement.id], `Missing achievement translation: ${achievement.id}`).toBeDefined();
+        }
+
+        const levels = ptGamification.levels as Record<string, unknown>;
+        for (const level of LEVELS) {
+            expect(levels?.[String(level.level)], `Missing level translation: ${level.level}`).toBeDefined();
+        }
+
+        const powerups = ptGamification.powerups as Record<string, unknown>;
+        for (const powerup of POWERUPS) {
+            expect(powerups?.[powerup.id], `Missing powerup translation: ${powerup.id}`).toBeDefined();
+        }
+
+        const shopItems = ptGamification.shopItems as Record<string, unknown>;
+        for (const item of SHOP_ITEMS) {
+            expect(shopItems?.[item.id], `Missing shop item translation: ${item.id}`).toBeDefined();
+        }
+
+        const missionItems = ptGamification.missions && (ptGamification.missions as Record<string, unknown>).items as Record<string, unknown>;
+        for (const mission of [...DAILY_MISSIONS, ...WEEKLY_MISSIONS, ...ENDGAME_MISSIONS]) {
+            expect(mission.translationKey, `Missing translationKey on mission: ${mission.title}`).toBeTruthy();
+            expect(missionItems?.[mission.translationKey!], `Missing mission translation: ${mission.translationKey}`).toBeDefined();
         }
     });
 });

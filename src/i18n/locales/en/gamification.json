@@ -1,431 +1,686 @@
 {
-    "seoTitle": "Rewards and Achievements",
-    "seoDescription": "Track your progress, level, achievements and purchase items in the PyExplorer shop.",
-    "breadcrumb": "Rewards",
-    "pageTitle": "🏆 Rewards and Achievements",
-    "tabs": {
-        "achievements": "Achievements",
-        "missions": "Missions",
-        "shop": "Shop",
-        "overview": "Overview",
-        "ranking": "Ranking"
-    },
-    "achievements": {
-        "title": "Achievements",
-        "unlocked": "Unlocked",
-        "locked": "Locked",
-        "keepPlaying": "Keep playing to unlock!",
-        "points": "points",
-        "total": "Total Achievements:",
-        "recent": "Recent Achievements",
-        "empty": "No achievements unlocked yet",
-        "seeAll": "See All",
-        "filterAll": "All",
-        "unlockedOnly": "Unlocked",
-        "items": {
-            "first_question": {
-                "name": "First Step",
-                "description": "Complete your first question",
-                "condition": "Complete 1 question"
-            },
-            "ten_questions": {
-                "name": "Dedicated",
-                "description": "Complete 10 questions",
-                "condition": "Complete 10 questions"
-            },
-            "fifty_questions": {
-                "name": "Diligent Student",
-                "description": "Complete 50 questions",
-                "condition": "Complete 50 questions"
-            },
-            "hundred_questions": {
-                "name": "Master of Knowledge",
-                "description": "Complete 100 questions",
-                "condition": "Complete 100 questions"
-            },
-            "first_world": {
-                "name": "Explorer",
-                "description": "Complete an entire world",
-                "condition": "Complete all challenges in a world"
-            },
-            "perfect_world": {
-                "name": "Perfection",
-                "description": "Get 3 stars on all questions in a world",
-                "condition": "Obtain 3 stars on all questions in a world"
-            },
-            "streak_3": {
-                "name": "Warming Up",
-                "description": "Study for 3 consecutive days",
-                "condition": "Maintain a 3-day streak"
-            },
-            "streak_7": {
-                "name": "Victorious Week",
-                "description": "Study for 7 consecutive days",
-                "condition": "Maintain a 7-day streak"
-            },
-            "streak_30": {
-                "name": "Iron Habit",
-                "description": "Study for 30 consecutive days",
-                "condition": "Maintain a 30-day streak"
-            },
-            "all_worlds": {
-                "name": "PyExplorer Legend",
-                "description": "Complete all worlds in the game",
-                "condition": "Complete all worlds of the journey"
-            },
-            "speed_demon": {
-                "name": "Lightning Fast",
-                "description": "Solve a question in under 15 seconds",
-                "condition": "Solve question quickly"
-            },
-            "night_owl": {
-                "name": "Night Owl",
-                "description": "Solve a question after 10 PM",
-                "condition": "Solve question during nighttime"
-            },
-            "early_bird": {
-                "name": "Early Bird",
-                "description": "Solve a question before 7 AM",
-                "condition": "Solve question in the early morning"
-            },
-            "shop_collector": {
-                "name": "Collector",
-                "description": "Acquire 5 items in the Avatar Shop",
-                "condition": "Buy 5 items in the shop"
-            },
-            "first_pet": {
-                "name": "New Friend",
-                "description": "Hatch your first pet",
-                "condition": "Hatch the pet egg"
-            },
-            "pet_max": {
-                "name": "Supreme Companion",
-                "description": "Evolve your pet to maximum stage",
-                "condition": "Evolve pet to maximum level"
-            },
-            "boss_slayer": {
-                "name": "Boss Slayer",
-                "description": "Defeat your first Boss",
-                "condition": "Win a boss battle"
-            }
-        }
-    },
-    "missions": {
-        "title": "Active Missions",
-        "reward": "Reward:",
-        "completed": "Completed!",
-        "progress": "Progress:",
-        "today": "Today's Missions",
-        "seeAll": "See All Missions",
-        "daily": "Daily",
-        "dailyMissions": "Daily Missions",
-        "highDifficulty": "High Difficulty",
-        "master": "Master",
-        "masterChallenges": "Master Challenges",
-        "renewsMidnight": "Renews at midnight",
-        "renewsSunday": "Renews on Sunday",
-        "secretChallenge": "Secret Challenge",
-        "secretChallengeDesc": "Complete hidden objectives to reveal!",
-        "weekly": "Weekly",
-        "weeklyMissions": "Weekly Missions",
-        "items": {
-            "daily_questions_3": {
-                "title": "Daily Practice",
-                "description": "Solve 3 questions today"
-            },
-            "daily_stars_5": {
-                "title": "Star Hunter",
-                "description": "Earn 5 stars in new challenges"
-            },
-            "daily_perfect_1": {
-                "title": "Brilliant Mind",
-                "description": "Solve a question on the first try without using hints"
-            },
-            "weekly_questions_20": {
-                "title": "Weekly Marathon",
-                "description": "Solve 20 questions during this week"
-            },
-            "weekly_worlds_1": {
-                "title": "Land Conqueror",
-                "description": "Complete 1 entire world this week"
-            },
-            "weekly_streak_5": {
-                "title": "Total Focus",
-                "description": "Maintain a streak of at least 5 days this week"
-            }
-        }
-    },
-    "shop": {
-        "title": "Avatar Shop",
-        "diamondsAvailable": "Available diamonds:",
-        "equipped": "Equipped",
-        "equip": "Equip",
-        "buy": "Buy for",
-        "notEnoughDiamonds": "You don't have enough diamonds"
-    },
-    "shopItems": {
-        "avatar_snake_green": {
-            "name": "Classic Snake",
-            "description": "The starting avatar of every Python explorer!"
-        },
-        "avatar_robot": {
-            "name": "Tech Robot",
-            "description": "Programmed to solve any bug!"
-        },
-        "avatar_wizard": {
-            "name": "Code Wizard",
-            "description": "Turns commands into pure magic!"
-        },
-        "avatar_ninja": {
-            "name": "Algorithm Ninja",
-            "description": "Fast, silent and free of syntax errors!"
-        },
-        "avatar_dragon": {
-            "name": "Py Dragon",
-            "description": "Supreme power for those who master all languages!"
-        },
-        "frame_bronze": {
-            "name": "Bronze Frame",
-            "description": "A simple and elegant frame for your avatar."
-        },
-        "frame_silver": {
-            "name": "Silver Frame",
-            "description": "Show off your progress with this silvery shine."
-        },
-        "frame_gold": {
-            "name": "Gold Frame",
-            "description": "Stand out with the legendary golden border!"
-        },
-        "frame_rainbow": {
-            "name": "Rainbow Frame",
-            "description": "Animated and radiant colors for true champions!"
-        },
-        "title_beginner": {
-            "name": "Beginner",
-            "description": "Taking the first steps in code."
-        },
-        "title_coder": {
-            "name": "Programmer",
-            "description": "Capable of creating incredible software."
-        },
-        "title_master": {
-            "name": "Python Master",
-            "description": "Masters all structures and secrets of the language."
-        }
-    },
-    "levelBadge": {
-        "level": "Level {{level}}",
-        "xp": "XP",
-        "max": "MAX"
-    },
-    "levels": {
-        "1": {
-            "name": "Python Apprentice"
-        },
-        "2": {
-            "name": "Data Explorer"
-        },
-        "3": {
-            "name": "Variable Master"
-        },
-        "4": {
-            "name": "Logic Guardian"
-        },
-        "5": {
-            "name": "Function Architect"
-        },
-        "6": {
-            "name": "Code Engineer"
-        },
-        "7": {
-            "name": "Algorithm Sorcerer"
-        },
-        "8": {
-            "name": "Knight of Knowledge"
-        },
-        "9": {
-            "name": "Lord of Programming"
-        },
-        "10": {
-            "name": "Grandmaster Python"
-        }
-    },
-    "powerups": {
-        "title": "Available Power-Ups",
-        "fifty_fifty": {
-            "name": "50/50",
-            "description": "Eliminates two incorrect options in multiple choice questions."
-        },
-        "extra_hint": {
-            "name": "Extra Hint",
-            "description": "Gain a special hint at no star cost."
-        },
-        "double_stars": {
-            "name": "Double Stars",
-            "description": "Doubles the stars earned on the next completed question."
-        },
-        "freeze_streak": {
-            "name": "Streak Freeze",
-            "description": "Protects your daily streak if you forget to play for a day."
-        }
-    },
-    "powerUpBar": {
-        "ariaActive": "{{name}} activated",
-        "ariaBuy": "Buy {{name}} for {{price}} stars",
-        "ariaUse": "Use {{name}}",
-        "ariaUseAvailable": "Use {{name}}. {{quantity}} available.",
-        "btnActive": "Active",
-        "btnUse": "Use",
-        "buyAndUse": "Buy and Use",
-        "buyFor": "Buy for {{price}} stars",
-        "cancel": "Cancel",
-        "compactBuyTitle": "{{desc}} (Buy for {{price}}⭐)",
-        "confirmBuyTitle": "Buy {{name}}?",
-        "cost": "Cost: ⭐ {{price}} | Balance: ⭐ {{balance}}",
-        "dailyLimit": "Daily max: {{left}}/{{max}} remaining",
-        "insufficientStars": "Insufficient Stars",
-        "limitReached": "Daily limit reached"
-    },
-    "stats": {
-        "score": "Score",
-        "achievements": "Achievements",
-        "missions": "Missions",
-        "streak": "Streak",
-        "completed": "Completed",
-        "attempts": "Attempts"
-    },
-    "avatarShop": {
-        "buy": "Buy for {{cost}} 💎",
-        "empty": "No items available in the shop at the moment",
-        "equipBtn": "Equip",
-        "equippedBadge": "Equipped",
-        "equippedBtn": "Equipped",
-        "free": "Free",
-        "getFree": "Get Free",
-        "levelReq": "Requires Level {{level}}",
-        "limited": "Limited Edition",
-        "title": "Avatar & Frame Shop",
-        "tabs": {
-            "avatar": "Avatars",
-            "frame": "Frames",
-            "badge": "Badges",
-            "title": "Titles"
-        }
-    },
-    "leaderboard": {
-        "beFirst": "Be the first to top the ranking!",
-        "empty": "Leaderboard is currently empty",
-        "errorLoad": "Error loading leaderboard",
-        "level": "Level {{level}}",
-        "loading": "Loading leaderboard...",
-        "player": "Player",
-        "title": "Ranking"
-    },
-    "petHabitat": {
-        "btnFeed": "Feed Pet",
-        "btnHeat": "Warm Egg",
-        "eating": "Feeding...",
-        "eggFull": "Egg fully warmed!",
-        "eggFullButton": "Egg Warmed ✨",
-        "energyLabel": "Energy & Hunger Level",
-        "energyTitle": "Pet Energy",
-        "feedInstruction": "Feed your pet to earn bonus XP!",
-        "guestButton": "Sign In to Care",
-        "guestTooltip": "Create an account to hatch and feed your pet!",
-        "heatInstruction": "Warm the egg until it hatches your new companion!",
-        "heatLabel": "Egg Warmth Level",
-        "heatTitle": "Egg Warmth",
-        "heating": "Warming...",
-        "moods": {
-            "coding": "Coding",
-            "excited": "Excited",
-            "happy": "Happy",
-            "hungry": "Hungry",
-            "sad": "Sad",
-            "sleeping": "Sleeping"
-        },
-        "noStars": "You need at least 10 ⭐ to feed!",
-        "noStarsFull": "You need stars to feed!",
-        "petFull": "Pet is completely full!",
-        "petFullButton": "Pet Full ✨",
-        "petting": "You petted your companion! ❤️",
-        "stages": {
-            "adult": "Adult",
-            "baby": "Baby",
-            "egg": "Egg",
-            "teen": "Teen"
-        },
-        "title": "Pet Habitat",
-        "titleFeed": "Feed Your Pet",
-        "titleHeat": "Warm the Egg",
-        "types": {
-            "chameleon": "Chameleon",
-            "dragon": "Dragon",
-            "generic": "Companion",
-            "owl": "Owl",
-            "robot": "Robot",
-            "snake": "Snake"
-        },
-        "xpLabel": "XP Progress",
-        "xpProgress": "XP: {{current}} / {{needed}} ({{remaining}} XP left to Level {{next}})",
-        "xpProgressMax": "XP: {{current}} (Max Level)",
-        "xpTooltip": "Happy pets grant bonus XP across all quests!",
-        "defaultEggName": "Mysterious Egg",
-        "defaultBabyName": "Baby Mascot"
-    },
-    "evolution": {
-        "awesome": "Awesome!",
-        "copied": "Copied to clipboard!",
-        "description": "Your companion has evolved to a new stage!",
-        "share": "Share Achievement",
-        "shareText": "My pet evolved on PyExplorer! Come learn Python by playing with me!",
-        "shareTitle": "Pet Evolution!",
-        "title": "Your Pet Evolved!",
-        "type": "Evolution Stage"
-    },
-    "streak": {
-        "bonus": "Streak Bonus",
-        "daysInRow": "{{count}} days in a row",
-        "record": "Record: {{count}} days",
-        "daysInRow_one": "{{count}} day in a row",
-        "daysInRow_other": "{{count}} days in a row",
-        "record_one": "Record: {{count}} day",
-        "record_other": "Record: {{count}} days"
-    },
-    "toast": {
-        "achievementUnlocked": "New Achievement Unlocked!",
-        "level": "Level",
-        "levelUp": "Level Up!"
-    },
-    "profile": {
-        "guestMode": "Guest Mode",
-        "guestWarningText": "You are using a guest account. Create a free account to save your progress in the cloud!",
-        "guestWarningTitle": "Notice: Local Progress",
-        "level": "Level {{level}}",
-        "loginRequired": "Sign in to view your complete profile.",
-        "maxLevel": "Max Level Reached!",
-        "seoDescription": "View your PyExplorer profile, progress statistics, achievements and Python level.",
-        "seoTitle": "Your Profile - PyExplorer",
-        "worldsProgress": "Worlds Progress",
-        "xpToNextLevel": "{{current}} / {{next}} XP to next level"
-    },
-    "achievementGrid": {
-        "title": "Achievements",
-        "filterAll": "All",
-        "unlockedOnly": "Unlocked Only",
-        "empty": "No achievements found",
-        "categories": {
-            "learning": "Learning",
-            "streak": "Streak",
-            "mastery": "Mastery",
-            "social": "Social",
-            "special": "Special",
-            "boss": "Boss",
-            "collection": "Collection"
-        }
-    },
-    "notifications": {
-        "shield": "Streak Shield!",
-        "missionComplete": "Mission Complete!"
+  "seoTitle": "Rewards and Achievements",
+  "seoDescription": "Track your progress, level, achievements and purchase items in the PyExplorer shop.",
+  "breadcrumb": "Rewards",
+  "pageTitle": "🏆 Rewards and Achievements",
+  "tabs": {
+    "achievements": "Achievements",
+    "missions": "Missions",
+    "shop": "Shop",
+    "overview": "Overview",
+    "ranking": "Ranking"
+  },
+  "achievements": {
+    "title": "Achievements",
+    "unlocked": "Unlocked",
+    "locked": "Locked",
+    "keepPlaying": "Keep playing to unlock!",
+    "points": "points",
+    "total": "Total Achievements:",
+    "recent": "Recent Achievements",
+    "empty": "No achievements unlocked yet",
+    "seeAll": "See All",
+    "filterAll": "All",
+    "unlockedOnly": "Unlocked",
+    "items": {
+      "first_question": {
+        "name": "First Step",
+        "description": "Complete your first question",
+        "condition": "Complete 1 question"
+      },
+      "ten_questions": {
+        "name": "Dedicated",
+        "description": "Complete 10 questions",
+        "condition": "Complete 10 questions"
+      },
+      "fifty_questions": {
+        "name": "Diligent Student",
+        "description": "Complete 50 questions",
+        "condition": "Complete 50 questions"
+      },
+      "hundred_questions": {
+        "name": "Master of Knowledge",
+        "description": "Complete 100 questions",
+        "condition": "Complete 100 questions"
+      },
+      "first_world": {
+        "name": "Explorer",
+        "description": "Complete an entire world",
+        "condition": "Complete all challenges in a world"
+      },
+      "perfect_world": {
+        "name": "Perfection",
+        "description": "Get 3 stars on all questions in a world",
+        "condition": "Obtain 3 stars on all questions in a world"
+      },
+      "streak_3": {
+        "name": "Warming Up",
+        "description": "Study for 3 consecutive days",
+        "condition": "Maintain a 3-day streak"
+      },
+      "streak_7": {
+        "name": "Victorious Week",
+        "description": "Study for 7 consecutive days",
+        "condition": "Maintain a 7-day streak"
+      },
+      "streak_30": {
+        "name": "Iron Habit",
+        "description": "Study for 30 consecutive days",
+        "condition": "Maintain a 30-day streak"
+      },
+      "all_worlds": {
+        "name": "PyExplorer Legend",
+        "description": "Complete all worlds in the game",
+        "condition": "Complete all worlds of the journey"
+      },
+      "speed_demon": {
+        "name": "Lightning Fast",
+        "description": "Solve a question in under 15 seconds",
+        "condition": "Solve question quickly"
+      },
+      "night_owl": {
+        "name": "Night Owl",
+        "description": "Solve a question after 10 PM",
+        "condition": "Solve question during nighttime"
+      },
+      "early_bird": {
+        "name": "Early Bird",
+        "description": "Solve a question before 7 AM",
+        "condition": "Solve question in the early morning"
+      },
+      "shop_collector": {
+        "name": "Collector",
+        "description": "Acquire 5 items in the Avatar Shop",
+        "condition": "Buy 5 items in the shop"
+      },
+      "first_pet": {
+        "name": "New Friend",
+        "description": "Hatch your first pet",
+        "condition": "Hatch the pet egg"
+      },
+      "pet_max": {
+        "name": "Supreme Companion",
+        "description": "Evolve your pet to maximum stage",
+        "condition": "Evolve pet to maximum level"
+      },
+      "boss_slayer": {
+        "name": "Boss Slayer",
+        "description": "Defeat your first Boss",
+        "condition": "Win a boss battle"
+      },
+      "world_master": {
+        "name": "World Master",
+        "description": "Complete 5 worlds",
+        "condition": "Complete 5 worlds"
+      },
+      "world_champion": {
+        "name": "Global Champion",
+        "description": "Complete 10 worlds",
+        "condition": "Complete 10 worlds"
+      },
+      "streak_100": {
+        "name": "Persistence Legend",
+        "description": "Maintain a 100-day streak",
+        "condition": "Play 100 days in a row"
+      },
+      "perfect_5": {
+        "name": "Flawless",
+        "description": "Answer 5 questions right in a row",
+        "condition": "5 consecutive correct answers"
+      },
+      "perfect_10": {
+        "name": "Marathoner",
+        "description": "Answer 10 questions right in a row",
+        "condition": "10 consecutive correct answers"
+      },
+      "perfect_25": {
+        "name": "Brilliant Mind",
+        "description": "Answer 25 questions right in a row",
+        "condition": "25 consecutive correct answers"
+      },
+      "weekend_warrior": {
+        "name": "Weekend Warrior",
+        "description": "Complete 10 questions in a single weekend",
+        "condition": "Complete 10 questions on Saturday or Sunday"
+      },
+      "comeback": {
+        "name": "Back in the Game",
+        "description": "Return after 7 days away",
+        "condition": "Play after being away for 7 days"
+      },
+      "giant_slayer": {
+        "name": "Giant Slayer",
+        "description": "Defeat your first Boss",
+        "condition": "Defeat 1 Boss"
+      },
+      "legend_hunter": {
+        "name": "Legend Hunter",
+        "description": "Defeat 3 different Bosses",
+        "condition": "Defeat 3 Bosses"
+      },
+      "the_destroyer": {
+        "name": "The Destroyer",
+        "description": "Defeat ALL Bosses in the game",
+        "condition": "Defeat all Bosses"
+      },
+      "untouchable": {
+        "name": "Untouchable",
+        "description": "Defeat a Boss on the first try (Flawless Victory)",
+        "condition": "Defeat a Boss without mistakes (First Try)"
+      },
+      "python_polyglot": {
+        "name": "Python Polyglot",
+        "description": "Complete the final world",
+        "condition": "Complete the final world"
+      },
+      "supreme_perfectionist": {
+        "name": "Supreme Perfectionist",
+        "description": "Ace 3 entire worlds (every question correct)",
+        "condition": "Ace 3 worlds"
+      },
+      "light_speed": {
+        "name": "Light Speed",
+        "description": "Answer 5 questions in a row under 20s each",
+        "condition": "5 questions in a row < 20s"
+      },
+      "living_encyclopedia": {
+        "name": "Living Encyclopedia",
+        "description": "Complete 250 questions in total",
+        "condition": "Complete 250 questions"
+      },
+      "fashionista": {
+        "name": "Fashionista",
+        "description": "Buy 3 different avatars",
+        "condition": "Own 3 avatars"
+      },
+      "magnate": {
+        "name": "Magnate",
+        "description": "Hold 1000 stars in your wallet",
+        "condition": "1000 stars balance"
+      },
+      "personal_museum": {
+        "name": "Personal Museum",
+        "description": "Buy ALL items in the shop",
+        "condition": "Own all shop items"
+      },
+      "unstoppable": {
+        "name": "Unstoppable",
+        "description": "Maintain a 50-day streak",
+        "condition": "50-day streak"
+      },
+      "code_year": {
+        "name": "Year of Code",
+        "description": "Maintain a 365-day streak",
+        "condition": "365-day streak"
+      }
     }
+  },
+  "missions": {
+    "title": "Active Missions",
+    "reward": "Reward:",
+    "completed": "Completed!",
+    "progress": "Progress:",
+    "today": "Today's Missions",
+    "seeAll": "See All Missions",
+    "daily": "Daily",
+    "dailyMissions": "Daily Missions",
+    "highDifficulty": "High Difficulty",
+    "master": "Master",
+    "masterChallenges": "Master Challenges",
+    "renewsMidnight": "Renews at midnight",
+    "renewsSunday": "Renews on Sunday",
+    "secretChallenge": "Secret Challenge",
+    "secretChallengeDesc": "Complete hidden objectives to reveal!",
+    "weekly": "Weekly",
+    "weeklyMissions": "Weekly Missions",
+    "items": {
+      "daily_questions_3": {
+        "title": "Daily Practice",
+        "description": "Solve 3 questions today"
+      },
+      "daily_stars_5": {
+        "title": "Star Hunter",
+        "description": "Earn 5 stars in new challenges"
+      },
+      "daily_perfect_1": {
+        "title": "Brilliant Mind",
+        "description": "Solve a question on the first try without using hints"
+      },
+      "weekly_questions_20": {
+        "title": "Weekly Marathon",
+        "description": "Solve 20 questions during this week"
+      },
+      "weekly_worlds_1": {
+        "title": "Land Conqueror",
+        "description": "Complete 1 entire world this week"
+      },
+      "weekly_streak_5": {
+        "title": "Total Focus",
+        "description": "Maintain a streak of at least 5 days this week"
+      },
+      "daily_student": {
+        "title": "Student of the Day",
+        "description": "Complete 3 questions today"
+      },
+      "daily_sharpshooter": {
+        "title": "Sharpshooter",
+        "description": "Answer 5 questions in a row correctly"
+      },
+      "daily_star_hunter": {
+        "title": "Star Hunter",
+        "description": "Earn 30 stars today"
+      },
+      "daily_basic_explorer": {
+        "title": "Basic Explorer",
+        "description": "Complete 2 First Steps questions"
+      },
+      "daily_mathematician": {
+        "title": "Mathematician",
+        "description": "Complete 2 Magic Numbers questions"
+      },
+      "weekly_marathoner": {
+        "title": "Marathoner",
+        "description": "Complete 15 questions this week"
+      },
+      "weekly_conqueror": {
+        "title": "Conqueror",
+        "description": "Complete an entire world"
+      },
+      "weekly_consistent": {
+        "title": "Consistent",
+        "description": "Play 5 days this week"
+      },
+      "weekly_star_collector": {
+        "title": "Star Collector",
+        "description": "Collect 100 stars this week"
+      },
+      "weekly_max_precision": {
+        "title": "Max Precision",
+        "description": "Answer 20 questions in a row correctly"
+      },
+      "endgame_speedrun": {
+        "title": "Speedrun",
+        "description": "Redo 3 questions in under 45s each"
+      },
+      "endgame_perfect_score": {
+        "title": "Perfect Score",
+        "description": "Improve your score on 3 previous questions"
+      },
+      "endgame_syntax_master": {
+        "title": "Syntax Master",
+        "description": "Answer 5 questions in a row without mistakes"
+      }
+    },
+    "reviewTitle": "Review: {{title}}",
+    "reviewDescription": "{{description}} (Practice)"
+  },
+  "shop": {
+    "title": "Avatar Shop",
+    "diamondsAvailable": "Available diamonds:",
+    "equipped": "Equipped",
+    "equip": "Equip",
+    "buy": "Buy for",
+    "notEnoughDiamonds": "You don't have enough diamonds"
+  },
+  "shopItems": {
+    "avatar_snake_green": {
+      "name": "Classic Snake",
+      "description": "The starting avatar of every Python explorer!"
+    },
+    "avatar_robot": {
+      "name": "Tech Robot",
+      "description": "Programmed to solve any bug!"
+    },
+    "avatar_wizard": {
+      "name": "Code Wizard",
+      "description": "Turns commands into pure magic!"
+    },
+    "avatar_ninja": {
+      "name": "Algorithm Ninja",
+      "description": "Fast, silent and free of syntax errors!"
+    },
+    "avatar_dragon": {
+      "name": "Py Dragon",
+      "description": "Supreme power for those who master all languages!"
+    },
+    "frame_bronze": {
+      "name": "Bronze Frame",
+      "description": "A simple and elegant frame for your avatar."
+    },
+    "frame_silver": {
+      "name": "Silver Frame",
+      "description": "Show off your progress with this silvery shine."
+    },
+    "frame_gold": {
+      "name": "Gold Frame",
+      "description": "Stand out with the legendary golden border!"
+    },
+    "frame_rainbow": {
+      "name": "Rainbow Frame",
+      "description": "Animated and radiant colors for true champions!"
+    },
+    "title_beginner": {
+      "name": "Beginner",
+      "description": "Taking the first steps in code."
+    },
+    "title_coder": {
+      "name": "Programmer",
+      "description": "Capable of creating incredible software."
+    },
+    "title_master": {
+      "name": "Python Master",
+      "description": "Masters all structures and secrets of the language."
+    },
+    "avatar_snake_blue": {
+      "name": "Blue Snake",
+      "description": "A mysterious snake"
+    },
+    "avatar_astronaut": {
+      "name": "Astronaut",
+      "description": "Exploring the space of code"
+    },
+    "avatar_unicorn": {
+      "name": "Magic Unicorn",
+      "description": "Pure magic!"
+    },
+    "avatar_golden_snake": {
+      "name": "Golden Snake",
+      "description": "Legendary and gleaming"
+    },
+    "frame_basic": {
+      "name": "Simple Frame",
+      "description": "A basic frame"
+    },
+    "frame_fire": {
+      "name": "Fire Frame",
+      "description": "On fire!"
+    },
+    "frame_ice": {
+      "name": "Ice Frame",
+      "description": "Cool as clean code"
+    },
+    "frame_nature": {
+      "name": "Nature Frame",
+      "description": "Green and lively"
+    },
+    "frame_golden": {
+      "name": "Golden Frame",
+      "description": "For the most dedicated"
+    },
+    "title_newbie": {
+      "name": "Novice",
+      "description": "We all start here"
+    },
+    "title_pythonista": {
+      "name": "Pythonista",
+      "description": "Python lover"
+    },
+    "title_hacker": {
+      "name": "Hacker",
+      "description": "Fearless explorer"
+    },
+    "title_legend": {
+      "name": "Legend",
+      "description": "Legendary status"
+    },
+    "title_immortal": {
+      "name": "Immortal",
+      "description": "Beyond time"
+    }
+  },
+  "levelBadge": {
+    "level": "Level {{level}}",
+    "xp": "XP",
+    "max": "MAX"
+  },
+  "levels": {
+    "1": {
+      "name": "Novice"
+    },
+    "2": {
+      "name": "Beginner"
+    },
+    "3": {
+      "name": "Apprentice"
+    },
+    "4": {
+      "name": "Student"
+    },
+    "5": {
+      "name": "Explorer"
+    },
+    "6": {
+      "name": "Adventurer"
+    },
+    "7": {
+      "name": "Programmer"
+    },
+    "8": {
+      "name": "Builder"
+    },
+    "9": {
+      "name": "Strategist"
+    },
+    "10": {
+      "name": "Guardian"
+    },
+    "11": {
+      "name": "Artisan"
+    },
+    "12": {
+      "name": "Hacker"
+    },
+    "13": {
+      "name": "Architect"
+    },
+    "14": {
+      "name": "Master"
+    },
+    "15": {
+      "name": "Sage"
+    },
+    "16": {
+      "name": "Guru"
+    },
+    "17": {
+      "name": "Visionary"
+    },
+    "18": {
+      "name": "Legend"
+    },
+    "19": {
+      "name": "Immortal"
+    },
+    "20": {
+      "name": "Supreme Pythonista"
+    }
+  },
+  "powerups": {
+    "title": "Available Power-Ups",
+    "fifty_fifty": {
+      "name": "50/50",
+      "description": "Eliminates two incorrect options in multiple choice questions."
+    },
+    "extra_hint": {
+      "name": "Extra Hint",
+      "description": "Gain a special hint at no star cost."
+    },
+    "double_stars": {
+      "name": "Double Stars",
+      "description": "Doubles the stars earned on the next completed question."
+    },
+    "freeze_streak": {
+      "name": "Streak Freeze",
+      "description": "Protects your daily streak if you forget to play for a day."
+    },
+    "skip": {
+      "name": "Skip Question (No Penalty)",
+      "description": "Skip a hard exercise without losing your streak or lives"
+    },
+    "shield": {
+      "name": "Streak Shield",
+      "description": "Protects your daily streak for 1 day"
+    }
+  },
+  "powerUpBar": {
+    "ariaActive": "{{name}} activated",
+    "ariaBuy": "Buy {{name}} for {{price}} stars",
+    "ariaUse": "Use {{name}}",
+    "ariaUseAvailable": "Use {{name}}. {{quantity}} available.",
+    "btnActive": "Active",
+    "btnUse": "Use",
+    "buyAndUse": "Buy and Use",
+    "buyFor": "Buy for {{price}} stars",
+    "cancel": "Cancel",
+    "compactBuyTitle": "{{desc}} (Buy for {{price}}⭐)",
+    "confirmBuyTitle": "Buy {{name}}?",
+    "cost": "Cost: ⭐ {{price}} | Balance: ⭐ {{balance}}",
+    "dailyLimit": "Daily max: {{left}}/{{max}} remaining",
+    "insufficientStars": "Insufficient Stars",
+    "limitReached": "Daily limit reached"
+  },
+  "stats": {
+    "score": "Score",
+    "achievements": "Achievements",
+    "missions": "Missions",
+    "streak": "Streak",
+    "completed": "Completed",
+    "attempts": "Attempts"
+  },
+  "avatarShop": {
+    "buy": "Buy for {{cost}} 💎",
+    "empty": "No items available in the shop at the moment",
+    "equipBtn": "Equip",
+    "equippedBadge": "Equipped",
+    "equippedBtn": "Equipped",
+    "free": "Free",
+    "getFree": "Get Free",
+    "levelReq": "Requires Level {{level}}",
+    "limited": "Limited Edition",
+    "title": "Avatar & Frame Shop",
+    "tabs": {
+      "avatar": "Avatars",
+      "frame": "Frames",
+      "badge": "Badges",
+      "title": "Titles"
+    }
+  },
+  "leaderboard": {
+    "beFirst": "Be the first to top the ranking!",
+    "empty": "Leaderboard is currently empty",
+    "errorLoad": "Error loading leaderboard",
+    "level": "Level {{level}}",
+    "loading": "Loading leaderboard...",
+    "player": "Player",
+    "title": "Ranking"
+  },
+  "petHabitat": {
+    "btnFeed": "Feed Pet",
+    "btnHeat": "Warm Egg",
+    "eating": "Feeding...",
+    "eggFull": "Egg fully warmed!",
+    "eggFullButton": "Egg Warmed ✨",
+    "energyLabel": "Energy & Hunger Level",
+    "energyTitle": "Pet Energy",
+    "feedInstruction": "Feed your pet to earn bonus XP!",
+    "guestButton": "Sign In to Care",
+    "guestTooltip": "Create an account to hatch and feed your pet!",
+    "heatInstruction": "Warm the egg until it hatches your new companion!",
+    "heatLabel": "Egg Warmth Level",
+    "heatTitle": "Egg Warmth",
+    "heating": "Warming...",
+    "moods": {
+      "coding": "Coding",
+      "excited": "Excited",
+      "happy": "Happy",
+      "hungry": "Hungry",
+      "sad": "Sad",
+      "sleeping": "Sleeping"
+    },
+    "noStars": "You need at least 10 ⭐ to feed!",
+    "noStarsFull": "You need stars to feed!",
+    "petFull": "Pet is completely full!",
+    "petFullButton": "Pet Full ✨",
+    "petting": "You petted your companion! ❤️",
+    "stages": {
+      "adult": "Adult",
+      "baby": "Baby",
+      "egg": "Egg",
+      "teen": "Teen"
+    },
+    "title": "Pet Habitat",
+    "titleFeed": "Feed Your Pet",
+    "titleHeat": "Warm the Egg",
+    "types": {
+      "chameleon": "Chameleon",
+      "dragon": "Dragon",
+      "generic": "Companion",
+      "owl": "Owl",
+      "robot": "Robot",
+      "snake": "Snake"
+    },
+    "xpLabel": "XP Progress",
+    "xpProgress": "XP: {{current}} / {{needed}} ({{remaining}} XP left to Level {{next}})",
+    "xpProgressMax": "XP: {{current}} (Max Level)",
+    "xpTooltip": "Happy pets grant bonus XP across all quests!",
+    "defaultEggName": "Mysterious Egg",
+    "defaultBabyName": "Baby Mascot",
+    "levelBadge": "Lvl {{level}}",
+    "xpValueText": "{{current}} of {{needed}} XP"
+  },
+  "evolution": {
+    "awesome": "Awesome!",
+    "copied": "Copied to clipboard!",
+    "description": "Your companion has evolved to a new stage!",
+    "share": "Share Achievement",
+    "shareText": "My pet evolved on PyExplorer! Come learn Python by playing with me!",
+    "shareTitle": "Pet Evolution!",
+    "title": "Your Pet Evolved!",
+    "type": "Evolution Stage"
+  },
+  "streak": {
+    "bonus": "Streak Bonus",
+    "daysInRow": "{{count}} days in a row",
+    "record": "Record: {{count}} days",
+    "daysInRow_one": "{{count}} day in a row",
+    "daysInRow_other": "{{count}} days in a row",
+    "record_one": "Record: {{count}} day",
+    "record_other": "Record: {{count}} days"
+  },
+  "toast": {
+    "achievementUnlocked": "New Achievement Unlocked!",
+    "level": "Level",
+    "levelUp": "Level Up!"
+  },
+  "profile": {
+    "guestMode": "Guest Mode",
+    "guestWarningText": "You are using a guest account. Create a free account to save your progress in the cloud!",
+    "guestWarningTitle": "Notice: Local Progress",
+    "level": "Level {{level}}",
+    "loginRequired": "Sign in to view your complete profile.",
+    "maxLevel": "Max Level Reached!",
+    "seoDescription": "View your PyExplorer profile, progress statistics, achievements and Python level.",
+    "seoTitle": "Your Profile - PyExplorer",
+    "worldsProgress": "Worlds Progress",
+    "xpToNextLevel": "{{current}} / {{next}} XP to next level"
+  },
+  "achievementGrid": {
+    "title": "Achievements",
+    "filterAll": "All",
+    "unlockedOnly": "Unlocked Only",
+    "empty": "No achievements found",
+    "categories": {
+      "learning": "Learning",
+      "streak": "Streak",
+      "mastery": "Mastery",
+      "social": "Social",
+      "special": "Special",
+      "boss": "Boss",
+      "collection": "Collection"
+    }
+  },
+  "notifications": {
+    "shield": "Streak Shield!",
+    "missionComplete": "Mission Complete!"
+  }
 }

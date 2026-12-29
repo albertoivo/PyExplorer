@@ -4,6 +4,7 @@ import { signInWithGoogle, signInWithGoogleRedirect } from '../../firebase/auth'
 import { saveUser, getUser } from '../../firebase/firestore';
 import { createDefaultUserData } from '../../utils/auth/authUtils';
 import { translateFirebaseError } from '../../utils/errorTranslations';
+import i18n from '../../i18n';
 import { env } from '../../config/env';
 import type { UserData } from '../../types/question';
 
@@ -36,7 +37,7 @@ export function useGoogleAuth(
                 // Se não tiver, cria um novo registro (fluxo de cadastro)
                 const newUserData = createDefaultUserData({
                     uid: firebaseUser.uid,
-                    displayName: firebaseUser.displayName || 'Explorador',
+                    displayName: firebaseUser.displayName || i18n.t('nav.explorer', { ns: 'common', defaultValue: 'Explorador' }),
                     email: firebaseUser.email || '',
                 });
 
@@ -64,7 +65,7 @@ export function useGoogleAuth(
                 }
             }
 
-            const message = err instanceof Error ? err.message : 'Erro ao entrar com Google';
+            const message = err instanceof Error ? err.message : i18n.t('errors.googleLoginFailed', { ns: 'auth', defaultValue: 'Erro ao entrar com Google' });
             setError(translateFirebaseError(message));
             setLoading(false);
         }

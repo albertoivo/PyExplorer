@@ -167,7 +167,7 @@ export function SEO({
             <link rel="alternate" hrefLang="x-default" href={xDefaultUrl} />
 
             {/* Dynamic PWA Manifest */}
-            <link rel="manifest" href={`/manifest-${currentLang}.webmanifest`} />
+            <link rel="manifest" href={currentLang === 'pt' ? '/manifest.webmanifest' : `/manifest-${currentLang}.webmanifest`} />
 
             {/* Open Graph */}
             <meta property="og:site_name" content="PyExplorer" />

@@ -1,6 +1,7 @@
 import { useEffect } from 'react';
 import Editor from '@monaco-editor/react';
 import { useMemo, useCallback } from 'react';
+import { useTranslation } from 'react-i18next';
 import '../../config/monacoSetup';
 import './PythonEditor.css';
 
@@ -39,6 +40,7 @@ function PythonEditor({
     error,
     isSuccess
 }: PythonEditorProps) {
+    const { t } = useTranslation('common');
     const analytics = useEducationalAnalytics(questionId);
 
     // Track errors when they change
@@ -108,7 +110,7 @@ function PythonEditor({
                 loading={
                     <div className="python-editor__loading">
                         <div className="python-editor__loading-spinner"></div>
-                        <span>Carregando editor...</span>
+                        <span>{t('editor.loading', 'Carregando editor...')}</span>
                     </div>
                 }
             />

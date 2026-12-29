@@ -53,7 +53,7 @@ export const TurtleQuestion = memo(function TurtleQuestion({
                 setError(result.stderr);
             }
         } catch (err) {
-            const message = err instanceof Error ? err.message : 'Erro desconhecido';
+            const message = err instanceof Error ? err.message : t('turtle.unknownError', 'Erro desconhecido');
             setError(message);
         } finally {
             setIsRunning(false);
@@ -121,7 +121,7 @@ export const TurtleQuestion = memo(function TurtleQuestion({
             <div className="turtle-workspace">
                 <div className="turtle-editor-section">
                     <div className="question-editor-header">
-                        <span>🐍 {t('question.editorPython', 'Seu Código')}</span>
+                        <span>🐍 {t('turtle.yourCode', 'Seu Código')}</span>
                     </div>
                     <PythonEditor
                         code={code}
@@ -133,7 +133,7 @@ export const TurtleQuestion = memo(function TurtleQuestion({
 
                 <div className="turtle-canvas-section">
                     <div className="question-editor-header">
-                        <span>🎨 {t('tutorials.output', 'Resultado')}</span>
+                        <span>🎨 {t('turtle.result', 'Resultado')}</span>
                     </div>
                     <TurtleCanvas
                         width={400}
@@ -145,7 +145,7 @@ export const TurtleQuestion = memo(function TurtleQuestion({
 
             {error && (
                 <div className="question-output question-output--error">
-                    <div className="question-output__header">❌ Ops, algo deu errado:</div>
+                    <div className="question-output__header">{t('turtle.errorHeader', '❌ Ops, algo deu errado:')}</div>
                     <pre className="question-output__content">{error}</pre>
                 </div>
             )}
@@ -157,14 +157,14 @@ export const TurtleQuestion = memo(function TurtleQuestion({
                         onClick={handleRun}
                         disabled={!ready || isRunning}
                     >
-                        ▶ Testar Desenho
+                        {t('turtle.testDrawing', '▶ Testar Desenho')}
                     </button>
                     <button
                         className="question-submit-btn"
                         onClick={handleSubmit}
                         disabled={disabled || !ready || isRunning}
                     >
-                        Meu desenho ficou legal! ✅
+                        {t('turtle.submitDrawing', 'Meu desenho ficou legal! ✅')}
                     </button>
                 </div>
             )}

@@ -1,6 +1,6 @@
 import type { Mission, UserMission } from '../../../types/gamification';
 import { useTranslation } from 'react-i18next';
-import { getEndgameMissionDef } from '../../../utils/gamification/missionLogic';
+import { getEndgameMissionDef, getLocalizedMissionText } from '../../../utils/gamification/missionLogic';
 import './MissionList.css';
 
 interface MissionListProps {
@@ -49,6 +49,7 @@ export function MissionList({ dailyMissions, weeklyMissions, userMissions }: Mis
         const isClaimed = userMission?.status === 'claimed';
         const typeLabel = mission.type === 'daily' ? t('missions.daily', 'Diária') : (mission.type === 'weekly' ? t('missions.weekly', 'Semanal') : t('missions.master', 'Mestre'));
         const typeClass = mission.type;
+        const { title: missionTitle, description: missionDescription } = getLocalizedMissionText(mission, t);
 
         return (
             <div
@@ -59,13 +60,13 @@ export function MissionList({ dailyMissions, weeklyMissions, userMissions }: Mis
 
                 <div className="mission-card__content">
                     <div className="mission-card__header">
-                        <span className="mission-card__title">{t(`missions.items.${mission.id}.title`, mission.title)}</span>
+                        <span className="mission-card__title">{missionTitle}</span>
                         <span className={`mission-card__type mission-card__type--${typeClass}`}>
                             {typeLabel}
                         </span>
                     </div>
 
-                    <p className="mission-card__description">{t(`missions.items.${mission.id}.description`, mission.description)}</p>
+                    <p className="mission-card__description">{missionDescription}</p>
 
                     <div className="mission-card__progress">
                         <div className="mission-card__progress-bar">

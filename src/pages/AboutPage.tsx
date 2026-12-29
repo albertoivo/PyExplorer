@@ -9,7 +9,7 @@ import { useLocalizedPath } from '../hooks/useLocalizedPath'
 import './AboutPage.css'
 
 export function AboutPage() {
-    const { t } = useTranslation('about');
+    const { t } = useTranslation(['about', 'common']);
     const { getLocalizedPath } = useLocalizedPath();
     return (
         <div className="about-page">
@@ -26,7 +26,7 @@ export function AboutPage() {
                     "name": "PyExplorer",
                     "url": "https://pyexplorer.com.br",
                     "logo": "https://pyexplorer.com.br/icons/icon-512x512.png",
-                    "description": "Plataforma educacional gratuita para crianças aprenderem programação de forma divertida.",
+                    "description": t('seoDescription'),
                     "sameAs": ["https://github.com/albertoivo/PyExplorer"]
                 }}
             />

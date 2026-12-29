@@ -2,6 +2,7 @@ import { createContext, useContext, useState, useCallback, useMemo } from 'react
 import type { ReactNode } from 'react';
 import type { TestCase, PythonExecutionResult } from '../types/question';
 import type { PyodideInterface } from '../utils/pyodide/types';
+import i18n from '../i18n';
 import { loadPyodideInstance } from '../utils/pyodide/loader';
 import { runPythonCode } from '../utils/pyodide/runner';
 
@@ -53,7 +54,7 @@ export function PyodideProvider({ children }: PyodideProviderProps) {
             setReady(true);
             setLoading(false);
         } catch (err) {
-            const message = err instanceof Error ? err.message : 'Erro ao carregar Pyodide';
+            const message = err instanceof Error ? err.message : i18n.t('errors.pyodideLoad', { ns: 'common', defaultValue: 'Erro ao carregar Pyodide' });
             console.error('❌ Erro ao carregar Pyodide:', err);
             setError(message);
             setLoading(false);

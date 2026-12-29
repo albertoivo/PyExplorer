@@ -1,4 +1,5 @@
 import type { TestCase, TestResult, PythonExecutionResult } from '../../types/question';
+import i18n from '../../i18n';
 import type { PyodideInterface } from './types';
 import { compareOutputs, formatPythonError } from '../pyodideLogic';
 import { buildFunctionCallCommand, buildRunCommand, parseFunctionResult } from './pythonRuntime';
@@ -115,8 +116,17 @@ function evaluateStdoutTests(pyodide: PyodideInterface, stdoutText: string, test
             testResults.push({
                 passed,
                 input: test.input,
-                expectedOutput: `Pelo menos ${expectedLineCount} linha(s)`,
-                actualOutput: `${outputLines.length} linha(s): ${outputLines.join(', ')}`,
+                expectedOutput: i18n.t('pythonErrors.minLines', {
+                    ns: 'game',
+                    count: expectedLineCount,
+                    defaultValue: `Pelo menos ${expectedLineCount} linha(s)`,
+                }),
+                actualOutput: i18n.t('pythonErrors.actualLines', {
+                    ns: 'game',
+                    count: outputLines.length,
+                    lines: outputLines.join(', '),
+                    defaultValue: `${outputLines.length} linha(s): ${outputLines.join(', ')}`,
+                }),
             });
             if (!passed) allTestsPassed = false;
             continue;
@@ -182,7 +192,10 @@ export async function runPythonCode(
     if (!pyodide || !ready) {
         return {
             stdout: '',
-            stderr: 'Pyodide ainda não está pronto. Aguarde o carregamento.',
+            stderr: i18n.t('pythonErrors.notReady', {
+                ns: 'game',
+                defaultValue: 'Pyodide ainda não está pronto. Aguarde o carregamento.',
+            }),
             hasError: true,
         };
     }

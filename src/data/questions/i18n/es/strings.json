@@ -119,8 +119,8 @@
   },
   "strings_14": {
     "title": "Tren de Palabras",
-    "prompt": "Junta la lista `[\"chu\", \"chu\"]` con \"-\" para hacer un tren:",
-    "explanation": "¡`join` es el pegamento! Usa el guion \"-\" para pegar los vagones y volverse \"chu-chu\". ¡Todos a bordo! 🚂"
+    "prompt": "Junta la lista `[\"piu\", \"i\"]` con \"-\" para hacer un tren:",
+    "explanation": "¡`join` es el pegamento! Usa el guion \"-\" para pegar los vagones y volverse \"piu-i\". ¡Todos a bordo! 🚂"
   },
   "strings_15": {
     "title": "Contando Letras",

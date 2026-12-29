@@ -1,4 +1,5 @@
 import type { PyodideInterface } from './types';
+import i18n from '../../i18n';
 import { PYTHON_RUNTIME_SETUP } from './pythonRuntime';
 import { TURTLE_PYTHON_SHIM } from '../../components/game/turtle/turtle-python-shim';
 
@@ -15,7 +16,7 @@ export async function loadPyodideInstance(
 
         await new Promise<void>((resolve, reject) => {
             script.onload = () => resolve();
-            script.onerror = () => reject(new Error('Falha ao carregar script do Pyodide'));
+            script.onerror = () => reject(new Error(i18n.t('errors.pyodideScript', { ns: 'common', defaultValue: 'Falha ao carregar script do Pyodide' })));
             document.head.appendChild(script);
         });
     }

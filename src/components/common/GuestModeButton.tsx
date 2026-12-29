@@ -7,25 +7,24 @@ const ADJECTIVES = ['Veloz', 'Esperto', 'Curioso', 'Valente', 'Sábio', 'Alegre'
 const NOUNS = ['Viajante', 'Explorador', 'Aventureiro', 'Cientista', 'Mago', 'Ninja'];
 
 /**
- * Gera um nome aleatório divertido para convidados.
- */
-function generateGuestName(): string {
-    const adj = ADJECTIVES[Math.floor(Math.random() * ADJECTIVES.length)];
-    const noun = NOUNS[Math.floor(Math.random() * NOUNS.length)];
-    return `${noun} ${adj}`;
-}
-
-/**
  * Botão reutilizável para entrar como convidado.
  * Gera um nome aleatório divertido e navega para /game.
  */
 export function GuestModeButton() {
-    const { t } = useTranslation('auth');
+    const { t, i18n } = useTranslation(['auth', 'common']);
     const { enterAsGuest } = useAuth();
     const navigate = useNavigate();
 
     const handleGuestMode = () => {
-        enterAsGuest(generateGuestName());
+        const rawAdj = t('common:guestNames.adjectives', { returnObjects: true, defaultValue: ADJECTIVES });
+        const rawNoun = t('common:guestNames.nouns', { returnObjects: true, defaultValue: NOUNS });
+        const adjectives = Array.isArray(rawAdj) && rawAdj.length > 0 ? (rawAdj as string[]) : ADJECTIVES;
+        const nouns = Array.isArray(rawNoun) && rawNoun.length > 0 ? (rawNoun as string[]) : NOUNS;
+        const adj = adjectives[Math.floor(Math.random() * adjectives.length)];
+        const noun = nouns[Math.floor(Math.random() * nouns.length)];
+        const lang = (i18n.language || 'pt').split('-')[0].toLowerCase();
+        const guestName = lang === 'en' || lang === 'hi' ? `${adj} ${noun}` : `${noun} ${adj}`;
+        enterAsGuest(guestName);
         navigate('/game', { replace: true });
     };
 

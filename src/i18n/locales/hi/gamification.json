@@ -1,431 +1,686 @@
 {
-    "seoTitle": "पुरस्कार और उपलब्धियां",
-    "seoDescription": "अपनी प्रगति, स्तर, उपलब्धियों को ट्रैक करें और PyExplorer स्टोर से आइटम खरीदें।",
-    "breadcrumb": "पुरस्कार",
-    "pageTitle": "🏆 पुरस्कार और उपलब्धियां",
-    "tabs": {
-        "achievements": "उपलब्धियां",
-        "missions": "मिशन",
-        "shop": "दुकान",
-        "overview": "अवलोकन",
-        "ranking": "रैंकिंग"
-    },
-    "achievements": {
-        "title": "उपलब्धियां",
-        "unlocked": "अनलॉक किया गया",
-        "locked": "लॉक किया गया",
-        "keepPlaying": "अनलॉक करने के लिए खेलते रहें!",
-        "points": "अंक",
-        "total": "कुल उपलब्धियां:",
-        "recent": "हाल की उपलब्धियां",
-        "empty": "अभी तक कोई उपलब्धि अनलॉक नहीं हुई है",
-        "seeAll": "सभी देखें",
-        "filterAll": "सभी",
-        "unlockedOnly": "अनलॉक की गई",
-        "items": {
-            "first_question": {
-                "name": "पहला कदम",
-                "description": "अपना पहला प्रश्न पूरा करें",
-                "condition": "1 प्रश्न पूरा करें"
-            },
-            "ten_questions": {
-                "name": "समर्पित",
-                "description": "10 प्रश्न पूरे करें",
-                "condition": "10 प्रश्न पूरे करें"
-            },
-            "fifty_questions": {
-                "name": "मेहनती छात्र",
-                "description": "50 प्रश्न पूरे करें",
-                "condition": "50 प्रश्न पूरे करें"
-            },
-            "hundred_questions": {
-                "name": "ज्ञान के उस्ताद",
-                "description": "100 प्रश्न पूरे करें",
-                "condition": "100 प्रश्न पूरे करें"
-            },
-            "first_world": {
-                "name": "एक्सप्लोरर",
-                "description": "एक पूरी दुनिया पूरी करें",
-                "condition": "एक दुनिया की सभी चुनौतियां पूरी करें"
-            },
-            "perfect_world": {
-                "name": "पूर्णता",
-                "description": "एक दुनिया के सभी प्रश्नों पर 3 सितारे प्राप्त करें",
-                "condition": "एक दुनिया के सभी प्रश्नों पर 3 सितारे प्राप्त करें"
-            },
-            "streak_3": {
-                "name": "तैयारी शुरू",
-                "description": "लगातार 3 दिनों तक अध्ययन करें",
-                "condition": "3 दिनों की लकीर बनाए रखें"
-            },
-            "streak_7": {
-                "name": "विजयी सप्ताह",
-                "description": "लगातार 7 दिनों तक अध्ययन करें",
-                "condition": "7 दिनों की लकीर बनाए रखें"
-            },
-            "streak_30": {
-                "name": "दृढ़ आदत",
-                "description": "लगातार 30 दिनों तक अध्ययन करें",
-                "condition": "30 दिनों की लकीर बनाए रखें"
-            },
-            "all_worlds": {
-                "name": "PyExplorer लेजेंड",
-                "description": "खेल की सभी दुनिया पूरी करें",
-                "condition": "यात्रा की सभी दुनिया पूरी करें"
-            },
-            "speed_demon": {
-                "name": "बिजली की गति",
-                "description": "15 सेकंड से कम समय में प्रश्न हल करें",
-                "condition": "तेजी से प्रश्न हल करें"
-            },
-            "night_owl": {
-                "name": "रात का उल्लू",
-                "description": "रात 10 बजे के बाद एक प्रश्न हल करें",
-                "condition": "रात में प्रश्न हल करें"
-            },
-            "early_bird": {
-                "name": "प्रातः काल उठने वाला",
-                "description": "सुबह 7 बजे से पहले एक प्रश्न हल करें",
-                "condition": "सुबह जल्दी प्रश्न हल करें"
-            },
-            "shop_collector": {
-                "name": "संग्राहक",
-                "description": "अवतार शॉप में 5 आइटम प्राप्त करें",
-                "condition": "दुकान में 5 आइटम खरीदें"
-            },
-            "first_pet": {
-                "name": "नया दोस्त",
-                "description": "अपना पहला पालतू जानवर पालें",
-                "condition": "पालतू जानवर का अंडा सेएं"
-            },
-            "pet_max": {
-                "name": "परम साथी",
-                "description": "अपने पालतू जानवर को अधिकतम चरण तक विकसित करें",
-                "condition": "पालतू जानवर को अधिकतम स्तर पर विकसित करें"
-            },
-            "boss_slayer": {
-                "name": "बॉस का शिकारी",
-                "description": "अपने पहले बॉस को हराएं",
-                "condition": "बॉस की लड़ाई जीतें"
-            }
-        }
-    },
-    "missions": {
-        "title": "सक्रिय मिशन",
-        "reward": "पुरस्कार:",
-        "completed": "पूरा हुआ!",
-        "progress": "प्रगति:",
-        "today": "आज के मिशन",
-        "seeAll": "सभी मिशन देखें",
-        "daily": "दैनिक",
-        "dailyMissions": "दैनिक मिशन",
-        "highDifficulty": "उच्च कठिनाई",
-        "master": "मास्टर",
-        "masterChallenges": "मास्टर चुनौतियाँ",
-        "renewsMidnight": "मध्यरात्रि में नवीनीकृत होता है",
-        "renewsSunday": "रविवार को नवीनीकृत होता है",
-        "secretChallenge": "गुप्त चुनौती",
-        "secretChallengeDesc": "प्रकट करने के लिए छिपे हुए उद्देश्यों को पूरा करें!",
-        "weekly": "साप्ताहिक",
-        "weeklyMissions": "साप्ताहिक मिशन",
-        "items": {
-            "daily_questions_3": {
-                "title": "दैनिक अभ्यास",
-                "description": "आज 3 प्रश्न हल करें"
-            },
-            "daily_stars_5": {
-                "title": "तारा शिकारी",
-                "description": "नई चुनौतियों में 5 सितारे अर्जित करें"
-            },
-            "daily_perfect_1": {
-                "title": "प्रतिभाशाली दिमाग",
-                "description": "बिना संकेत के पहले प्रयास में प्रश्न सही करें"
-            },
-            "weekly_questions_20": {
-                "title": "साप्ताहिक मैराथन",
-                "description": "इस सप्ताह 20 प्रश्न हल करें"
-            },
-            "weekly_worlds_1": {
-                "title": "भूमि विजेता",
-                "description": "इस सप्ताह 1 पूरी दुनिया पूरी करें"
-            },
-            "weekly_streak_5": {
-                "title": "पूर्ण ध्यान",
-                "description": "इस सप्ताह कम से कम 5 दिनों की लकीर बनाए रखें"
-            }
-        }
-    },
-    "shop": {
-        "title": "अवतार शॉप",
-        "diamondsAvailable": "उपलब्ध हीरे:",
-        "equipped": "सज्जित",
-        "equip": "सुसज्जित करें",
-        "buy": "के लिए खरीदें",
-        "notEnoughDiamonds": "आपके पास पर्याप्त हीरे नहीं हैं"
-    },
-    "shopItems": {
-        "avatar_snake_green": {
-            "name": "क्लासिक सांप",
-            "description": "हर पायथन एक्सप्लोरर का शुरुआती अवतार!"
-        },
-        "avatar_robot": {
-            "name": "टेक रोबोट",
-            "description": "किसी भी बग को हल करने के लिए प्रोग्राम किया गया!"
-        },
-        "avatar_wizard": {
-            "name": "कोड जादूगर",
-            "description": "कमांड को शुद्ध जादू में बदलता है!"
-        },
-        "avatar_ninja": {
-            "name": "एल्गोरिदम निंजा",
-            "description": "तेज, शांत और सिंटैक्स त्रुटियों से मुक्त!"
-        },
-        "avatar_dragon": {
-            "name": "पाय ड्रैगन",
-            "description": "सभी भाषाओं में महारत हासिल करने वालों के लिए सर्वोच्च शक्ति!"
-        },
-        "frame_bronze": {
-            "name": "कांस्य फ़्रेम",
-            "description": "आपके अवतार के लिए एक सरल और सुंदर फ़्रेम।"
-        },
-        "frame_silver": {
-            "name": "चांदी का फ़्रेम",
-            "description": "इस चांदी जैसी चमक के साथ अपनी प्रगति दिखाएं।"
-        },
-        "frame_gold": {
-            "name": "सोने का फ़्रेम",
-            "description": "पौराणिक सुनहरे बॉर्डर के साथ अलग दिखें!"
-        },
-        "frame_rainbow": {
-            "name": "इंद्रधनुष फ़्रेम",
-            "description": "सच्चे चैंपियनों के लिए एनिमेटेड और चमकदार रंग!"
-        },
-        "title_beginner": {
-            "name": "शुरुआती",
-            "description": "कोड में पहले कदम उठाना।"
-        },
-        "title_coder": {
-            "name": "प्रोग्रामर",
-            "description": "अविश्वसनीय सॉफ्टवेयर बनाने में सक्षम।"
-        },
-        "title_master": {
-            "name": "पायथन मास्टर",
-            "description": "भाषा की सभी संरचनाओं और रहस्यों का उस्ताद।"
-        }
-    },
-    "levelBadge": {
-        "level": "स्तर {{level}}",
-        "xp": "XP",
-        "max": "अधिकतम"
-    },
-    "levels": {
-        "1": {
-            "name": "पायथन प्रशिक्षु"
-        },
-        "2": {
-            "name": "डेटा एक्सप्लोरर"
-        },
-        "3": {
-            "name": "वेरिएबल मास्टर"
-        },
-        "4": {
-            "name": "लॉजिक गार्जियन"
-        },
-        "5": {
-            "name": "फ़ंक्शन वास्तुकार"
-        },
-        "6": {
-            "name": "कोड इंजीनियर"
-        },
-        "7": {
-            "name": "एल्गोरिदम जादूगर"
-        },
-        "8": {
-            "name": "ज्ञान का शूरवीर"
-        },
-        "9": {
-            "name": "प्रोग्रामिंग का स्वामी"
-        },
-        "10": {
-            "name": "ग्रांडमास्टर पायथन"
-        }
-    },
-    "powerups": {
-        "title": "उपलब्ध पावर-अप",
-        "fifty_fifty": {
-            "name": "50/50",
-            "description": "बहुविकल्पी प्रश्नों में दो गलत विकल्पों को हटाता है।"
-        },
-        "extra_hint": {
-            "name": "अतिरिक्त संकेत",
-            "description": "बिना किसी सितारे की लागत के एक विशेष संकेत प्राप्त करें।"
-        },
-        "double_stars": {
-            "name": "दोगुने सितारे",
-            "description": "अगले पूर्ण प्रश्न पर अर्जित सितारों को दोगुना करता है।"
-        },
-        "freeze_streak": {
-            "name": "लकीर फ्रीज",
-            "description": "यदि आप एक दिन खेलना भूल जाते हैं तो आपकी लकीर की रक्षा करता है।"
-        }
-    },
-    "powerUpBar": {
-        "ariaActive": "{{name}} सक्रिय किया गया",
-        "ariaBuy": "{{name}} को {{price}} सितारों में खरीदें",
-        "ariaUse": "{{name}} का उपयोग करें",
-        "ariaUseAvailable": "{{name}} का उपयोग करें। {{quantity}} उपलब्ध हैं।",
-        "btnActive": "सक्रिय",
-        "btnUse": "उपयोग करें",
-        "buyAndUse": "खरीदें और उपयोग करें",
-        "buyFor": "{{price}} सितारों में खरीदें",
-        "cancel": "रद्द करें",
-        "compactBuyTitle": "{{desc}} ({{price}}⭐ में खरीदें)",
-        "confirmBuyTitle": "{{name}} खरीदें?",
-        "cost": "लागत: ⭐ {{price}} | शेष: ⭐ {{balance}}",
-        "dailyLimit": "दैनिक अधिकतम: {{left}}/{{max}} शेष",
-        "insufficientStars": "अपर्याप्त सितारे",
-        "limitReached": "दैनिक सीमा समाप्त"
-    },
-    "stats": {
-        "score": "स्कोर",
-        "achievements": "उपलब्धियां",
-        "missions": "मिशन",
-        "streak": "लकीर",
-        "completed": "पूरे किए गए",
-        "attempts": "प्रयास"
-    },
-    "avatarShop": {
-        "buy": "{{cost}} 💎 में खरीदें",
-        "empty": "वर्तमान में दुकान में कोई वस्तु उपलब्ध नहीं है",
-        "equipBtn": "सुसज्जित करें",
-        "equippedBadge": "सज्जित",
-        "equippedBtn": "सज्जित",
-        "free": "निःशुल्क",
-        "getFree": "मुफ्त पाएं",
-        "levelReq": "स्तर {{level}} आवश्यक है",
-        "limited": "सीमित संस्करण",
-        "title": "अवतार और फ़्रेम शॉप",
-        "tabs": {
-            "avatar": "अवतार",
-            "frame": "फ़्रेम",
-            "badge": "बैज",
-            "title": "शीर्षक"
-        }
-    },
-    "leaderboard": {
-        "beFirst": "रैंकिंग में शीर्ष पर रहने वाले पहले व्यक्ति बनें!",
-        "empty": "लीडरबोर्ड वर्तमान में खाली है",
-        "errorLoad": "लीडरबोर्ड लोड करने में त्रुटि",
-        "level": "स्तर {{level}}",
-        "loading": "लीडरबोर्ड लोड हो रहा है...",
-        "player": "खिलाड़ी",
-        "title": "रैंकिंग"
-    },
-    "petHabitat": {
-        "btnFeed": "पालतू को खिलाएं",
-        "btnHeat": "अंडा गर्म करें",
-        "eating": "खिलाया जा रहा है...",
-        "eggFull": "अंडा पूरी तरह गर्म हो गया!",
-        "eggFullButton": "अंडा गर्म है ✨",
-        "energyLabel": "ऊर्जा और भूख का स्तर",
-        "energyTitle": "पालतू ऊर्जा",
-        "feedInstruction": "बोनस XP अर्जित करने के लिए अपने पालतू को खिलाएं!",
-        "guestButton": "देखभाल के लिए साइन इन करें",
-        "guestTooltip": "अपने पालतू को पालने और खिलाने के लिए एक खाता बनाएं!",
-        "heatInstruction": "अंडे को तब तक गर्म करें जब तक कि आपका नया साथी बाहर न आ जाए!",
-        "heatLabel": "अंडे की गर्मी का स्तर",
-        "heatTitle": "अंडे की गर्मी",
-        "heating": "गर्म किया जा रहा है...",
-        "moods": {
-            "coding": "कोडिंग कर रहा है",
-            "excited": "उत्साहित",
-            "happy": "खुश",
-            "hungry": "भूखा",
-            "sad": "उदास",
-            "sleeping": "सो रहा है"
-        },
-        "noStars": "खिलाने के लिए कम से कम 10 ⭐ चाहिए!",
-        "noStarsFull": "खिलाने के लिए आपको सितारों की आवश्यकता है!",
-        "petFull": "पालतू का पेट पूरी तरह भरा हुआ है!",
-        "petFullButton": "पालतू तृप्त है ✨",
-        "petting": "आपने अपने साथी को दुलारा! ❤️",
-        "stages": {
-            "adult": "वयस्क",
-            "baby": "शिशु",
-            "egg": "अंडा",
-            "teen": "किशोर"
-        },
-        "title": "पालतू आवास",
-        "titleFeed": "अपने पालतू को खिलाएं",
-        "titleHeat": "अंडा गर्म करें",
-        "types": {
-            "chameleon": "गिरगिट",
-            "dragon": "ड्रैगन",
-            "generic": "साथी",
-            "owl": "उल्लू",
-            "robot": "रोबोट",
-            "snake": "साँप"
-        },
-        "xpLabel": "XP प्रगति",
-        "xpProgress": "XP: {{current}} / {{needed}} (स्तर {{next}} के लिए {{remaining}} XP शेष)",
-        "xpProgressMax": "XP: {{current}} (अधिकतम स्तर)",
-        "xpTooltip": "खुश पालतू सभी खोजों में बोनस XP देते हैं!",
-        "defaultEggName": "रहस्यमयी अंडा",
-        "defaultBabyName": "बेबी शुभंकर"
-    },
-    "evolution": {
-        "awesome": "अद्भुत!",
-        "copied": "क्लिपबोर्ड पर कॉपी किया गया!",
-        "description": "आपका साथी एक नए चरण में विकसित हुआ है!",
-        "share": "उपलब्धि साझा करें",
-        "shareText": "मेरा पालतू PyExplorer पर विकसित हुआ! मेरे साथ खेलकर पायथन सीखें!",
-        "shareTitle": "पालतू विकास!",
-        "title": "आपका पालतू विकसित हुआ!",
-        "type": "विकास चरण"
-    },
-    "streak": {
-        "bonus": "लकीर बोनस",
-        "daysInRow": "लगातार {{count}} दिन",
-        "record": "रिकॉर्ड: {{count}} दिन",
-        "daysInRow_one": "{{count}} दिन लगातार",
-        "daysInRow_other": "{{count}} दिन लगातार",
-        "record_one": "रिकॉर्ड: {{count}} दिन",
-        "record_other": "रिकॉर्ड: {{count}} दिन"
-    },
-    "toast": {
-        "achievementUnlocked": "नई उपलब्धि अनलॉक हुई!",
-        "level": "स्तर",
-        "levelUp": "स्तर बढ़ा!"
-    },
-    "profile": {
-        "guestMode": "अतिथि मोड",
-        "guestWarningText": "आप एक अतिथि खाते का उपयोग कर रहे हैं। क्लाउड में अपनी प्रगति को सहेजने के लिए एक निःशुल्क खाता बनाएं!",
-        "guestWarningTitle": "सूचना: स्थानीय प्रगति",
-        "level": "स्तर {{level}}",
-        "loginRequired": "अपनी पूरी प्रोफ़ाइल देखने के लिए साइन इन करें।",
-        "maxLevel": "अधिकतम स्तर प्राप्त हुआ!",
-        "seoDescription": "PyExplorer प्रोफ़ाइल, प्रगति आँकड़े, उपलब्धियां और पायथन स्तर देखें।",
-        "seoTitle": "आपकी प्रोफ़ाइल - PyExplorer",
-        "worldsProgress": "दुनिया की प्रगति",
-        "xpToNextLevel": "अगले स्तर के लिए {{current}} / {{next}} XP"
-    },
-    "achievementGrid": {
-        "title": "उपलब्धियां",
-        "filterAll": "सभी",
-        "unlockedOnly": "केवल अनलॉक",
-        "empty": "कोई उपलब्धि नहीं मिली",
-        "categories": {
-            "learning": "सीखना",
-            "streak": "लकीर",
-            "mastery": "महारत",
-            "social": "सामाजिक",
-            "special": "विशेष",
-            "boss": "बॉस",
-            "collection": "संग्रह"
-        }
-    },
-    "notifications": {
-        "shield": "स्ट्रीक शील्ड!",
-        "missionComplete": "मिशन पूरा हुआ!"
+  "seoTitle": "पुरस्कार और उपलब्धियां",
+  "seoDescription": "अपनी प्रगति, स्तर, उपलब्धियों को ट्रैक करें और PyExplorer स्टोर से आइटम खरीदें।",
+  "breadcrumb": "पुरस्कार",
+  "pageTitle": "🏆 पुरस्कार और उपलब्धियां",
+  "tabs": {
+    "achievements": "उपलब्धियां",
+    "missions": "मिशन",
+    "shop": "दुकान",
+    "overview": "अवलोकन",
+    "ranking": "रैंकिंग"
+  },
+  "achievements": {
+    "title": "उपलब्धियां",
+    "unlocked": "अनलॉक किया गया",
+    "locked": "लॉक किया गया",
+    "keepPlaying": "अनलॉक करने के लिए खेलते रहें!",
+    "points": "अंक",
+    "total": "कुल उपलब्धियां:",
+    "recent": "हाल की उपलब्धियां",
+    "empty": "अभी तक कोई उपलब्धि अनलॉक नहीं हुई है",
+    "seeAll": "सभी देखें",
+    "filterAll": "सभी",
+    "unlockedOnly": "अनलॉक की गई",
+    "items": {
+      "first_question": {
+        "name": "पहला कदम",
+        "description": "अपना पहला प्रश्न पूरा करें",
+        "condition": "1 प्रश्न पूरा करें"
+      },
+      "ten_questions": {
+        "name": "समर्पित",
+        "description": "10 प्रश्न पूरे करें",
+        "condition": "10 प्रश्न पूरे करें"
+      },
+      "fifty_questions": {
+        "name": "मेहनती छात्र",
+        "description": "50 प्रश्न पूरे करें",
+        "condition": "50 प्रश्न पूरे करें"
+      },
+      "hundred_questions": {
+        "name": "ज्ञान के उस्ताद",
+        "description": "100 प्रश्न पूरे करें",
+        "condition": "100 प्रश्न पूरे करें"
+      },
+      "first_world": {
+        "name": "एक्सप्लोरर",
+        "description": "एक पूरी दुनिया पूरी करें",
+        "condition": "एक दुनिया की सभी चुनौतियां पूरी करें"
+      },
+      "perfect_world": {
+        "name": "पूर्णता",
+        "description": "एक दुनिया के सभी प्रश्नों पर 3 सितारे प्राप्त करें",
+        "condition": "एक दुनिया के सभी प्रश्नों पर 3 सितारे प्राप्त करें"
+      },
+      "streak_3": {
+        "name": "तैयारी शुरू",
+        "description": "लगातार 3 दिनों तक अध्ययन करें",
+        "condition": "3 दिनों की स्ट्रीक बनाए रखें"
+      },
+      "streak_7": {
+        "name": "विजयी सप्ताह",
+        "description": "लगातार 7 दिनों तक अध्ययन करें",
+        "condition": "7 दिनों की स्ट्रीक बनाए रखें"
+      },
+      "streak_30": {
+        "name": "दृढ़ आदत",
+        "description": "लगातार 30 दिनों तक अध्ययन करें",
+        "condition": "30 दिनों की स्ट्रीक बनाए रखें"
+      },
+      "all_worlds": {
+        "name": "PyExplorer लेजेंड",
+        "description": "खेल की सभी दुनिया पूरी करें",
+        "condition": "यात्रा की सभी दुनिया पूरी करें"
+      },
+      "speed_demon": {
+        "name": "बिजली की गति",
+        "description": "15 सेकंड से कम समय में प्रश्न हल करें",
+        "condition": "तेजी से प्रश्न हल करें"
+      },
+      "night_owl": {
+        "name": "रात का उल्लू",
+        "description": "रात 10 बजे के बाद एक प्रश्न हल करें",
+        "condition": "रात में प्रश्न हल करें"
+      },
+      "early_bird": {
+        "name": "प्रातः काल उठने वाला",
+        "description": "सुबह 7 बजे से पहले एक प्रश्न हल करें",
+        "condition": "सुबह जल्दी प्रश्न हल करें"
+      },
+      "shop_collector": {
+        "name": "संग्राहक",
+        "description": "अवतार शॉप में 5 आइटम प्राप्त करें",
+        "condition": "दुकान में 5 आइटम खरीदें"
+      },
+      "first_pet": {
+        "name": "नया दोस्त",
+        "description": "अपना पहला पालतू अंडा सेएं",
+        "condition": "पालतू जानवर का अंडा सेएं"
+      },
+      "pet_max": {
+        "name": "परम साथी",
+        "description": "अपने पालतू जानवर को अधिकतम चरण तक विकसित करें",
+        "condition": "पालतू जानवर को अधिकतम स्तर पर विकसित करें"
+      },
+      "boss_slayer": {
+        "name": "बॉस का शिकारी",
+        "description": "अपने पहले बॉस को हराएं",
+        "condition": "बॉस की लड़ाई जीतें"
+      },
+      "world_master": {
+        "name": "दुनियाओं का उस्ताद",
+        "description": "5 दुनियाएँ पूरी करें",
+        "condition": "5 दुनियाएँ पूरी करना"
+      },
+      "world_champion": {
+        "name": "विश्व चैंपियन",
+        "description": "10 दुनियाएँ पूरी करें",
+        "condition": "10 दुनियाएँ पूरी करना"
+      },
+      "streak_100": {
+        "name": "निरंतरता की मिसाल",
+        "description": "100 दिनों की स्ट्रीक बनाए रखें",
+        "condition": "लगातार 100 दिन खेलें"
+      },
+      "perfect_5": {
+        "name": "बिना गलती के",
+        "description": "लगातार 5 प्रश्न सही करें",
+        "condition": "लगातार 5 सही उत्तर"
+      },
+      "perfect_10": {
+        "name": "मैराथन विजेता",
+        "description": "लगातार 10 प्रश्न सही करें",
+        "condition": "लगातार 10 सही उत्तर"
+      },
+      "perfect_25": {
+        "name": "तेज़ दिमाग",
+        "description": "लगातार 25 प्रश्न सही करें",
+        "condition": "लगातार 25 सही उत्तर"
+      },
+      "weekend_warrior": {
+        "name": "सप्ताहांत योद्धा",
+        "description": "एक सप्ताहांत में 10 प्रश्न पूरे करें",
+        "condition": "शनिवार या रविवार को 10 प्रश्न पूरे करें"
+      },
+      "comeback": {
+        "name": "खेल में वापसी",
+        "description": "7 दिन बाद वापस आएं",
+        "condition": "7 दिन बाद फिर से खेलें"
+      },
+      "giant_slayer": {
+        "name": "दिग्गज विजेता",
+        "description": "अपना पहला बॉस हराएं",
+        "condition": "1 बॉस हराएं"
+      },
+      "legend_hunter": {
+        "name": "लीजेंड हंटर",
+        "description": "3 अलग-अलग बॉस हराएं",
+        "condition": "3 बॉस हराएं"
+      },
+      "the_destroyer": {
+        "name": "विनाशक",
+        "description": "गेम के सभी बॉस हराएं",
+        "condition": "सभी बॉस हराएं"
+      },
+      "untouchable": {
+        "name": "अजेय",
+        "description": "बिना गलती किए पहली बार में बॉस हराएं",
+        "condition": "बिना गलती बॉस हराएं"
+      },
+      "python_polyglot": {
+        "name": "Python बहुभाषी",
+        "description": "आखिरी दुनिया पूरी करें",
+        "condition": "अंतिम दुनिया पूरी करना"
+      },
+      "supreme_perfectionist": {
+        "name": "सर्वोच्च पूर्णतावादी",
+        "description": "3 पूरी दुनियाओं में सभी प्रश्न सही करें",
+        "condition": "3 दुनियाएँ बिना गलती पूरी करें"
+      },
+      "light_speed": {
+        "name": "प्रकाश की गति",
+        "description": "लगातार 5 प्रश्न 20 सेकंड से कम में सही करें",
+        "condition": "लगातार 5 प्रश्न < 20s"
+      },
+      "living_encyclopedia": {
+        "name": "जीवंत विश्वकोश",
+        "description": "कुल 250 प्रश्न पूरे करें",
+        "condition": "250 प्रश्न पूरे करना"
+      },
+      "fashionista": {
+        "name": "फ़ैशनिस्टा",
+        "description": "3 अलग-अलग अवतार खरीदें",
+        "condition": "3 अवतार रखें"
+      },
+      "magnate": {
+        "name": "सितारा सम्राट",
+        "description": "अपने वॉलेट में 1000 सितारे रखें",
+        "condition": "1000 सितारों का बैलेंस"
+      },
+      "personal_museum": {
+        "name": "निजी संग्रहालय",
+        "description": "दुकान के सभी आइटम खरीदें",
+        "condition": "दुकान के सभी आइटम रखें"
+      },
+      "unstoppable": {
+        "name": "अजेय गति",
+        "description": "50 दिनों की स्ट्रीक बनाए रखें",
+        "condition": "50 दिन की स्ट्रीक"
+      },
+      "code_year": {
+        "name": "कोड का वर्ष",
+        "description": "365 दिनों की स्ट्रीक बनाए रखें",
+        "condition": "365 दिन की स्ट्रीक"
+      }
     }
+  },
+  "missions": {
+    "title": "सक्रिय मिशन",
+    "reward": "पुरस्कार:",
+    "completed": "पूरा हुआ!",
+    "progress": "प्रगति:",
+    "today": "आज के मिशन",
+    "seeAll": "सभी मिशन देखें",
+    "daily": "दैनिक",
+    "dailyMissions": "दैनिक मिशन",
+    "highDifficulty": "उच्च कठिनाई",
+    "master": "मास्टर",
+    "masterChallenges": "मास्टर चुनौतियाँ",
+    "renewsMidnight": "मध्यरात्रि में नवीनीकृत होता है",
+    "renewsSunday": "रविवार को नवीनीकृत होता है",
+    "secretChallenge": "गुप्त चुनौती",
+    "secretChallengeDesc": "प्रकट करने के लिए छिपे हुए उद्देश्यों को पूरा करें!",
+    "weekly": "साप्ताहिक",
+    "weeklyMissions": "साप्ताहिक मिशन",
+    "items": {
+      "daily_questions_3": {
+        "title": "दैनिक अभ्यास",
+        "description": "आज 3 प्रश्न हल करें"
+      },
+      "daily_stars_5": {
+        "title": "तारा शिकारी",
+        "description": "नई चुनौतियों में 5 सितारे अर्जित करें"
+      },
+      "daily_perfect_1": {
+        "title": "प्रतिभाशाली दिमाग",
+        "description": "बिना संकेत के पहले प्रयास में प्रश्न सही करें"
+      },
+      "weekly_questions_20": {
+        "title": "साप्ताहिक मैराथन",
+        "description": "इस सप्ताह 20 प्रश्न हल करें"
+      },
+      "weekly_worlds_1": {
+        "title": "भूमि विजेता",
+        "description": "इस सप्ताह 1 पूरी दुनिया पूरी करें"
+      },
+      "weekly_streak_5": {
+        "title": "पूर्ण ध्यान",
+        "description": "इस सप्ताह कम से कम 5 दिनों की स्ट्रीक बनाए रखें"
+      },
+      "daily_student": {
+        "title": "आज का विद्यार्थी",
+        "description": "आज 3 प्रश्न पूरे करें"
+      },
+      "daily_sharpshooter": {
+        "title": "अचूक निशानेबाज़",
+        "description": "लगातार 5 प्रश्न सही करें"
+      },
+      "daily_star_hunter": {
+        "title": "सितारा शिकारी",
+        "description": "आज 30 सितारे कमाएं"
+      },
+      "daily_basic_explorer": {
+        "title": "मूल एक्सप्लोरर",
+        "description": "पहले कदम के 2 प्रश्न पूरे करें"
+      },
+      "daily_mathematician": {
+        "title": "गणितज्ञ",
+        "description": "जादुई संख्याओं के 2 प्रश्न पूरे करें"
+      },
+      "weekly_marathoner": {
+        "title": "मैराथन विजेता",
+        "description": "इस सप्ताह 15 प्रश्न पूरे करें"
+      },
+      "weekly_conqueror": {
+        "title": "विजेता",
+        "description": "एक पूरी दुनिया जीतें"
+      },
+      "weekly_consistent": {
+        "title": "नियमित खिलाड़ी",
+        "description": "इस सप्ताह 5 दिन खेलें"
+      },
+      "weekly_star_collector": {
+        "title": "सितारा संग्राहक",
+        "description": "इस सप्ताह 100 सितारे जमा करें"
+      },
+      "weekly_max_precision": {
+        "title": "अधिकतम सटीकता",
+        "description": "लगातार 20 प्रश्न सही करें"
+      },
+      "endgame_speedrun": {
+        "title": "स्पीडरन",
+        "description": "3 प्रश्न 45 सेकंड से कम में फिर से करें"
+      },
+      "endgame_perfect_score": {
+        "title": "पूरे अंक",
+        "description": "3 पुराने प्रश्नों में अपना स्कोर सुधारें"
+      },
+      "endgame_syntax_master": {
+        "title": "सिंटैक्स मास्टर",
+        "description": "लगातार 5 प्रश्न बिना गलती के हल करें"
+      }
+    },
+    "reviewTitle": "रिवीज़न: {{title}}",
+    "reviewDescription": "{{description}} (अभ्यास)"
+  },
+  "shop": {
+    "title": "अवतार शॉप",
+    "diamondsAvailable": "उपलब्ध हीरे:",
+    "equipped": "सज्जित",
+    "equip": "सुसज्जित करें",
+    "buy": "के लिए खरीदें",
+    "notEnoughDiamonds": "आपके पास पर्याप्त हीरे नहीं हैं"
+  },
+  "shopItems": {
+    "avatar_snake_green": {
+      "name": "क्लासिक सांप",
+      "description": "हर पायथन एक्सप्लोरर का शुरुआती अवतार!"
+    },
+    "avatar_robot": {
+      "name": "टेक रोबोट",
+      "description": "किसी भी बग को हल करने के लिए प्रोग्राम किया गया!"
+    },
+    "avatar_wizard": {
+      "name": "कोड जादूगर",
+      "description": "कमांड को शुद्ध जादू में बदलता है!"
+    },
+    "avatar_ninja": {
+      "name": "एल्गोरिदम निंजा",
+      "description": "तेज, शांत और सिंटैक्स त्रुटियों से मुक्त!"
+    },
+    "avatar_dragon": {
+      "name": "Py ड्रैगन",
+      "description": "सभी भाषाओं में महारत हासिल करने वालों के लिए सर्वोच्च शक्ति!"
+    },
+    "frame_bronze": {
+      "name": "कांस्य फ़्रेम",
+      "description": "आपके अवतार के लिए एक सरल और सुंदर फ़्रेम।"
+    },
+    "frame_silver": {
+      "name": "चांदी का फ़्रेम",
+      "description": "इस चांदी जैसी चमक के साथ अपनी प्रगति दिखाएं।"
+    },
+    "frame_gold": {
+      "name": "सोने का फ़्रेम",
+      "description": "पौराणिक सुनहरे बॉर्डर के साथ अलग दिखें!"
+    },
+    "frame_rainbow": {
+      "name": "इंद्रधनुष फ़्रेम",
+      "description": "सच्चे चैंपियनों के लिए एनिमेटेड और चमकदार रंग!"
+    },
+    "title_beginner": {
+      "name": "शुरुआती",
+      "description": "कोड में पहले कदम उठाना।"
+    },
+    "title_coder": {
+      "name": "प्रोग्रामर",
+      "description": "अविश्वसनीय सॉफ्टवेयर बनाने में सक्षम।"
+    },
+    "title_master": {
+      "name": "पायथन मास्टर",
+      "description": "भाषा की सभी संरचनाओं और रहस्यों का उस्ताद।"
+    },
+    "avatar_snake_blue": {
+      "name": "नीला साँप",
+      "description": "एक रहस्यमयी साँप"
+    },
+    "avatar_astronaut": {
+      "name": "अंतरिक्ष यात्री",
+      "description": "कोड की दुनिया की खोज"
+    },
+    "avatar_unicorn": {
+      "name": "जादुई यूनिकॉर्न",
+      "description": "शुद्ध जादू!"
+    },
+    "avatar_golden_snake": {
+      "name": "सुनहरा साँप",
+      "description": "महान और चमकदार"
+    },
+    "frame_basic": {
+      "name": "साधारण फ़्रेम",
+      "description": "एक बेसिक फ़्रेम"
+    },
+    "frame_fire": {
+      "name": "आग का फ़्रेम",
+      "description": "धधकता हुआ!"
+    },
+    "frame_ice": {
+      "name": "बर्फ़ का फ़्रेम",
+      "description": "साफ़ कोड जैसा ठंडा"
+    },
+    "frame_nature": {
+      "name": "प्रकृति फ़्रेम",
+      "description": "हरा और जीवंत"
+    },
+    "frame_golden": {
+      "name": "सुनहरा फ़्रेम",
+      "description": "सबसे समर्पित खिलाड़ियों के लिए"
+    },
+    "title_newbie": {
+      "name": "नौसिखिया",
+      "description": "हम सभी यहीं से शुरुआत करते हैं"
+    },
+    "title_pythonista": {
+      "name": "Pythonista",
+      "description": "Python प्रेमी"
+    },
+    "title_hacker": {
+      "name": "हैकर",
+      "description": "निडर एक्सप्लोरर"
+    },
+    "title_legend": {
+      "name": "लेजेंड",
+      "description": "दिग्गज दर्जा"
+    },
+    "title_immortal": {
+      "name": "अमर",
+      "description": "समय से परे"
+    }
+  },
+  "levelBadge": {
+    "level": "स्तर {{level}}",
+    "xp": "XP",
+    "max": "अधिकतम"
+  },
+  "levels": {
+    "1": {
+      "name": "नौसिखिया"
+    },
+    "2": {
+      "name": "शुरुआती"
+    },
+    "3": {
+      "name": "प्रशिक्षु"
+    },
+    "4": {
+      "name": "विद्यार्थी"
+    },
+    "5": {
+      "name": "एक्सप्लोरर"
+    },
+    "6": {
+      "name": "साहसी"
+    },
+    "7": {
+      "name": "प्रोग्रामर"
+    },
+    "8": {
+      "name": "निर्माता"
+    },
+    "9": {
+      "name": "रणनीतिकार"
+    },
+    "10": {
+      "name": "रक्षक"
+    },
+    "11": {
+      "name": "कारीगर"
+    },
+    "12": {
+      "name": "हैकर"
+    },
+    "13": {
+      "name": "आर्किटेक्ट"
+    },
+    "14": {
+      "name": "मास्टर"
+    },
+    "15": {
+      "name": "ऋषि"
+    },
+    "16": {
+      "name": "गुरु"
+    },
+    "17": {
+      "name": "दूरदर्शी"
+    },
+    "18": {
+      "name": "लेजेंड"
+    },
+    "19": {
+      "name": "अमर"
+    },
+    "20": {
+      "name": "सर्वोच्च Pythonista"
+    }
+  },
+  "powerups": {
+    "title": "उपलब्ध पावर-अप",
+    "fifty_fifty": {
+      "name": "50/50",
+      "description": "बहुविकल्पी प्रश्नों में दो गलत विकल्पों को हटाता है।"
+    },
+    "extra_hint": {
+      "name": "अतिरिक्त संकेत",
+      "description": "बिना किसी सितारे की लागत के एक विशेष संकेत प्राप्त करें।"
+    },
+    "double_stars": {
+      "name": "दोगुने सितारे",
+      "description": "अगले पूर्ण प्रश्न पर अर्जित सितारों को दोगुना करता है।"
+    },
+    "freeze_streak": {
+      "name": "स्ट्रीक फ्रीज",
+      "description": "यदि आप एक दिन खेलना भूल जाते हैं तो आपकी स्ट्रीक की रक्षा करता है।"
+    },
+    "skip": {
+      "name": "प्रश्न छोड़ें (बिना जुर्माने के)",
+      "description": "अपनी स्ट्रीक या जीवन खोए बिना कठिन प्रश्न छोड़ें"
+    },
+    "shield": {
+      "name": "स्ट्रीक शील्ड",
+      "description": "1 दिन के लिए आपकी दैनिक स्ट्रीक की रक्षा करता है"
+    }
+  },
+  "powerUpBar": {
+    "ariaActive": "{{name}} सक्रिय किया गया",
+    "ariaBuy": "{{name}} को {{price}} सितारों में खरीदें",
+    "ariaUse": "{{name}} का उपयोग करें",
+    "ariaUseAvailable": "{{name}} का उपयोग करें। {{quantity}} उपलब्ध हैं।",
+    "btnActive": "सक्रिय",
+    "btnUse": "उपयोग करें",
+    "buyAndUse": "खरीदें और उपयोग करें",
+    "buyFor": "{{price}} सितारों में खरीदें",
+    "cancel": "रद्द करें",
+    "compactBuyTitle": "{{desc}} ({{price}}⭐ में खरीदें)",
+    "confirmBuyTitle": "{{name}} खरीदें?",
+    "cost": "लागत: ⭐ {{price}} | शेष: ⭐ {{balance}}",
+    "dailyLimit": "दैनिक अधिकतम: {{left}}/{{max}} शेष",
+    "insufficientStars": "अपर्याप्त सितारे",
+    "limitReached": "दैनिक सीमा समाप्त"
+  },
+  "stats": {
+    "score": "स्कोर",
+    "achievements": "उपलब्धियां",
+    "missions": "मिशन",
+    "streak": "स्ट्रीक",
+    "completed": "पूरे किए गए",
+    "attempts": "प्रयास"
+  },
+  "avatarShop": {
+    "buy": "{{cost}} 💎 में खरीदें",
+    "empty": "वर्तमान में दुकान में कोई वस्तु उपलब्ध नहीं है",
+    "equipBtn": "सुसज्जित करें",
+    "equippedBadge": "सज्जित",
+    "equippedBtn": "सज्जित",
+    "free": "निःशुल्क",
+    "getFree": "मुफ्त पाएं",
+    "levelReq": "स्तर {{level}} आवश्यक है",
+    "limited": "सीमित संस्करण",
+    "title": "अवतार और फ़्रेम शॉप",
+    "tabs": {
+      "avatar": "अवतार",
+      "frame": "फ़्रेम",
+      "badge": "बैज",
+      "title": "शीर्षक"
+    }
+  },
+  "leaderboard": {
+    "beFirst": "रैंकिंग में शीर्ष पर रहने वाले पहले व्यक्ति बनें!",
+    "empty": "लीडरबोर्ड वर्तमान में खाली है",
+    "errorLoad": "लीडरबोर्ड लोड करने में त्रुटि",
+    "level": "स्तर {{level}}",
+    "loading": "लीडरबोर्ड लोड हो रहा है...",
+    "player": "खिलाड़ी",
+    "title": "रैंकिंग"
+  },
+  "petHabitat": {
+    "btnFeed": "पालतू को खिलाएं",
+    "btnHeat": "अंडा गर्म करें",
+    "eating": "खिलाया जा रहा है...",
+    "eggFull": "अंडा पूरी तरह गर्म हो गया!",
+    "eggFullButton": "अंडा गर्म है ✨",
+    "energyLabel": "ऊर्जा और भूख का स्तर",
+    "energyTitle": "पालतू ऊर्जा",
+    "feedInstruction": "बोनस XP अर्जित करने के लिए अपने पालतू को खिलाएं!",
+    "guestButton": "देखभाल के लिए साइन इन करें",
+    "guestTooltip": "अपने पालतू को पालने और खिलाने के लिए एक खाता बनाएं!",
+    "heatInstruction": "अंडे को तब तक गर्म करें जब तक कि आपका नया साथी बाहर न आ जाए!",
+    "heatLabel": "अंडे की गर्मी का स्तर",
+    "heatTitle": "अंडे की गर्मी",
+    "heating": "गर्म किया जा रहा है...",
+    "moods": {
+      "coding": "कोडिंग कर रहा है",
+      "excited": "उत्साहित",
+      "happy": "खुश",
+      "hungry": "भूखा",
+      "sad": "उदास",
+      "sleeping": "सो रहा है"
+    },
+    "noStars": "खिलाने के लिए कम से कम 10 ⭐ चाहिए!",
+    "noStarsFull": "खिलाने के लिए आपको सितारों की आवश्यकता है!",
+    "petFull": "पालतू का पेट पूरी तरह भरा हुआ है!",
+    "petFullButton": "पालतू तृप्त है ✨",
+    "petting": "आपने अपने साथी को दुलारा! ❤️",
+    "stages": {
+      "adult": "वयस्क",
+      "baby": "शिशु",
+      "egg": "अंडा",
+      "teen": "किशोर"
+    },
+    "title": "पालतू आवास",
+    "titleFeed": "अपने पालतू को खिलाएं",
+    "titleHeat": "अंडा गर्म करें",
+    "types": {
+      "chameleon": "गिरगिट",
+      "dragon": "ड्रैगन",
+      "generic": "साथी",
+      "owl": "उल्लू",
+      "robot": "रोबोट",
+      "snake": "साँप"
+    },
+    "xpLabel": "XP प्रगति",
+    "xpProgress": "XP: {{current}} / {{needed}} (स्तर {{next}} के लिए {{remaining}} XP शेष)",
+    "xpProgressMax": "XP: {{current}} (अधिकतम स्तर)",
+    "xpTooltip": "खुश पालतू सभी खोजों में बोनस XP देते हैं!",
+    "defaultEggName": "रहस्यमयी अंडा",
+    "defaultBabyName": "बेबी शुभंकर",
+    "levelBadge": "स्तर {{level}}",
+    "xpValueText": "{{current}} / {{needed}} XP"
+  },
+  "evolution": {
+    "awesome": "अद्भुत!",
+    "copied": "क्लिपबोर्ड पर कॉपी किया गया!",
+    "description": "आपका साथी एक नए चरण में विकसित हुआ है!",
+    "share": "उपलब्धि साझा करें",
+    "shareText": "मेरा पालतू PyExplorer पर विकसित हुआ! मेरे साथ खेलकर पायथन सीखें!",
+    "shareTitle": "पालतू विकास!",
+    "title": "आपका पालतू विकसित हुआ!",
+    "type": "विकास चरण"
+  },
+  "streak": {
+    "bonus": "स्ट्रीक बोनस",
+    "daysInRow": "लगातार {{count}} दिन",
+    "record": "रिकॉर्ड: {{count}} दिन",
+    "daysInRow_one": "{{count}} दिन लगातार",
+    "daysInRow_other": "{{count}} दिन लगातार",
+    "record_one": "रिकॉर्ड: {{count}} दिन",
+    "record_other": "रिकॉर्ड: {{count}} दिन"
+  },
+  "toast": {
+    "achievementUnlocked": "नई उपलब्धि अनलॉक हुई!",
+    "level": "स्तर",
+    "levelUp": "स्तर बढ़ा!"
+  },
+  "profile": {
+    "guestMode": "अतिथि मोड",
+    "guestWarningText": "आप एक अतिथि खाते का उपयोग कर रहे हैं। क्लाउड में अपनी प्रगति को सहेजने के लिए एक निःशुल्क खाता बनाएं!",
+    "guestWarningTitle": "सूचना: स्थानीय प्रगति",
+    "level": "स्तर {{level}}",
+    "loginRequired": "अपनी पूरी प्रोफ़ाइल देखने के लिए साइन इन करें।",
+    "maxLevel": "अधिकतम स्तर प्राप्त हुआ!",
+    "seoDescription": "PyExplorer प्रोफ़ाइल, प्रगति आँकड़े, उपलब्धियां और पायथन स्तर देखें।",
+    "seoTitle": "आपकी प्रोफ़ाइल - PyExplorer",
+    "worldsProgress": "दुनिया की प्रगति",
+    "xpToNextLevel": "अगले स्तर के लिए {{current}} / {{next}} XP"
+  },
+  "achievementGrid": {
+    "title": "उपलब्धियां",
+    "filterAll": "सभी",
+    "unlockedOnly": "केवल अनलॉक",
+    "empty": "कोई उपलब्धि नहीं मिली",
+    "categories": {
+      "learning": "सीखना",
+      "streak": "स्ट्रीक",
+      "mastery": "महारत",
+      "social": "सामाजिक",
+      "special": "विशेष",
+      "boss": "बॉस",
+      "collection": "संग्रह"
+    }
+  },
+  "notifications": {
+    "shield": "स्ट्रीक शील्ड!",
+    "missionComplete": "मिशन पूरा हुआ!"
+  }
 }

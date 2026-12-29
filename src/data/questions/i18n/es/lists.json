@@ -2,7 +2,7 @@
   "list_1": {
     "title": "Creando una lista",
     "prompt": "¿Qué símbolo usamos para crear una lista en Python?",
-    "explanation": "¡Las listas usan corchetes [ ]! ¡frutas = [\"maçã\", \"banana\"] guarda dos frutas en una lista! 📋"
+    "explanation": "¡Las listas usan corchetes [ ]! ¡frutas = [\"manzana\", \"plátano\"] guarda dos frutas en una lista! 📋"
   },
   "list_2": {
     "title": "El primer ítem es cero",
@@ -12,7 +12,7 @@
   "list_3": {
     "title": "Toma el segundo ítem",
     "prompt": "Completa para mostrar \"banana\" (segundo ítem):",
-    "explanation": "¡La posición 0 es maçã, la posición 1 es banana, la posición 2 es laranja! 🍌"
+    "explanation": "¡La posición 0 es `maçã`, la posición 1 es `banana`, la posición 2 es `laranja`! 🍌"
   },
   "list_4": {
     "title": "Añadir a la lista",

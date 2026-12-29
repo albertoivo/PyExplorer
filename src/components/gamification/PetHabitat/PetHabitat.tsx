@@ -139,7 +139,7 @@ export function PetHabitat() {
                     <span className="pet-habitat__icon" aria-hidden="true">🏠</span>
                     <span className="pet-habitat__title-text">{t('petHabitat.title', 'Habitat do Pet')}</span>
                 </h3>
-                <span className="pet-habitat__level">Lvl {pet.level}</span>
+                <span className="pet-habitat__level">{t('petHabitat.levelBadge', { defaultValue: 'Nv {{level}}', level: pet.level })}</span>
             </div>
 
             <div className={`pet-habitat__stage ${isFull ? 'pet-habitat__stage--full' : ''}`}>
@@ -176,7 +176,7 @@ export function PetHabitat() {
                             aria-valuemin={0}
                             aria-valuemax={neededXP}
                             aria-label={t('petHabitat.xpLabel', 'Progresso de XP')}
-                            aria-valuetext={`${currentLevelXP} de ${neededXP} XP`}
+                            aria-valuetext={t('petHabitat.xpValueText', { defaultValue: '{{current}} de {{needed}} XP', current: currentLevelXP, needed: neededXP })}
                         >
                             <div className="pet-bar-fill pet-bar-fill--xp" style={{ width: `${xpPercent}%` }} />
                         </div>

@@ -55,6 +55,10 @@ export function formatPythonError(error: string): string {
         .replace(
             '🔁 Seu código ficou repetindo sem parar! Confira se o loop tem um jeito de terminar.',
             t('infiniteLoop', '🔁 Seu código ficou repetindo sem parar! Confira se o loop tem um jeito de terminar.')
+        )
+        .replace(
+            'Seu navegador não abriu a janela para digitar a resposta. Tente pelo Chrome ou Safari.',
+            t('promptBlocked', 'Seu navegador não abriu a janela para digitar a resposta. Tente pelo Chrome ou Safari.')
         );
 
     const translations: [RegExp, (...args: string[]) => string][] = [

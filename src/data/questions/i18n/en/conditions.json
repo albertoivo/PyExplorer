@@ -48,7 +48,7 @@
   "cond_or_1": {
     "title": "One or the Other",
     "prompt": "Complete to check if it is Saturday OR Sunday:",
-    "explanation": "or means either one! If ONE condition is true, it enters the if. 🌴"
+    "explanation": "or means either one! If ONE condition is true, it runs the if block. 🌴"
   },
   "cond_not_1": {
     "title": "Negating with not",

@@ -1,6 +1,7 @@
 import type { Achievement, Mission, UserMission, UserStreak, UserPowerUps, PowerUpType } from '../../../types/gamification';
 import { StreakDisplay } from '../StreakDisplay/StreakDisplay';
 import { PowerUpBar } from '../PowerUpBar/PowerUpBar';
+import { getLocalizedMissionText } from '../../../utils/gamification/missionLogic';
 import { useTranslation } from 'react-i18next';
 import './GamificationOverview.css';
 
@@ -57,7 +58,7 @@ export function GamificationOverview({
                             <div key={mission.id} className="mini-mission">
                                 <span className="mini-mission__icon">{mission.icon}</span>
                                 <div className="mini-mission__info">
-                                    <span className="mini-mission__title">{t(`missions.items.${mission.id}.title`, mission.title)}</span>
+                                    <span className="mini-mission__title">{getLocalizedMissionText(mission, t).title}</span>
                                     <div className="mini-mission__bar">
                                         <div className="mini-mission__fill" style={{ width: `${percentage}%` }} />
                                     </div>

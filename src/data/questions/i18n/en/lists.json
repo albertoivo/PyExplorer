@@ -2,7 +2,7 @@
   "list_1": {
     "title": "Creating a list",
     "prompt": "What symbol do we use to create a list in Python?",
-    "explanation": "Lists use square brackets [ ]! frutas = [\"maçã\", \"banana\"] stores two fruits in a list! 📋"
+    "explanation": "Lists use square brackets [ ]! fruits = [\"apple\", \"banana\"] stores two fruits in a list! 📋"
   },
   "list_2": {
     "title": "First item is zero",
@@ -12,7 +12,7 @@
   "list_3": {
     "title": "Get the second item",
     "prompt": "Complete to show \"banana\" (second item):",
-    "explanation": "Position 0 is maçã, position 1 is banana, position 2 is laranja! 🍌"
+    "explanation": "Position 0 is `maçã`, position 1 is `banana`, position 2 is `laranja`! 🍌"
   },
   "list_4": {
     "title": "Add to list",

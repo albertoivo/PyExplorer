@@ -1,6 +1,7 @@
 import { useState, useCallback, useMemo } from 'react';
 import type { UserProgress, UserData } from '../../types/question';
 import { getUserProgress } from '../../firebase/firestore';
+import i18n from '../../i18n';
 
 export const GUEST_PROGRESS_KEY = 'pyexplorer_guest_progress';
 
@@ -41,7 +42,7 @@ export function useProgressStore({ userData, isGuest }: UseProgressStoreProps) {
                 }
             }
         } catch (err) {
-            const message = err instanceof Error ? err.message : 'Erro ao carregar progresso';
+            const message = err instanceof Error ? err.message : i18n.t('errors.loadProgress', { ns: 'common', defaultValue: 'Erro ao carregar progresso' });
             setError(message);
             console.error('Erro ao carregar progresso:', err);
         } finally {

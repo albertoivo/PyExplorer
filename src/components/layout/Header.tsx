@@ -17,7 +17,7 @@ export function Header() {
     const { gamification, currentLevel } = useGamification();
     const { getLocalizedPath } = useLocalizedPath();
 
-    const { t } = useTranslation('common');
+    const { t } = useTranslation(['common', 'gamification']);
     const [menuOpen, setMenuOpen] = useState(false);
 
     // Previne scroll da página quando o menu drawer mobile está aberto
@@ -50,7 +50,7 @@ export function Header() {
         <header className="header">
             <div className="header__container">
                 {/* Logo e Nome do PyExplorer */}
-                <Link to={getLocalizedPath('/')} className="header__logo" aria-label="PyExplorer Página Inicial">
+                <Link to={getLocalizedPath('/')} className="header__logo" aria-label={t('aria.homePage', 'PyExplorer Página Inicial')}>
                     <span className="header__logo-icon-wrapper">
                         {(() => {
                             if (!userData && !isGuest) return <span className="header__logo-emoji">🐍</span>;
@@ -121,9 +121,9 @@ export function Header() {
                                 <span className="mobile-profile__level-badge">{t('nav.level')} {currentLevel?.level || 1}</span>
                             </div>
                             <div className="mobile-profile__info">
-                                <span className="mobile-profile__name">{userData.displayName || 'Explorador'}</span>
+                                <span className="mobile-profile__name">{userData.displayName || t('nav.explorer', 'Explorador')}</span>
                                 {isGuest && <span className="header__user-guest">({t('nav.guest')})</span>}
-                                <span className="mobile-profile__title">{currentLevel?.name || t('nav.explorer')}</span>
+                                <span className="mobile-profile__title">{currentLevel ? t(`gamification:levels.${currentLevel.level}.name`, currentLevel.name) : t('nav.explorer')}</span>
                             </div>
                         </div>
                     )}
@@ -205,7 +205,7 @@ export function Header() {
                                         const avatarIcon = avatarItem?.icon || '🐍';
                                         return <div className="user-pill__avatar">{avatarIcon}</div>;
                                     })()}
-                                    <span className="user-pill__name">{userData.displayName || 'Explorador'}</span>
+                                    <span className="user-pill__name">{userData.displayName || t('nav.explorer', 'Explorador')}</span>
                                     {isGuest && <span className="header__user-guest">({t('nav.guest')})</span>}
                                 </Link>
                                 <button onClick={handleLogout} className="header__logout-icon-btn" title={t('nav.logout')} aria-label={t('nav.logout')}>

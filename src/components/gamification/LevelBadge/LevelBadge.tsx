@@ -1,4 +1,5 @@
 import type { LevelInfo } from '../../../types/gamification';
+import { LEVELS } from '../../../data/gamificationData';
 import { useTranslation } from 'react-i18next';
 import './LevelBadge.css';
 
@@ -25,6 +26,9 @@ export function LevelBadge({
         ? 100
         : ((currentXP - level.minXP) / (level.maxXP - level.minXP)) * 100;
 
+    const isDefaultLevel = LEVELS.some(l => l.level === level.level && l.name === level.name);
+    const levelName = isDefaultLevel ? t(`levels.${level.level}.name`, level.name) : level.name;
+
     return (
         <div
             className={`level-badge level-badge--${size}`}
@@ -36,7 +40,7 @@ export function LevelBadge({
             <div className="level-badge__icon">{level.icon}</div>
             <div className="level-badge__info">
                 <span className="level-badge__level">{t('levelBadge.level', { defaultValue: 'Nível {{level}}',  level: level.level })}</span>
-                <span className="level-badge__name">{level.name}</span>
+                <span className="level-badge__name">{levelName}</span>
             </div>
 
             {showProgress && (

@@ -75,7 +75,7 @@ describe('PetHabitat', () => {
         render(<PetHabitat />);
 
         expect(screen.getByText('Ovo Quentinho')).toBeInTheDocument();
-        expect(screen.getByText('Lvl 1')).toBeInTheDocument();
+        expect(screen.getByText('Nv 1')).toBeInTheDocument();
         expect(screen.getByText('Ovo')).toBeInTheDocument();
         expect(screen.getByText('Dormindo')).toBeInTheDocument();
         expect(screen.getByText('Calor do Ovo')).toBeInTheDocument();
@@ -104,7 +104,7 @@ describe('PetHabitat', () => {
         render(<PetHabitat />);
 
         expect(screen.getByText('Pytinho')).toBeInTheDocument();
-        expect(screen.getByText('Lvl 2')).toBeInTheDocument();
+        expect(screen.getByText('Nv 2')).toBeInTheDocument();
         expect(screen.getByText('Filhote')).toBeInTheDocument();
         expect(screen.getByText('Cobra')).toBeInTheDocument();
         expect(screen.getByText('Feliz')).toBeInTheDocument();
