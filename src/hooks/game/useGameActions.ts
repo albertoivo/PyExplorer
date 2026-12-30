@@ -4,6 +4,7 @@ import type { PowerUpType } from '../../types/gamification';
 import { playSound } from '../../utils/soundEffects';
 import { useNavigate } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
+import { formatLocalizedPath } from '../useLocalizedPath';
 
 type ConfettiFn = (options?: {
     particleCount?: number;
@@ -13,7 +14,7 @@ type ConfettiFn = (options?: {
 }) => void;
 
 export function useGameActions(gameState: ReturnType<typeof import("./useGameState").useGameState>) {
-    const { t } = useTranslation('game');
+    const { t, i18n } = useTranslation('game');
     const navigate = useNavigate();
     const {
         setView,
@@ -180,7 +181,7 @@ export function useGameActions(gameState: ReturnType<typeof import("./useGameSta
                                 t('gameCompleteConfirm', 'PARABÉNS! VOCÊ ZEROU O JOGO! 🏆🐍\n\nTodas as questões foram completadas.\n\nDeseja ir para a página do seu CERTIFICADO agora?')
                             );
                             if (goCert) {
-                                navigate('/certificate');
+                                navigate(formatLocalizedPath('/certificate', i18n.language));
                                 return;
                             }
                         }, 1000);
@@ -203,7 +204,8 @@ export function useGameActions(gameState: ReturnType<typeof import("./useGameSta
         setCurrentQuestionIndex,
         setView,
         questionStartTimeRef,
-        t
+        t,
+        i18n
     ]);
 
     const handleBackToQuestions = useCallback(() => {

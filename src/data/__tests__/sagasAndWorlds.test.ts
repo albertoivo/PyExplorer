@@ -1,9 +1,16 @@
 import { describe, it, expect } from 'vitest';
 import { SAGAS, WORLDS, getSagaByWorld } from '../worlds';
 import { ALL_QUESTIONS } from '../questions';
+import ptWorlds from '../../i18n/locales/pt/worlds.json';
 import type { World } from '../../types/question';
 
 describe('Sagas and Worlds Data Integrity', () => {
+    it('keeps Portuguese world texts equal to the canonical data', () => {
+        for (const { id, name, description } of WORLDS) {
+            expect(ptWorlds[id], id).toEqual({ name, description });
+        }
+    });
+
     it('should have 4 valid sagas defined', () => {
         expect(SAGAS).toHaveLength(4);
         SAGAS.forEach(saga => {

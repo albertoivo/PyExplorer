@@ -26,7 +26,7 @@ export const SagaBanner = memo(function SagaBanner({
             data-testid={`saga-banner-${saga.id}`}
         >
             <div className="saga-banner__icon-box">
-                <span className="saga-banner__icon" role="img" aria-label={saga.title}>
+                <span className="saga-banner__icon" role="img" aria-label={t(`sagas.${saga.id}.title`, saga.title)}>
                     {saga.icon}
                 </span>
             </div>

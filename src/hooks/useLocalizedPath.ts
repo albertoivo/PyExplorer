@@ -19,6 +19,15 @@ export function getCleanPath(pathname: string): string {
     return pathname.startsWith('/') ? pathname : `/${pathname}`;
 }
 
+/**
+ * Idioma indicado pelo prefixo da URL (pt quando não há prefixo).
+ * Use em redirecionamentos feitos na carga da página, quando o i18n ainda não trocou de idioma.
+ */
+export function getLangFromPath(pathname: string): string {
+    const first = pathname.split('/').filter(Boolean)[0];
+    return first && supportedLanguages.includes(first as SupportedLanguage) ? first : DEFAULT_LANGUAGE;
+}
+
 const SEO_PATHS: Record<string, Record<string, string>> = {
     '/python-para-criancas': {
         pt: '/python-para-criancas',

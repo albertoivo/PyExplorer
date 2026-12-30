@@ -59,7 +59,13 @@
   "dict_9": {
     "title": "Claves y Valores",
     "prompt": "En `{\"cor\": \"azul\"}`, ¿qué es la \"cor\"?",
-    "explanation": "La \"cor\" es la CLAVE (nombre de la información) y \"azul\" es el VALOR (la información en sí). ¡La clave abre el valor! 🔑"
+    "explanation": "La \"cor\" es la CLAVE (nombre de la información) y \"azul\" es el VALOR (la información en sí). ¡La clave abre el valor! 🔑",
+    "options": [
+      "La Clave (Key)",
+      "El Valor (Value)",
+      "El Índice",
+      "La Lista"
+    ]
   },
   "dict_10": {
     "title": "¿Está en la Mochila?",

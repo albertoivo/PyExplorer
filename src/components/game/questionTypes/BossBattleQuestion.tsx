@@ -30,6 +30,8 @@ export const BossBattleQuestion = memo(function BossBattleQuestion({ question, o
 
     const bossName = question.bossMetadata?.bossName || t('boss.defaultMonsterName', 'Monstro do Código');
 
+    const isHurry = !hasWon && timeLeft < 10;
+
     // Timer de contagem regressiva
     useEffect(() => {
         let interval: NodeJS.Timeout;
@@ -82,14 +84,15 @@ export const BossBattleQuestion = memo(function BossBattleQuestion({ question, o
 
     const editorOptions = useMemo(() => ({
         minimap: { enabled: false },
-        fontSize: 14,
+        fontSize: 16,
         lineNumbers: 'on' as const,
         scrollBeyondLastLine: false,
         automaticLayout: true,
         tabSize: 4,
         wordWrap: 'on' as const,
         accessibilitySupport: 'off' as const,
-    }), []);
+        readOnly: isGameOver,
+    }), [isGameOver]);
 
     const handleEditorChange = useCallback((value: string | undefined) => {
         setCode(value || '');
@@ -114,13 +117,13 @@ export const BossBattleQuestion = memo(function BossBattleQuestion({ question, o
     }
 
     return (
-        <div className={`boss-battle-container ${hasWon ? 'victory' : ''} ${isGameOver ? 'game-over' : ''}`}>
+        <div className={`boss-battle-container ${isGameOver ? 'game-over' : ''} ${isHurry ? 'hurry-up' : ''}`}>
             {/* Header da Batalha: Avatar do Chefe e Barra de Tempo */}
             <div className="boss-header">
                 <div className="boss-info">
-                    <span className="boss-avatar">{question.bossMetadata?.bossAvatar || '👹'}</span>
+                    <span className="boss-avatar-small">{question.bossMetadata?.bossAvatar || '👹'}</span>
                     <div>
-                        <h3>{bossName}</h3>
+                        <span className="boss-name">{bossName}</span>
                         <span className="boss-status">
                             {hasWon
                                 ? t('boss.statusDefeated', 'DERROTADO! 💀')
@@ -131,11 +134,9 @@ export const BossBattleQuestion = memo(function BossBattleQuestion({ question, o
                     </div>
                 </div>
 
-                <div className="boss-timer">
-                    <span className="timer-icon">⏳</span>
-                    <span className={`timer-text ${timeLeft <= 10 ? 'urgent' : ''}`}>
-                        {formatTime(timeLeft)}
-                    </span>
+                <div className={`boss-timer ${isHurry ? 'danger' : ''}`}>
+                    <span>⏰</span>
+                    <span>{formatTime(timeLeft)}</span>
                 </div>
             </div>
 

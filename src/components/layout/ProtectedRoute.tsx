@@ -3,6 +3,7 @@ import { Navigate, useLocation } from 'react-router-dom';
 import { Helmet } from 'react-helmet-async';
 import { useAuth } from '../../hooks/useAuth';
 import { useTranslation } from 'react-i18next';
+import { formatLocalizedPath, getLangFromPath } from '../../hooks/useLocalizedPath';
 import './ProtectedRoute.css';
 
 interface ProtectedRouteProps {
@@ -18,6 +19,7 @@ export function ProtectedRoute({ children, allowGuest = true }: ProtectedRoutePr
     const { t } = useTranslation('common');
     const { user, userData, loading, isGuest } = useAuth();
     const location = useLocation();
+    const loginPath = formatLocalizedPath('/login', getLangFromPath(location.pathname));
 
     // Mostra loading enquanto verifica autenticação ou carrega o perfil do usuário
     if (loading || (user && !userData)) {
@@ -31,12 +33,12 @@ export function ProtectedRoute({ children, allowGuest = true }: ProtectedRoutePr
 
     // Se não há usuário (nem convidado), redireciona para login
     if (!userData && !isGuest) {
-        return <Navigate to="/login" state={{ from: location }} replace />;
+        return <Navigate to={loginPath} state={{ from: location }} replace />;
     }
 
     // Se não permite convidado e é convidado, redireciona
     if (!allowGuest && isGuest) {
-        return <Navigate to="/login" state={{ from: location, requireLogin: true }} replace />;
+        return <Navigate to={loginPath} state={{ from: location, requireLogin: true }} replace />;
     }
 
     return (

@@ -73,6 +73,19 @@ describe('questionsService', () => {
     });
 
     describe('autoSyncQuestions', () => {
+        it('never sends undefined fields, which make Firestore reject the whole batch', async () => {
+            const set = vi.fn();
+            (getDocs as any).mockResolvedValue({ docs: [] });
+            (writeBatch as any).mockReturnValue({ set, delete: vi.fn(), commit: vi.fn() });
+
+            await autoSyncQuestions();
+
+            expect(set).toHaveBeenCalledTimes(2);
+            for (const [, data] of set.mock.calls) {
+                expect(Object.values(data)).not.toContain(undefined);
+            }
+        });
+
         it('should sync questions when differences exist', async () => {
             const batchMock = {
                 set: vi.fn(),

@@ -105,10 +105,10 @@ export const WorldCard = memo(function WorldCard({
 
             {/* Ações Rápidas (Flashcards e Tutorial) */}
             {unlocked && (
-                <div className="world-card__quick-actions">
+                <div className="world-card__actions">
                     {hasTutorial && (
                         <button
-                            className="world-card__quick-btn world-card__quick-btn--tutorial"
+                            className="world-card__action-btn"
                             onClick={(e) => {
                                 e.stopPropagation();
                                 onShowTutorial(world.id);
@@ -120,7 +120,7 @@ export const WorldCard = memo(function WorldCard({
                         </button>
                     )}
                     <button
-                        className="world-card__quick-btn world-card__quick-btn--flashcards"
+                        className="world-card__action-btn"
                         onClick={(e) => {
                             e.stopPropagation();
                             onShowFlashcards(world.id);

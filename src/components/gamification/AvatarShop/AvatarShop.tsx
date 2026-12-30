@@ -143,7 +143,7 @@ export function AvatarShop({ userStars, userLevel, inventory, onBuy, onEquip }: 
                                         onClick={() => handleBuy(item)}
                                         disabled={!affordable || !hasLevel || isBuying}
                                     >
-                                        {isBuying ? '...' : (item.price === 0 ? t('avatarShop.getFree', 'Obter') : t('avatarShop.buy', 'Comprar'))}
+                                        {isBuying ? '...' : (item.price === 0 ? t('avatarShop.getFree', 'Obter') : t('avatarShop.buy', { defaultValue: 'Comprar por {{cost}} 💎', cost: item.price }))}
                                     </button>
                                 </div>
                             ) : (

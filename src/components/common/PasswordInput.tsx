@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { useTranslation } from 'react-i18next';
 
 interface PasswordInputProps extends React.InputHTMLAttributes<HTMLInputElement> {
     id: string;
@@ -6,6 +7,10 @@ interface PasswordInputProps extends React.InputHTMLAttributes<HTMLInputElement>
 
 export const PasswordInput: React.FC<PasswordInputProps> = ({ className = '', style, ...props }) => {
     const [showPassword, setShowPassword] = useState(false);
+    const { t } = useTranslation('auth');
+    const toggleLabel = showPassword
+        ? t('password.hide', 'Ocultar senha')
+        : t('password.show', 'Mostrar senha');
 
     return (
         <div style={{ position: 'relative', width: '100%' }}>
@@ -18,8 +23,8 @@ export const PasswordInput: React.FC<PasswordInputProps> = ({ className = '', st
             <button
                 type="button"
                 onClick={() => setShowPassword(!showPassword)}
-                aria-label={showPassword ? 'Ocultar senha' : 'Mostrar senha'}
-                title={showPassword ? 'Ocultar senha' : 'Mostrar senha'}
+                aria-label={toggleLabel}
+                title={toggleLabel}
                 style={{
                     position: 'absolute',
                     right: '12px',

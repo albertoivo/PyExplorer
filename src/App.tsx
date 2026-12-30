@@ -230,6 +230,8 @@ function AppContent() {
             {/* Rotas com prefixo de idioma (/pt, /en, /es, /hi) */}
             <Route path="/:lang" element={<LanguageRouteWrapper />}>
               {renderRoutes()}
+              {/* 404 dentro do prefixo, para manter o idioma */}
+              <Route path="*" element={<NotFoundPage />} />
             </Route>
 
             {/* Catch-all route para página 404 */}

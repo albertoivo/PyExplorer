@@ -23,7 +23,13 @@
   "loop_4": {
     "title": "While repite mientras...",
     "prompt": "El comando \"while\" repite algo mientras una condición sea...",
-    "explanation": "¡While significa \"mientras\"! Repite mientras la condición sea verdadera. ¡Cuando se vuelve falsa, para! 🔁"
+    "explanation": "¡While significa \"mientras\"! Repite mientras la condición sea verdadera. ¡Cuando se vuelve falsa, para! 🔁",
+    "options": [
+      "Verdadera",
+      "Falsa",
+      "Cero",
+      "Negativa"
+    ]
   },
   "loop_5": {
     "title": "Suma con bucle",

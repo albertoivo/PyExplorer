@@ -47,71 +47,71 @@
     },
     "variables": {
         "name": "World of Variables",
-        "description": "Store data inside magical boxes."
+        "description": "Store information in little magic boxes!"
     },
     "numbers": {
-        "name": "Fun Arithmetic",
-        "description": "Perform calculations and math operations with Python."
+        "name": "Magic Numbers",
+        "description": "Do amazing calculations like a math wizard!"
     },
     "strings": {
-        "name": "Text Manipulation",
-        "description": "Play with words and sentences in amazing ways."
+        "name": "Kingdom of Words",
+        "description": "Play with text and create amazing stories!"
     },
     "user_input": {
-        "name": "Talking to the User",
-        "description": "Learn to ask for input from the person playing."
+        "name": "The Oracle's Temple",
+        "description": "Learn to talk to the user with input()!"
     },
     "turtle_art": {
-        "name": "Turtle Art",
-        "description": "Draw incredible shapes using code!"
+        "name": "Turtle Art Studio",
+        "description": "Create amazing geometric drawings and animations with code!"
     },
     "conditions": {
-        "name": "Making Decisions",
-        "description": "Use IF and ELSE to choose branching paths."
+        "name": "Land of Decisions",
+        "description": "Make choices and create different paths!"
     },
     "loops": {
-        "name": "Island of Repetition",
-        "description": "Make actions repeat multiple times with FOR and WHILE."
+        "name": "Loop Island",
+        "description": "Repeat commands like a sorcerer!"
     },
     "lists": {
         "name": "Forest of Lists",
-        "description": "Store multiple items in a single magical list."
+        "description": "Organize lots of things in a single list!"
     },
     "dictionaries": {
-        "name": "Cave of Dictionaries",
-        "description": "Organize information using keys and values."
+        "name": "The Secret Library",
+        "description": "Keep secrets in dictionaries, tuples and sets!"
     },
     "functions": {
-        "name": "Function Factory",
-        "description": "Create your own reusable commands."
+        "name": "Valley of Functions",
+        "description": "Create your own reusable spells!"
     },
     "modules": {
-        "name": "Module Library",
-        "description": "Import new powers built by other developers."
+        "name": "Module Bazaar",
+        "description": "Use ready-made spells with import, math, random and more!"
     },
     "error_handling": {
-        "name": "Bug Hunter",
-        "description": "Learn to handle errors gracefully without breaking the game."
+        "name": "Bug Fortress",
+        "description": "Protect your code from errors with try/except!"
     },
     "files": {
-        "name": "Master of Files",
-        "description": "Read and save information in text files."
+        "name": "Files of Knowledge",
+        "description": "Read, write and store information in real files!"
     },
     "pythonic": {
-        "name": "Pythonic Style",
-        "description": "Write clean, elegant and efficient code like a pro."
+        "name": "Magic Shortcuts",
+        "description": "Write powerful code with list comprehensions and lambdas!"
     },
     "oop_basics": {
-        "name": "Object-Oriented Programming",
-        "description": "Create your own virtual classes and objects."
+        "name": "The Art of Objects",
+        "description": "Create your own beings and blueprints with classes and OOP!"
     },
     "data_science": {
-        "name": "Data Laboratory",
-        "description": "Explore the fundamentals of data analysis and charts."
+        "name": "Data & AI Lab",
+        "description": "Explore data, statistics and the logic of Artificial Intelligence!"
     },
     "web_api": {
-        "name": "Web Connection",
-        "description": "Fetch live data from real APIs on the internet."
+        "name": "The Web of APIs",
+        "description": "Connect your programs to live information from the internet!"
     },
     "bosses": {
         "name": "Boss Challenges",

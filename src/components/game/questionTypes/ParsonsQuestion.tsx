@@ -170,66 +170,58 @@ export function ParsonsQuestion({
                 {blocks.map((block, index) => (
                     <div
                         key={block.id}
-                        className="parsons-block-wrapper"
-                        style={{ paddingLeft: `${block.indentation * 24}px` }}
+                        className={`parsons-block ${disabled ? 'parsons-block--disabled' : ''}`}
                         draggable={!disabled}
                         onDragStart={(e) => handleDragStart(e, index)}
                         onDragOver={handleDragOver}
                         onDrop={(e) => handleDrop(e, index)}
+                        style={{ '--block-indent': block.indentation } as React.CSSProperties}
                     >
-                        {/* Botões de Indentação (Esquerda) */}
-                        <div className="parsons-indent-controls">
-                            <button
-                                type="button"
-                                className="parsons-btn parsons-btn--indent"
-                                onClick={() => changeIndentation(index, -1)}
-                                disabled={disabled || block.indentation === 0}
-                                title={t('parsons.indentLess')}
-                                aria-label={t('parsons.indentLessLine', { line: index + 1 })}
-                            >
-                                ◀
-                            </button>
-                            <button
-                                type="button"
-                                className="parsons-btn parsons-btn--indent"
-                                onClick={() => changeIndentation(index, 1)}
-                                disabled={disabled || block.indentation >= 4}
-                                title={t('parsons.indentMore')}
-                                aria-label={t('parsons.indentMoreLine', { line: index + 1 })}
-                            >
-                                ▶
-                            </button>
+                        <div className="parsons-block__content">
+                            <span className="parsons-block__drag-handle" title={t('parsons.drag')} aria-hidden="true">☰</span>
+                            <code>{block.content}</code>
                         </div>
 
-                        {/* Bloco de Código com Drag Handle */}
-                        <div className="parsons-block">
-                            <span className="parsons-drag-handle" title={t('parsons.drag')} aria-hidden="true">⋮⋮</span>
-                            <code className="parsons-code">{block.content}</code>
-                        </div>
-
-                        {/* Botões de Reordenação Vertical (Direita - Mobile Friendly) */}
-                        <div className="parsons-order-controls">
-                            <button
-                                type="button"
-                                className="parsons-btn parsons-btn--order"
-                                onClick={() => moveBlock(index, -1)}
-                                disabled={disabled || index === 0}
-                                title={t('parsons.up')}
-                                aria-label={t('parsons.upLine', { line: index + 1 })}
-                            >
-                                ▲
-                            </button>
-                            <button
-                                type="button"
-                                className="parsons-btn parsons-btn--order"
-                                onClick={() => moveBlock(index, 1)}
-                                disabled={disabled || index === blocks.length - 1}
-                                title={t('parsons.down')}
-                                aria-label={t('parsons.downLine', { line: index + 1 })}
-                            >
-                                ▼
-                            </button>
-                        </div>
+                        {!disabled && (
+                            <div className="parsons-block__controls">
+                                <button
+                                    type="button"
+                                    onClick={() => moveBlock(index, -1)}
+                                    disabled={index === 0}
+                                    title={t('parsons.up')}
+                                    aria-label={t('parsons.upLine', { line: index + 1 })}
+                                >
+                                    ▲
+                                </button>
+                                <button
+                                    type="button"
+                                    onClick={() => moveBlock(index, 1)}
+                                    disabled={index === blocks.length - 1}
+                                    title={t('parsons.down')}
+                                    aria-label={t('parsons.downLine', { line: index + 1 })}
+                                >
+                                    ▼
+                                </button>
+                                <button
+                                    type="button"
+                                    onClick={() => changeIndentation(index, -1)}
+                                    disabled={block.indentation === 0}
+                                    title={t('parsons.indentLess')}
+                                    aria-label={t('parsons.indentLessLine', { line: index + 1 })}
+                                >
+                                    ◀
+                                </button>
+                                <button
+                                    type="button"
+                                    onClick={() => changeIndentation(index, 1)}
+                                    disabled={block.indentation >= 4}
+                                    title={t('parsons.indentMore')}
+                                    aria-label={t('parsons.indentMoreLine', { line: index + 1 })}
+                                >
+                                    ▶
+                                </button>
+                            </div>
+                        )}
                     </div>
                 ))}
             </div>

@@ -46,47 +46,47 @@
       "first_world": {
         "name": "Explorador",
         "description": "Complete um mundo inteiro",
-        "condition": "Completar todos os desafios de um mundo"
+        "condition": "Completar todas as questões de um mundo"
       },
       "perfect_world": {
-        "name": "Perfeição",
-        "description": "Consiga 3 estrelas em todas as questões de um mundo",
-        "condition": "Obter 3 estrelas em todas as questões de um mundo"
+        "name": "Perfeição Absoluta",
+        "description": "Complete um mundo sem errar nenhuma questão",
+        "condition": "Gabaritar um mundo inteiro"
       },
       "streak_3": {
-        "name": "Aquecendo os Motores",
-        "description": "Estude por 3 dias seguidos",
-        "condition": "Manter uma sequência de 3 dias"
+        "name": "Iniciante Constante",
+        "description": "Mantenha uma sequência de 3 dias",
+        "condition": "Jogar 3 dias seguidos"
       },
       "streak_7": {
-        "name": "Semana Vitoriosa",
-        "description": "Estude por 7 dias seguidos",
-        "condition": "Manter uma sequência de 7 dias"
+        "name": "Uma Semana de Fogo",
+        "description": "Mantenha uma sequência de 7 dias",
+        "condition": "Jogar 7 dias seguidos"
       },
       "streak_30": {
-        "name": "Hábito de Aço",
-        "description": "Estude por 30 dias seguidos",
-        "condition": "Manter uma sequência de 30 dias"
+        "name": "Mês de Dedicação",
+        "description": "Mantenha uma sequência de 30 dias",
+        "condition": "Jogar 30 dias seguidos"
       },
       "all_worlds": {
-        "name": "Lenda do PyExplorer",
-        "description": "Complete todos os mundos do jogo",
-        "condition": "Concluir todos os mundos da jornada"
+        "name": "Conquistador de Mundos",
+        "description": "Complete todos os mundos",
+        "condition": "Completar todos os mundos do jogo"
       },
       "speed_demon": {
-        "name": "Relâmpago",
-        "description": "Resolva uma questão em menos de 15 segundos",
-        "condition": "Resolver questão rapidamente"
+        "name": "Velocista",
+        "description": "Complete uma questão em menos de 10 segundos",
+        "condition": "Responder corretamente em menos de 10 segundos"
       },
       "night_owl": {
-        "name": "Coruja da Noite",
-        "description": "Resolva uma questão após as 22h",
-        "condition": "Resolver questão no período noturno"
+        "name": "Coruja Noturna",
+        "description": "Jogue depois das 23h",
+        "condition": "Completar uma questão entre 23h e 1h"
       },
       "early_bird": {
         "name": "Madrugador",
-        "description": "Resolva uma questão antes das 7h",
-        "condition": "Resolver questão no início da manhã"
+        "description": "Jogue antes das 7h da manhã",
+        "condition": "Completar uma questão entre 5h e 7h"
       },
       "shop_collector": {
         "name": "Colecionador",
@@ -324,24 +324,24 @@
   },
   "shopItems": {
     "avatar_snake_green": {
-      "name": "Cobrinha Clássica",
-      "description": "O avatar inicial de todo explorador Python!"
+      "name": "Cobra Verde",
+      "description": "A clássica cobra Python"
     },
     "avatar_robot": {
-      "name": "Robô Tech",
-      "description": "Programado para resolver qualquer bug!"
+      "name": "Robô Programador",
+      "description": "Beep boop!"
     },
     "avatar_wizard": {
       "name": "Mago do Código",
-      "description": "Transforma comandos em pura magia!"
+      "description": "Lança feitiços em Python"
     },
     "avatar_ninja": {
-      "name": "Ninja dos Algoritmos",
-      "description": "Rápido, silencioso e sem erros de sintaxe!"
+      "name": "Ninja Coder",
+      "description": "Rápido e silencioso"
     },
     "avatar_dragon": {
-      "name": "Dragão Py",
-      "description": "Poder supremo para quem domina todas as linguagens!"
+      "name": "Dragão de Fogo",
+      "description": "Poderoso e temido"
     },
     "frame_bronze": {
       "name": "Moldura de Bronze",
@@ -356,16 +356,16 @@
       "description": "Destaque-se com a lendária borda dourada!"
     },
     "frame_rainbow": {
-      "name": "Moldura Arco-Íris",
-      "description": "Cores animadas e radiantes para verdadeiros campeões!"
+      "name": "Moldura Arco-íris",
+      "description": "Todas as cores!"
     },
     "title_beginner": {
       "name": "Iniciante",
       "description": "Dando os primeiros passos no código."
     },
     "title_coder": {
-      "name": "Programador",
-      "description": "Capaz de criar programas incríveis."
+      "name": "Coder",
+      "description": "Programador em formação"
     },
     "title_master": {
       "name": "Mestre Python",
@@ -499,15 +499,15 @@
     "title": "Power-Ups Disponíveis",
     "fifty_fifty": {
       "name": "50/50",
-      "description": "Elimina duas alternativas erradas em questões de múltipla escolha."
+      "description": "Elimina duas alternativas incorretas"
     },
     "extra_hint": {
       "name": "Dica Extra",
-      "description": "Ganha uma dica especial sem custo de estrelas."
+      "description": "Receba uma dica adicional sobre a questão"
     },
     "double_stars": {
       "name": "Estrelas em Dobro",
-      "description": "Dobra as estrelas ganhas na próxima questão concluída."
+      "description": "Ganhe o dobro de estrelas na próxima questão"
     },
     "freeze_streak": {
       "name": "Protetor de Ofensiva",
@@ -636,20 +636,22 @@
     "shareText": "Meu pet evoluiu no PyExplorer! Venha aprender Python jogando comigo!",
     "shareTitle": "Evolução do Pet!",
     "title": "Seu Pet Evoluiu!",
-    "type": "Estágio de Evolução"
+    "type": "Tipo: {{type}}"
   },
   "streak": {
-    "bonus": "Bônus de Ofensiva",
+    "bonus": "Bônus de streak: +{{percent}}% XP",
     "daysInRow": "{{count}} dias seguidos",
     "record": "Recorde: {{count}} dias",
     "daysInRow_one": "{{count}} dia seguido",
     "daysInRow_other": "{{count}} dias seguidos",
     "record_one": "Recorde: {{count}} dia",
-    "record_other": "Recorde: {{count}} dias"
+    "record_other": "Recorde: {{count}} dias",
+    "daysLabel_one": "dia seguido",
+    "daysLabel_other": "dias seguidos"
   },
   "toast": {
     "achievementUnlocked": "Nova Conquista Desbloqueada!",
-    "level": "Nível",
+    "level": "Nível {{level}}",
     "levelUp": "Subiu de Nível!"
   },
   "profile": {
@@ -681,6 +683,7 @@
   },
   "notifications": {
     "shield": "Escudo de Streak!",
-    "missionComplete": "Missão Cumprida!"
+    "missionComplete": "Missão Cumprida!",
+    "shieldMessage": "Seu streak foi protegido contra 1 dia de inatividade!"
   }
 }

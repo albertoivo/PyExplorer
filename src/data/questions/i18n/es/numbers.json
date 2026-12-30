@@ -17,7 +17,13 @@
   "num_4": {
     "title": "División en Python",
     "prompt": "¿Cuál es el resultado de 10 / 2 en Python?",
-    "explanation": "¡La división con / siempre da un número con punto decimal! 10 / 2 = 5.0. Para números enteros, usa // (dos barras)."
+    "explanation": "¡La división con / siempre da un número con punto decimal! 10 / 2 = 5.0. Para números enteros, usa // (dos barras).",
+    "options": [
+      "5.0",
+      "5",
+      "2",
+      "Error"
+    ]
   },
   "num_5": {
     "title": "Calcula el doble",

@@ -23,7 +23,13 @@
   "var_4": {
     "title": "¿Qué muestra este código?",
     "prompt": "¿Qué aparece en la pantalla al ejecutar este código?\n\nnome = \"Ana\"\nprint(\"Olá, \" + nome)",
-    "explanation": "¡El + une textos! Python sustituye \"nome\" por el valor guardado (\"Ana\") y lo une con \"Olá, \". Resultado: \"Olá, Ana\"! ¡Es como armar un rompecabezas de palabras! 🧩"
+    "explanation": "¡El + une textos! Python sustituye \"nome\" por el valor guardado (\"Ana\") y lo une con \"Olá, \". Resultado: \"Olá, Ana\"! ¡Es como armar un rompecabezas de palabras! 🧩",
+    "options": [
+      "Olá, Ana",
+      "Olá, nome",
+      "\"Olá, \" + nome",
+      "Error"
+    ]
   },
   "var_5": {
     "title": "Guardando y mostrando",
@@ -38,12 +44,24 @@
   "var_7": {
     "title": "¿Cuál es el tipo?",
     "prompt": "Si hacemos x = \"10\" (con comillas), ¿cuál es el tipo de x?",
-    "explanation": "¿Tiene comillas? ¡Entonces es texto! Aunque tenga un número dentro, las comillas lo convierten en string (texto). ¡\"10\" no sirve para cuentas matemáticas! 🎭"
+    "explanation": "¿Tiene comillas? ¡Entonces es texto! Aunque tenga un número dentro, las comillas lo convierten en string (texto). ¡\"10\" no sirve para cuentas matemáticas! 🎭",
+    "options": [
+      "Número (int)",
+      "Texto (string)",
+      "Lista",
+      "Comando"
+    ]
   },
   "var_type_1": {
     "title": "Tipos de Datos",
     "prompt": "¿Cuáles son los 4 tipos básicos de datos en Python?",
-    "explanation": "¡Python tiene 4 tipos básicos: int (enteros como 10), str (textos como \"Hola\"), float (decimales como 3.14) y bool (True o False)! 🎯"
+    "explanation": "¡Python tiene 4 tipos básicos: int (enteros como 10), str (textos como \"Hola\"), float (decimales como 3.14) y bool (True o False)! 🎯",
+    "options": [
+      "int, str, float, bool",
+      "número, texto, lista, bucle",
+      "print, input, if, for",
+      "Python, Java, C++, Ruby"
+    ]
   },
   "var_type_int": {
     "title": "Convirtiendo en Número",
@@ -98,7 +116,13 @@
   "var_13": {
     "title": "¿Sumando Textos?",
     "prompt": "¿Qué pasa si hacemos: \"1\" + \"1\"?",
-    "explanation": "¡Cuando usamos comillas, son textos! Sumar textos es unirlos. ¡Así que \"1\" con \"1\" se vuelve \"11\"! 🚂"
+    "explanation": "¡Cuando usamos comillas, son textos! Sumar textos es unirlos. ¡Así que \"1\" con \"1\" se vuelve \"11\"! 🚂",
+    "options": [
+      "2 (Número)",
+      "\"11\" (Texto)",
+      "Error",
+      "\"2\" (Texto)"
+    ]
   },
   "var_14": {
     "title": "Subiendo de Nivel",
