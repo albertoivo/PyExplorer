@@ -50,8 +50,8 @@
       },
       "perfect_world": {
         "name": "Perfection",
-        "description": "Get 3 stars on all questions in a world",
-        "condition": "Obtain 3 stars on all questions in a world"
+        "description": "Complete a world without getting any question wrong",
+        "condition": "Ace an entire world"
       },
       "streak_3": {
         "name": "Warming Up",
@@ -75,18 +75,18 @@
       },
       "speed_demon": {
         "name": "Lightning Fast",
-        "description": "Solve a question in under 15 seconds",
-        "condition": "Solve question quickly"
+        "description": "Complete a question in under 10 seconds",
+        "condition": "Answer correctly in under 10 seconds"
       },
       "night_owl": {
         "name": "Night Owl",
-        "description": "Solve a question after 10 PM",
-        "condition": "Solve question during nighttime"
+        "description": "Play after 11 PM",
+        "condition": "Complete a question between 11 PM and 1 AM"
       },
       "early_bird": {
         "name": "Early Bird",
-        "description": "Solve a question before 7 AM",
-        "condition": "Solve question in the early morning"
+        "description": "Play before 7 AM",
+        "condition": "Complete a question between 5 AM and 7 AM"
       },
       "shop_collector": {
         "name": "Collector",

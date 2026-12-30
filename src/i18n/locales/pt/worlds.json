@@ -47,71 +47,71 @@
     },
     "variables": {
         "name": "Mundo das Variáveis",
-        "description": "Guarde dados em caixas mágicas."
+        "description": "Guarde informações em caixinhas mágicas!"
     },
     "numbers": {
-        "name": "Aritmética Divertida",
-        "description": "Faça contas e operações matemáticas com Python."
+        "name": "Números Mágicos",
+        "description": "Faça cálculos incríveis como um mago da matemática!"
     },
     "strings": {
-        "name": "Manipulação de Textos",
-        "description": "Brinque com palavras e frases de formas incríveis."
+        "name": "Reino das Palavras",
+        "description": "Manipule textos e crie histórias incríveis!"
     },
     "user_input": {
-        "name": "Conversando com o Usuário",
-        "description": "Aprenda a pedir informações para quem está jogando."
+        "name": "Templo do Oráculo",
+        "description": "Aprenda a conversar com o usuário com input()!"
     },
     "turtle_art": {
-        "name": "Arte com Turtle",
-        "description": "Desenhe formas incríveis usando código!"
+        "name": "Estúdio de Arte & Turtle",
+        "description": "Crie desenhos geométricos e animações incríveis com código!"
     },
     "conditions": {
-        "name": "Tomando Decisões",
-        "description": "Use IF e ELSE para escolher caminhos."
+        "name": "Terra das Decisões",
+        "description": "Faça escolhas e crie caminhos diferentes!"
     },
     "loops": {
         "name": "Ilha da Repetição",
-        "description": "Faça as coisas acontecerem várias vezes com FOR e WHILE."
+        "description": "Repita comandos como um feiticeiro!"
     },
     "lists": {
         "name": "Floresta das Listas",
-        "description": "Guarde vários itens em uma única lista mágica."
+        "description": "Organize muitas coisas numa única lista!"
     },
     "dictionaries": {
-        "name": "Caverna dos Dicionários",
-        "description": "Organize informações usando chaves e valores."
+        "name": "Biblioteca Secreta",
+        "description": "Guarde segredos em dicionários, tuplas e conjuntos!"
     },
     "functions": {
-        "name": "Fábrica de Funções",
-        "description": "Crie seus próprios comandos reutilizáveis."
+        "name": "Vale das Funções",
+        "description": "Crie suas próprias magias reutilizáveis!"
     },
     "modules": {
-        "name": "Biblioteca de Módulos",
-        "description": "Importe poderes novos feitos por outros programadores."
+        "name": "Bazar de Módulos",
+        "description": "Use magias prontas com import, math, random e mais!"
     },
     "error_handling": {
-        "name": "Caçador de Bugs",
-        "description": "Aprenda a lidar com erros sem quebrar o jogo."
+        "name": "Fortaleza dos Bugs",
+        "description": "Proteja seu código contra erros com try/except!"
     },
     "files": {
-        "name": "Mestre dos Arquivos",
-        "description": "Leia e salve informações em arquivos de texto."
+        "name": "Arquivos do Conhecimento",
+        "description": "Leia, escreva e guarde informações em arquivos reais!"
     },
     "pythonic": {
-        "name": "Estilo Pythonic",
-        "description": "Escreva código bonito e eficiente como um verdadeiro mestre."
+        "name": "Atalhos Mágicos",
+        "description": "Escreva código poderoso com List Comprehensions e Lambdas!"
     },
     "oop_basics": {
-        "name": "Orientação a Objetos",
-        "description": "Crie suas próprias classes e objetos virtuais."
+        "name": "A Arte dos Objetos",
+        "description": "Crie seus próprios seres e blueprints com Classes e POO!"
     },
     "data_science": {
-        "name": "Laboratório de Dados",
-        "description": "Explore os fundamentos de análise de dados e gráficos."
+        "name": "Laboratório de Dados & IA",
+        "description": "Explore dados, estatísticas e lógicas de Inteligência Artificial!"
     },
     "web_api": {
-        "name": "Conexão Web",
-        "description": "Consuma dados de APIs reais na internet."
+        "name": "A Teia da Internet & APIs",
+        "description": "Conecte seus programas com informações vivas da internet!"
     },
     "bosses": {
         "name": "Desafios dos Chefões",

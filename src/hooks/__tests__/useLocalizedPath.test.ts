@@ -1,7 +1,14 @@
 import { describe, it, expect } from 'vitest';
-import { getCleanPath, formatLocalizedPath } from '../useLocalizedPath';
+import { getCleanPath, getLangFromPath, formatLocalizedPath } from '../useLocalizedPath';
 
 describe('useLocalizedPath helper functions', () => {
+    it('getLangFromPath lê o idioma do prefixo da URL', () => {
+        expect(getLangFromPath('/en/game')).toBe('en');
+        expect(getLangFromPath('/hi')).toBe('hi');
+        expect(getLangFromPath('/game')).toBe('pt');
+        expect(getLangFromPath('/')).toBe('pt');
+    });
+
     describe('getCleanPath', () => {
         it('returns / for root or empty path', () => {
             expect(getCleanPath('')).toBe('/');

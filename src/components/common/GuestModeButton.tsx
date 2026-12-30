@@ -1,6 +1,7 @@
 import { useNavigate } from 'react-router-dom';
 import { useAuth } from '../../hooks/useAuth';
 import { useTranslation } from 'react-i18next';
+import { useLocalizedPath } from '../../hooks/useLocalizedPath';
 
 /** Adjetivos e substantivos divertidos para geração de nomes aleatórios */
 const ADJECTIVES = ['Veloz', 'Esperto', 'Curioso', 'Valente', 'Sábio', 'Alegre'];
@@ -14,6 +15,7 @@ export function GuestModeButton() {
     const { t, i18n } = useTranslation(['auth', 'common']);
     const { enterAsGuest } = useAuth();
     const navigate = useNavigate();
+    const { getLocalizedPath } = useLocalizedPath();
 
     const handleGuestMode = () => {
         const rawAdj = t('common:guestNames.adjectives', { returnObjects: true, defaultValue: ADJECTIVES });
@@ -25,7 +27,7 @@ export function GuestModeButton() {
         const lang = (i18n.language || 'pt').split('-')[0].toLowerCase();
         const guestName = lang === 'en' || lang === 'hi' ? `${adj} ${noun}` : `${noun} ${adj}`;
         enterAsGuest(guestName);
-        navigate('/game', { replace: true });
+        navigate(getLocalizedPath('/game'), { replace: true });
     };
 
     return (

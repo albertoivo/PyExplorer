@@ -76,6 +76,19 @@ describe('International Routing and i18n SEO Support', () => {
         });
     });
 
+    it('keeps the language when an anonymous visitor is sent to login', async () => {
+        window.history.pushState({}, '', '/en/game');
+
+        await act(async () => {
+            render(<App />);
+        });
+
+        await waitFor(() => {
+            expect(window.location.pathname).toBe('/en/login');
+            expect(i18n.language).toBe('en');
+        });
+    });
+
     it('renders 404 NotFoundPage for invalid language prefixes', async () => {
         window.history.pushState({}, '', '/fr/about');
 

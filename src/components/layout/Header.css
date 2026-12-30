@@ -328,8 +328,8 @@
    RESPONSIVO MOBILE (Drawer Elegante com Glassmorphism)
    ================================================== */
 
-/* Notebook pequeno: menu na horizontal, só que mais enxuto para não estourar a tela */
-@media (min-width: 1181px) and (max-width: 1500px) {
+/* Menu na horizontal: enxuto em qualquer largura, porque o conteúdo do header vai só até 1400px */
+@media (min-width: 1181px) {
   .header__container,
   .header__nav {
     gap: 0.75rem;
@@ -359,6 +359,32 @@
 
   .header__logout-icon-btn {
     white-space: nowrap;
+  }
+
+  /* Seletor de idioma compacto: só a bandeira, para sobrar espaço para o menu */
+  .header .language-switcher {
+    padding: 4px 8px;
+  }
+
+  .header .language-switcher__icon {
+    display: none;
+  }
+
+  .header .language-switcher__select {
+    width: 36px;
+  }
+}
+
+/* Nas telas de 1280 e 1366px os ícones do menu também saem, senão o botão Sair é cortado */
+@media (min-width: 1181px) and (max-width: 1420px) {
+  .header__nav-link .nav-icon {
+    display: none;
+  }
+}
+
+@media (min-width: 1181px) and (max-width: 1240px) {
+  .user-pill__name {
+    max-width: 70px;
   }
 }
 
