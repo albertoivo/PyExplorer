@@ -228,7 +228,7 @@ export function ProgressiveHints({
                                     onClick={() => handleRevealClick(level as HintLevel)}
                                     disabled={!canShow}
                                 >
-                                    {canShow ? t('hints.revealBtn', 'Revelar Dica') :
+                                    {canShow ? t('hints.revealBtn', { defaultValue: 'Revelar Dica ({{cost}} ⭐)', cost: hint.cost }) :
                                         level > 1 && !isRevealed((level - 1) as HintLevel)
                                             ? t('hints.revealPreviousFirst', 'Revele a dica anterior primeiro')
                                             : t('hints.needStars', { defaultValue: 'Você precisa de {{cost}}⭐',  cost: hint.cost })}
@@ -253,12 +253,14 @@ export function ProgressiveHints({
                 <div className="hints__confirm-overlay" onClick={cancelReveal}>
                     <div className="hints__confirm-modal" onClick={e => e.stopPropagation()}>
                         <span className="hints__confirm-icon">{getHintIcon(showConfirm)}</span>
-                        <h4>{t('hints.revealConfirmTitle', { defaultValue: 'Revelar {{label}}?',  label: getHintLabel(showConfirm) })}</h4>
+                        <h4>{t('hints.revealConfirmTitle', { defaultValue: 'Revelar {{type}}?', type: getHintLabel(showConfirm) })}</h4>
                         <p>
-                            {t('hints.revealConfirmDesc', 'Esta dica custa')} <strong>{hints.hints[showConfirm - 1].cost}⭐</strong>
+                            {t('hints.revealConfirmDesc', { defaultValue: 'Isso custará {{cost}} estrelas.', cost: hints.hints[showConfirm - 1].cost })}
                         </p>
                         <p className="hints__confirm-balance">
-                            {t('hints.balanceCurrent', 'Saldo atual:')} {userStars}⭐ → {t('hints.balanceAfter', 'Após:')} {userStars - hints.hints[showConfirm - 1].cost}⭐
+                            {t('hints.balanceCurrent', { defaultValue: 'Seu saldo atual: {{stars}} ⭐', stars: userStars })}
+                            <br />
+                            {t('hints.balanceAfter', { defaultValue: 'Saldo após revelar: {{after}} ⭐', after: userStars - hints.hints[showConfirm - 1].cost })}
                         </p>
                         <div className="hints__confirm-actions">
                             <button

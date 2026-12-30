@@ -54,7 +54,14 @@
     width: 200px;
     height: 200px;
     background: radial-gradient(circle, rgba(255,215,0,0.6) 0%, rgba(255,255,255,0) 70%);
-    animation: pulse 2s infinite;
+    animation: evolutionPulse 2s infinite;
+    /* Só enfeite: não pode cobrir os botões */
+    pointer-events: none;
+}
+
+.evolution-modal__details h3 {
+    color: #333;
+    margin: 0 0 1.25rem;
 }
 
 .evolution-type {
@@ -97,4 +104,5 @@
 
 @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
 @keyframes scaleIn { from { transform: scale(0.8); opacity: 0; } to { transform: scale(1); opacity: 1; } }
-@keyframes pulse { 0% { transform: translate(-50%, -50%) scale(1); } 50% { transform: translate(-50%, -50%) scale(1.2); } 100% { transform: translate(-50%, -50%) scale(1); } }
+/* Nome próprio: a batalha do chefe também define um "pulse" global */
+@keyframes evolutionPulse { 0% { transform: translate(-50%, -50%) scale(1); } 50% { transform: translate(-50%, -50%) scale(1.2); } 100% { transform: translate(-50%, -50%) scale(1); } }

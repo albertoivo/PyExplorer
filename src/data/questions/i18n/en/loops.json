@@ -23,7 +23,13 @@
   "loop_4": {
     "title": "While Repeats As Long As...",
     "prompt": "The \"while\" command repeats something as long as a condition is...",
-    "explanation": "While repeats as long as the condition is true. When it becomes false, it stops! 🔁"
+    "explanation": "While repeats as long as the condition is true. When it becomes false, it stops! 🔁",
+    "options": [
+      "True",
+      "False",
+      "Zero",
+      "Negative"
+    ]
   },
   "loop_5": {
     "title": "Sum with Loop",

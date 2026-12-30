@@ -49,7 +49,13 @@
   "error_7": {
     "title": "Text + Number = ?",
     "prompt": "What happens if we try to do: print(\"Hello\" + 5)?",
-    "explanation": "Python doesn't know how to add text with a number! It gets confused and gives a TypeError. Use str(5) to fix it! 😵‍💫"
+    "explanation": "Python doesn't know how to add text with a number! It gets confused and gives a TypeError. Use str(5) to fix it! 😵‍💫",
+    "options": [
+      "Shows \"Olá5\"",
+      "Shows \"Olá + 5\"",
+      "Error: TypeError",
+      "Error: ZeroDivisionError"
+    ]
   },
   "error_8": {
     "title": "Ghost Variable",

@@ -59,7 +59,13 @@
   "dict_9": {
     "title": "Keys and Values",
     "prompt": "In `{\"cor\": \"azul\"}`, what is \"cor\"?",
-    "explanation": "\"cor\" is the KEY (name of the information) and \"azul\" is the VALUE (the actual info). The key opens the value! 🔑"
+    "explanation": "\"cor\" is the KEY (name of the information) and \"azul\" is the VALUE (the actual info). The key opens the value! 🔑",
+    "options": [
+      "The Key",
+      "The Value",
+      "The Index",
+      "The List"
+    ]
   },
   "dict_10": {
     "title": "Is it in the Backpack?",

@@ -636,20 +636,22 @@
     "shareText": "मेरा पालतू PyExplorer पर विकसित हुआ! मेरे साथ खेलकर पायथन सीखें!",
     "shareTitle": "पालतू विकास!",
     "title": "आपका पालतू विकसित हुआ!",
-    "type": "विकास चरण"
+    "type": "प्रकार: {{type}}"
   },
   "streak": {
-    "bonus": "स्ट्रीक बोनस",
+    "bonus": "स्ट्रीक बोनस: +{{percent}}% XP",
     "daysInRow": "लगातार {{count}} दिन",
     "record": "रिकॉर्ड: {{count}} दिन",
     "daysInRow_one": "{{count}} दिन लगातार",
     "daysInRow_other": "{{count}} दिन लगातार",
     "record_one": "रिकॉर्ड: {{count}} दिन",
-    "record_other": "रिकॉर्ड: {{count}} दिन"
+    "record_other": "रिकॉर्ड: {{count}} दिन",
+    "daysLabel_one": "दिन लगातार",
+    "daysLabel_other": "दिन लगातार"
   },
   "toast": {
     "achievementUnlocked": "नई उपलब्धि अनलॉक हुई!",
-    "level": "स्तर",
+    "level": "स्तर {{level}}",
     "levelUp": "स्तर बढ़ा!"
   },
   "profile": {
@@ -681,6 +683,7 @@
   },
   "notifications": {
     "shield": "स्ट्रीक शील्ड!",
-    "missionComplete": "मिशन पूरा हुआ!"
+    "missionComplete": "मिशन पूरा हुआ!",
+    "shieldMessage": "आपकी स्ट्रीक 1 दिन की निष्क्रियता से सुरक्षित रही!"
   }
 }

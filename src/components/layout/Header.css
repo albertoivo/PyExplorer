@@ -328,6 +328,22 @@
    RESPONSIVO MOBILE (Drawer Elegante com Glassmorphism)
    ================================================== */
 
+/* Seletor de idioma compacto: só a bandeira. No desktop sobra espaço para o menu
+   e no celular o botão de menu não sai da tela */
+.header .language-switcher {
+  width: auto;
+  margin: 0;
+  padding: 4px 8px;
+}
+
+.header .language-switcher__icon {
+  display: none;
+}
+
+.header .language-switcher__select {
+  width: 34px;
+}
+
 /* Menu na horizontal: enxuto em qualquer largura, porque o conteúdo do header vai só até 1400px */
 @media (min-width: 1181px) {
   .header__container,
@@ -359,19 +375,6 @@
 
   .header__logout-icon-btn {
     white-space: nowrap;
-  }
-
-  /* Seletor de idioma compacto: só a bandeira, para sobrar espaço para o menu */
-  .header .language-switcher {
-    padding: 4px 8px;
-  }
-
-  .header .language-switcher__icon {
-    display: none;
-  }
-
-  .header .language-switcher__select {
-    width: 36px;
   }
 }
 
@@ -553,5 +556,42 @@
     text-align: center;
     padding: 0.85rem;
     font-size: 1rem;
+  }
+}
+/* Celulares: aperta os espaços para logo, pontos, idioma e menu caberem na mesma linha */
+@media (max-width: 420px) {
+  .header__container {
+    padding: 0.65rem 0.75rem;
+    gap: 0.4rem;
+  }
+
+  .header__logo {
+    gap: 0.35rem;
+  }
+
+  .header__logo-text {
+    font-size: 1.05rem;
+  }
+
+  .header__logo-emoji {
+    font-size: 1.5rem;
+  }
+
+  .header__quick-stats {
+    padding: 0.3rem 0.5rem;
+  }
+
+  .header__actions {
+    gap: 0.4rem;
+  }
+
+  .header .language-switcher {
+    padding: 0 6px;
+  }
+}
+
+@media (max-width: 350px) {
+  .header__logo-text {
+    display: none;
   }
 }

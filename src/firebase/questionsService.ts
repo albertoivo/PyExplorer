@@ -28,7 +28,8 @@ function sanitizeForFirestore(question: LocalizedQuestionDocument): Record<strin
         }));
     }
 
-    return data as Record<string, unknown>;
+    // O Firestore recusa o lote inteiro se houver um campo undefined (ex.: bossMetadata fora dos chefes)
+    return Object.fromEntries(Object.entries(data).filter(([, value]) => value !== undefined));
 }
 
 /**

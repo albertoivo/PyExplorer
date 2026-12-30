@@ -636,20 +636,22 @@
     "shareText": "My pet evolved on PyExplorer! Come learn Python by playing with me!",
     "shareTitle": "Pet Evolution!",
     "title": "Your Pet Evolved!",
-    "type": "Evolution Stage"
+    "type": "Type: {{type}}"
   },
   "streak": {
-    "bonus": "Streak Bonus",
+    "bonus": "Streak bonus: +{{percent}}% XP",
     "daysInRow": "{{count}} days in a row",
     "record": "Record: {{count}} days",
     "daysInRow_one": "{{count}} day in a row",
     "daysInRow_other": "{{count}} days in a row",
     "record_one": "Record: {{count}} day",
-    "record_other": "Record: {{count}} days"
+    "record_other": "Record: {{count}} days",
+    "daysLabel_one": "day in a row",
+    "daysLabel_other": "days in a row"
   },
   "toast": {
     "achievementUnlocked": "New Achievement Unlocked!",
-    "level": "Level",
+    "level": "Level {{level}}",
     "levelUp": "Level Up!"
   },
   "profile": {
@@ -681,6 +683,7 @@
   },
   "notifications": {
     "shield": "Streak Shield!",
-    "missionComplete": "Mission Complete!"
+    "missionComplete": "Mission Complete!",
+    "shieldMessage": "Your streak was protected against 1 day of inactivity!"
   }
 }

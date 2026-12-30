@@ -17,7 +17,13 @@
   "basic_4": {
     "title": "¿Qué aparece en la pantalla?",
     "prompt": "Si ejecutamos este código, ¿qué va a aparecer?\n\nprint(5 + 3)",
-    "explanation": "¡Python es muy listo! Cuando le pedimos calcular 5 + 3, hace la cuenta y muestra el resultado: ¡8! ¡Python puede ser tu calculadora personal! 🧮"
+    "explanation": "¡Python es muy listo! Cuando le pedimos calcular 5 + 3, hace la cuenta y muestra el resultado: ¡8! ¡Python puede ser tu calculadora personal! 🧮",
+    "options": [
+      "8",
+      "5 + 3",
+      "\"5 + 3\"",
+      "Nada"
+    ]
   },
   "basic_5": {
     "title": "Los comentarios se ejecutan",

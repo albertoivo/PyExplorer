@@ -23,7 +23,13 @@
   "var_4": {
     "title": "What does this code show?",
     "prompt": "What appears on screen when we run this code?\n\nnome = \"Ana\"\nprint(\"Olá, \" + nome)",
-    "explanation": "The + joins texts! Python replaces \"nome\" with the stored value (\"Ana\") and joins it with \"Olá, \". Result: \"Olá, Ana\"! It's like putting together a word puzzle! 🧩"
+    "explanation": "The + joins texts! Python replaces \"nome\" with the stored value (\"Ana\") and joins it with \"Olá, \". Result: \"Olá, Ana\"! It's like putting together a word puzzle! 🧩",
+    "options": [
+      "Olá, Ana",
+      "Olá, nome",
+      "\"Olá, \" + nome",
+      "Error"
+    ]
   },
   "var_5": {
     "title": "Storing and Displaying",
@@ -38,12 +44,24 @@
   "var_7": {
     "title": "What is the Type?",
     "prompt": "If we do x = \"10\" (with quotes), what is the type of x?",
-    "explanation": "Has quotes? Then it's text! Even if there's a number inside, the quotes turn it into a string (text). \"10\" cannot be used for math calculations! 🎭"
+    "explanation": "Has quotes? Then it's text! Even if there's a number inside, the quotes turn it into a string (text). \"10\" cannot be used for math calculations! 🎭",
+    "options": [
+      "Number (int)",
+      "Text (string)",
+      "List",
+      "Command"
+    ]
   },
   "var_type_1": {
     "title": "Data Types",
     "prompt": "What are the 4 basic data types in Python?",
-    "explanation": "Python has 4 basic types: int (whole numbers like 10), str (text like \"Hello\"), float (decimal numbers like 3.14), and bool (True or False)! 🎯"
+    "explanation": "Python has 4 basic types: int (whole numbers like 10), str (text like \"Hello\"), float (decimal numbers like 3.14), and bool (True or False)! 🎯",
+    "options": [
+      "int, str, float, bool",
+      "number, text, list, loop",
+      "print, input, if, for",
+      "Python, Java, C++, Ruby"
+    ]
   },
   "var_type_int": {
     "title": "Turning into a Number",
@@ -98,7 +116,13 @@
   "var_13": {
     "title": "Adding Texts?",
     "prompt": "What happens if we do: \"1\" + \"1\"?",
-    "explanation": "When we use quotes, they are texts! Adding texts joins them together. So \"1\" with \"1\" becomes \"11\"! 🚂"
+    "explanation": "When we use quotes, they are texts! Adding texts joins them together. So \"1\" with \"1\" becomes \"11\"! 🚂",
+    "options": [
+      "2 (Number)",
+      "\"11\" (Text)",
+      "Error",
+      "\"2\" (Text)"
+    ]
   },
   "var_14": {
     "title": "Leveling Up",

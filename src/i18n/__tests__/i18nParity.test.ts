@@ -61,6 +61,21 @@ describe('i18n Localization Parity & Quality', () => {
                     ).toEqual([]);
                 });
 
+                it(`language '${lang}' should use the same variables as '${BASE_LANG}' in '${filename}'`, () => {
+                    const targetContent = JSON.parse(
+                        fs.readFileSync(path.join(LOCALES_DIR, lang, filename), 'utf8')
+                    );
+                    const valueOf = (obj: unknown, key: string) =>
+                        key.split('.').reduce<unknown>((node, k) => (node as Record<string, unknown>)?.[k], obj);
+                    const variablesOf = (value: unknown) =>
+                        [...new Set(JSON.stringify(value ?? '').match(/{{\w+}}/g) ?? [])].sort();
+
+                    for (const key of baseKeys) {
+                        expect(variablesOf(valueOf(targetContent, key)), `${lang}/${filename}: ${key}`)
+                            .toEqual(variablesOf(valueOf(baseContent, key)));
+                    }
+                });
+
                 it(`language '${lang}' should not contain empty string values in '${filename}'`, () => {
                     const targetContent = JSON.parse(
                         fs.readFileSync(path.join(LOCALES_DIR, lang, filename), 'utf8')

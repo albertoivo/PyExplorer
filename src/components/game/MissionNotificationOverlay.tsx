@@ -27,7 +27,7 @@ export function MissionNotificationOverlay({ notification }: MissionNotification
                 <div className="mission-notification__icon">{isShield ? '🛡️' : '🎯'}</div>
                 <div className="mission-notification__text">
                     <h3>{isShield ? t('notifications.shield', 'Escudo de Streak!') : t('notifications.missionComplete', 'Missão Cumprida!')}</h3>
-                    <p>{notification.title}</p>
+                    <p>{isShield ? t('notifications.shieldMessage', 'Seu streak foi protegido contra 1 dia de inatividade!') : notification.title}</p>
                     {(notification.rewards.stars > 0 || notification.rewards.xp > 0) && (
                         <div className="mission-notification__rewards">
                             {notification.rewards.stars > 0 && <span>⭐ +{notification.rewards.stars}</span>}

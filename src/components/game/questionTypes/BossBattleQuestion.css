@@ -77,6 +77,12 @@
     font-size: 1.2rem;
 }
 
+.boss-status {
+    display: block;
+    color: #cbd5e0;
+    font-size: 0.85rem;
+}
+
 .boss-timer {
     display: flex;
     align-items: center;

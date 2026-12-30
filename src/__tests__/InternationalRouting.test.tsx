@@ -100,4 +100,17 @@ describe('International Routing and i18n SEO Support', () => {
             expect(document.querySelector('.not-found-page')).toBeInTheDocument();
         });
     });
+
+    it('shows the 404 page in the language of the prefix', async () => {
+        window.history.pushState({}, '', '/en/does-not-exist');
+
+        await act(async () => {
+            render(<App />);
+        });
+
+        await waitFor(() => {
+            expect(document.querySelector('.not-found-page')).toBeInTheDocument();
+            expect(i18n.language).toBe('en');
+        });
+    });
 });

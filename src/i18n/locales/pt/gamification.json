@@ -636,20 +636,22 @@
     "shareText": "Meu pet evoluiu no PyExplorer! Venha aprender Python jogando comigo!",
     "shareTitle": "Evolução do Pet!",
     "title": "Seu Pet Evoluiu!",
-    "type": "Estágio de Evolução"
+    "type": "Tipo: {{type}}"
   },
   "streak": {
-    "bonus": "Bônus de Ofensiva",
+    "bonus": "Bônus de streak: +{{percent}}% XP",
     "daysInRow": "{{count}} dias seguidos",
     "record": "Recorde: {{count}} dias",
     "daysInRow_one": "{{count}} dia seguido",
     "daysInRow_other": "{{count}} dias seguidos",
     "record_one": "Recorde: {{count}} dia",
-    "record_other": "Recorde: {{count}} dias"
+    "record_other": "Recorde: {{count}} dias",
+    "daysLabel_one": "dia seguido",
+    "daysLabel_other": "dias seguidos"
   },
   "toast": {
     "achievementUnlocked": "Nova Conquista Desbloqueada!",
-    "level": "Nível",
+    "level": "Nível {{level}}",
     "levelUp": "Subiu de Nível!"
   },
   "profile": {
@@ -681,6 +683,7 @@
   },
   "notifications": {
     "shield": "Escudo de Streak!",
-    "missionComplete": "Missão Cumprida!"
+    "missionComplete": "Missão Cumprida!",
+    "shieldMessage": "Seu streak foi protegido contra 1 dia de inatividade!"
   }
 }

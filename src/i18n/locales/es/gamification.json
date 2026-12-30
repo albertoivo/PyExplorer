@@ -636,20 +636,22 @@
     "shareText": "¡Mi mascota evolucionó en PyExplorer! ¡Ven a aprender Python jugando conmigo!",
     "shareTitle": "¡Evolución de Mascota!",
     "title": "¡Tu Mascota Evolucionó!",
-    "type": "Etapa de Evolución"
+    "type": "Tipo: {{type}}"
   },
   "streak": {
-    "bonus": "Bonificación de Racha",
+    "bonus": "Bonificación de racha: +{{percent}}% XP",
     "daysInRow": "{{count}} días seguidos",
     "record": "Récord: {{count}} días",
     "daysInRow_one": "{{count}} día seguido",
     "daysInRow_other": "{{count}} días seguidos",
     "record_one": "Récord: {{count}} día",
-    "record_other": "Récord: {{count}} días"
+    "record_other": "Récord: {{count}} días",
+    "daysLabel_one": "día seguido",
+    "daysLabel_other": "días seguidos"
   },
   "toast": {
     "achievementUnlocked": "¡Nuevo Logro Desbloqueado!",
-    "level": "Nivel",
+    "level": "Nivel {{level}}",
     "levelUp": "¡Subiste de Nivel!"
   },
   "profile": {
@@ -681,6 +683,7 @@
   },
   "notifications": {
     "shield": "¡Escudo de Racha!",
-    "missionComplete": "¡Misión Cumplida!"
+    "missionComplete": "¡Misión Cumplida!",
+    "shieldMessage": "¡Tu racha fue protegida contra 1 día de inactividad!"
   }
 }

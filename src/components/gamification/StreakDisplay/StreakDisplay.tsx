@@ -42,7 +42,7 @@ export function StreakDisplay({ streak, compact = false }: StreakDisplayProps) {
                     <span className="streak-display__fire">🔥</span>
                     <div className="streak-display__info">
                         <span className="streak-display__count">{currentStreak}</span>
-                        <span className="streak-display__label">{t('streak.daysInRow', 'dias seguidos')}</span>
+                        <span className="streak-display__label">{t('streak.daysLabel', { defaultValue: 'dias seguidos', count: currentStreak })}</span>
                     </div>
                 </div>
 
